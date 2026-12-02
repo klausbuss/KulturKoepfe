@@ -677,7 +677,12 @@
             <!-- website only / hide from admin preview -->
         <script src="//cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.6/iframeResizer.min.js" integrity="sha512-f0wd6UIvZbsjPNebGx+uMzHmg6KXr1jWvumJDYSEDmwYJYOptZ0dTka/wBJu7Tj80tnCYMKoKicqvZiIc9GJgw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
         <script>
-            iFrameResize({ log: false, inPageLinks: true, heightCalculationMethod: 'grow', }, '#iframe')
+                        iFrameResize({
+                log: false,
+                inPageLinks: true,
+                heightCalculationMethod: 'lowestElement',
+                onInit: function (iframe) { iframe.style.minHeight = '0'; },
+            }, '.code-module iframe')
         </script>
 
         <script src="/embetty-custom.js" async defer></script>
