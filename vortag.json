@@ -1,14 +1,19 @@
 {
- "datum": "2026-12-01",
- "stand": "2026-12-01T10:56+01:00",
+ "datum": "2026-12-02",
+ "stand": "2026-12-02T17:48+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:00",
-     "titel": "Die Zauberflöte",
-     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/#event-154023"
+     "zeit": "18:15",
+     "titel": "Vor-Führung",
+     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/vor-fuehrung.22834/#event-179776"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Tosca",
+     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/tosca.23/#event-153994"
     }
    ],
    "quelle": "https://www.staatsoper-berlin.de/de/spielplan/",
@@ -43,13 +48,8 @@
    "vorstellungen": [
     {
      "zeit": "19:30",
-     "titel": "Die Insel der Perversen",
-     "url": "https://www.deutschestheater.de/programm/produktionen/die-insel-der-perversen"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Die Physiker",
-     "url": "https://www.deutschestheater.de/programm/produktionen/die-physiker"
+     "titel": "Tagesspiegel-Hauptstadtgespräche: Wohin steuert Deutschland?",
+     "url": "https://www.deutschestheater.de/programm/produktionen/tagesspiegel-hauptstadtgespraeche-8-wohin-steuert-deutschland"
     }
    ],
    "quelle": "https://www.deutschestheater.de/programm/spielplan",
@@ -60,8 +60,8 @@
    "vorstellungen": [
     {
      "zeit": "19:00",
-     "titel": "Einblicke: Workshop",
-     "url": "https://www.berliner-ensemble.de/index%2ephp/inszenierung/einblicke-workshop"
+     "titel": "Die Dreigroschenoper",
+     "url": "https://www.berliner-ensemble.de/index.php/inszenierung/die-dreigroschenoper"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -71,22 +71,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Grüner Salon DAAD ARTISTS A Friend in Berlin mit Isola Tong und Ferdiansyah Thajib Workshop und Gespräch",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/a-friend-in-berlin/20261201-1900/"
-    },
-    {
      "zeit": "20:00",
-     "titel": "Berlin Review x Volksbühne: Fire From All Sides",
-     "url": "https://www.volksbuehne-berlin.de/reihen-und-projekte/berlin-review-x-volksbuehne-fire-from-all-sides/berlin-review-x-volksbuehne-fire-from-all-sides-3/"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Roter Salon Tangonacht",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/tangonacht/20261201-2000/"
+     "titel": "Grüner Salon DAAD ARTISTS KCMD x DAAD mit Alex Chorny & Shasha Chen Konzert",
+     "url": "https://www.volksbuehne-berlin.de/produktionen/kcmd-x-daad/20261202-2000/"
     }
    ],
-   "quelle": "https://www.volksbuehne-berlin.de/",
+   "quelle": "https://www.volksbuehne-berlin.de/konzerte/",
    "format": "html-time"
   },
   "mg": {
@@ -108,25 +98,29 @@
    ]
   },
   "hau": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "19:00",
-     "titel": "Isabelle Schad – Piece of Changes",
-     "ort": "HAU2",
-     "url": "https://www.hebbel-am-ufer.de/programm/pdetail/isabelle-schad-piece-of-changes/"
-    }
-   ],
-   "quelle": "https://www.hebbel-am-ufer.de/programm/spielplan-tickets/",
-   "format": "html-tagesliste"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.hebbel-am-ufer.de/spielplan -> 404",
+    "https://www.hebbel-am-ufer.de/de/spielplan -> 404",
+    "https://www.hebbel-am-ufer.de/de/programm -> 404",
+    "https://www.hebbel-am-ufer.de/kalender -> 404",
+    "https://www.hebbel-am-ufer.de/de/kalender -> 404",
+    "https://www.hebbel-am-ufer.de/termine -> 404"
+   ]
   },
   "fp": {
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "16:00",
+     "titel": "SPOOKY Charlottenburg",
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7719"
+    },
+    {
      "zeit": "19:30",
      "titel": "BLINDED by DELIGHT",
-     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7004"
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7274"
     }
    ],
    "quelle": "https://www.palast.berlin/",
@@ -137,8 +131,13 @@
    "vorstellungen": [
     {
      "zeit": "10:00",
-     "titel": "Pinocchio(6+)",
-     "url": "https://www.parkaue.de/spielplan/spielplan/pinocchio/1893/"
+     "titel": "Tschick(14+)",
+     "url": "https://www.parkaue.de/spielplan/spielplan/tschick/1892/"
+    },
+    {
+     "zeit": "11:00",
+     "titel": "Regiert euch!(12+)",
+     "url": "https://www.parkaue.de/spielplan/spielplan/regiert-euch/1997/"
     }
    ],
    "quelle": "https://www.parkaue.de/spielplan/",
@@ -149,13 +148,13 @@
    "vorstellungen": [
     {
      "zeit": "10:00",
-     "titel": "Alle außer das Einhorn",
-     "url": "https://www.grips-theater.de/de/spielplan/alle-auer-das-einhorn/3323"
+     "titel": "KUCKUCKSNEST",
+     "url": "https://www.grips-theater.de/de/spielplan/kuckucksnest/3325"
     },
     {
      "zeit": "10:00",
-     "titel": "KUCKUCKSNEST",
-     "url": "https://www.grips-theater.de/de/spielplan/kuckucksnest/3324"
+     "titel": "Woche - Woche",
+     "url": "https://www.grips-theater.de/de/spielplan/woche-woche/3326"
     }
    ],
    "quelle": "https://www.grips-theater.de/de/spielplan",
@@ -186,16 +185,16 @@
    ]
   },
   "kh": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "20:00",
-     "titel": "Benefizkonzert",
-     "url": "https://www.konzerthaus.de/de/programm/benefizkonzert/13473"
-    }
-   ],
-   "quelle": "https://www.konzerthaus.de/de/programm/01-12-2026",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.konzerthaus.de/spielplan -> 404",
+    "https://www.konzerthaus.de/de/spielplan -> 404",
+    "https://www.konzerthaus.de/kalender -> 404",
+    "https://www.konzerthaus.de/de/kalender -> 404",
+    "https://www.konzerthaus.de/termine -> 404",
+    "https://www.konzerthaus.de/konzerte -> 404"
+   ]
   },
   "pbs": {
    "status": "fehler",
@@ -219,14 +218,19 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "Strange to meet you Heute: norway.today",
-     "url": "https://schauspielhaus.de/stuecke/strange-meet-you-heute-norwaytoday"
+     "zeit": "10:00",
+     "titel": "Die Stadt der Träumenden Bücher",
+     "url": "https://schauspielhaus.de/stuecke/die-stadt-der-traeumenden-buecher"
     },
     {
-     "zeit": "20:00",
-     "titel": "Zur Person: Edward Teller",
-     "url": "https://schauspielhaus.de/stuecke/zur-person-edward-teller"
+     "zeit": "18:00",
+     "titel": "Die Stadt der Träumenden Bücher",
+     "url": "https://schauspielhaus.de/stuecke/die-stadt-der-traeumenden-buecher"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "DachSalon: Unter uns",
+     "url": "https://schauspielhaus.de/stuecke/dachsalon-unter-uns"
     }
    ],
    "quelle": "https://schauspielhaus.de/spielplan",
@@ -236,8 +240,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "I feel you",
-     "url": "https://www.thalia-theater.de/de/stuecke/i-feel-you/342"
+     "titel": "The Embassy",
+     "url": "https://www.thalia-theater.de/de/stuecke/the-embassy/269"
     }
    ],
    "quelle": "https://www.thalia-theater.de/de/termine",
@@ -247,9 +251,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "17:30",
-     "titel": "The Next Forty Years: Kampnagel Führung",
-     "url": "https://kampnagel.de/produktionen/the-next-forty-years-mit-jonas-zipf"
+     "zeit": "19:15",
+     "titel": "Pussy Riot: Talk und Konzert: Riot Days",
+     "url": "https://kampnagel.de/produktionen/kandthecity-pussy-riot-riot-days"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "Pussy Riot: Konzert: Riot Days",
+     "url": "https://kampnagel.de/produktionen/kandthecity-pussy-riot-riot-days"
     }
    ],
    "quelle": "https://kampnagel.de/kalender",
@@ -259,14 +268,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "09:30",
-     "titel": "?Alleine!",
-     "ort": "Staatsoper, Parkett-Foyer"
+     "zeit": "10:00",
+     "titel": "Führung durch die Werkstätten",
+     "ort": "Werkstätten - Rothenburgsort"
     },
     {
-     "zeit": "11:00",
-     "titel": "?Alleine!",
-     "ort": "Staatsoper, Parkett-Foyer"
+     "zeit": "16:30",
+     "titel": "Advents­\\;kalender",
+     "ort": "Staatsoper, Garderobenfoyer"
     }
    ],
    "quelle": "https://www.die-hamburgische-staatsoper.de/de",
@@ -277,18 +286,23 @@
    "vorstellungen": [
     {
      "zeit": "19:30",
-     "titel": "amarcord",
-     "url": "https://www.elbphilharmonie.de/de/programm/amarcord/28257"
+     "titel": "Viviane Hagner / Matthias Schorn / Alexey Stadler / Adam Golka",
+     "url": "https://www.elbphilharmonie.de/de/programm/viviane-hagner-matthias-schorn-alexey-stadler-adam-golka/27999"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Hamburger Camerata",
+     "url": "https://www.elbphilharmonie.de/de/programm/hamburger-camerata/28348"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Neil Young – Comes a Song",
+     "url": "https://www.elbphilharmonie.de/de/programm/neil-young-comes-a-song/28774"
     },
     {
      "zeit": "20:00",
-     "titel": "Yunchan Lim / Klavierabend",
-     "url": "https://www.elbphilharmonie.de/de/programm/yunchan-lim-klavierabend/28167"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "VERSCHOBEN: Ben Folds",
-     "url": "https://www.elbphilharmonie.de/de/programm/verschoben-ben-folds/27667"
+     "titel": "Joe Hisaishi’s World Dream Tour",
+     "url": "https://www.elbphilharmonie.de/de/programm/joe-hisaishis-world-dream-tour/27698"
     }
    ],
    "quelle": "https://www.elbphilharmonie.de/de/programm/",
@@ -310,22 +324,22 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "15:00",
-     "titel": "Fortbildung für Pädagog*innen",
-     "url": "https://www.residenztheater.de/stuecke/detail/fortbildung"
-    },
-    {
-     "zeit": "19:30",
-     "titel": "Maria Stuart",
-     "url": "https://www.residenztheater.de/stuecke/detail/maria-stuart"
+     "zeit": "19:00",
+     "titel": "König Lear",
+     "url": "https://www.residenztheater.de/stuecke/detail/koenig-lear"
     }
    ],
    "quelle": "https://www.residenztheater.de/spielplan",
    "format": "html-datum"
   },
   "m-mk": {
-   "status": "keine",
-   "vorstellungen": [],
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "20:00",
+     "titel": "Jugend ohne Gott"
+    }
+   ],
    "quelle": "https://www.muenchner-kammerspiele.de/de/programm/",
    "format": "ical"
   },
@@ -334,8 +348,8 @@
    "vorstellungen": [
     {
      "zeit": "19:30",
-     "titel": "Catarina oder Von der Schönheit, Faschisten zu töten",
-     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/catarina-oder-von-der-schoenheit-faschisten-zu-toeten"
+     "titel": "Appropriate (Was sich gehört)",
+     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/appropriate-was-sich-gehoert"
     }
    ],
    "quelle": "https://www.muenchner-volkstheater.de/programm/spielplan",
@@ -393,19 +407,19 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "10:00",
-     "titel": "Lesen & Lauschen: Geschichten vom Franz",
-     "url": "https://www.burgtheater.at/veranstaltungen/lesen-lauschen-geschichten-vom-franz/2026-12-01"
+     "zeit": "11:00",
+     "titel": "Lotfullah & die Staatsbürgerschaft",
+     "url": "https://www.burgtheater.at/veranstaltungen/lotfullah-die-staatsbuergerschaft/2026-12-02"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Isidor",
+     "url": "https://www.burgtheater.at/veranstaltungen/isidor/2026-12-02"
     },
     {
      "zeit": "20:00",
-     "titel": "Die Zauberflöte",
-     "url": "https://www.burgtheater.at/veranstaltungen/die-zauberfloete/2026-12-01"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Glaube Liebe Hoffnung",
-     "url": "https://www.burgtheater.at/veranstaltungen/glaube-liebe-hoffnung/2026-12-01"
+     "titel": "Die verlorene Ehre der Katharina Blum",
+     "url": "https://www.burgtheater.at/veranstaltungen/die-verlorene-ehre-der-katharina-blum/2026-12-02"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
@@ -416,23 +430,18 @@
    "vorstellungen": [
     {
      "zeit": "10:30",
-     "titel": "anschl. Nachgespräch",
-     "url": "https://www.volkstheater.at/spielstaetten/volkstheater-bezirke/vz-floridsdorf"
+     "titel": "DIE KLEINE HEXE",
+     "url": "https://www.volkstheater.at/spielstaetten/volkstheater-bezirke/vz-doebling"
     },
     {
-     "zeit": "17:00",
-     "titel": "STADT-STIMMEN",
-     "url": "https://www.volkstheater.at/spielstaetten/volkstheater-bezirke/vz-floridsdorf"
+     "zeit": "19:00",
+     "titel": "WOYZECK",
+     "url": "https://www.volkstheater.at/spielstaetten/volkstheater"
     },
     {
-     "zeit": "19:30",
+     "zeit": "19:00",
      "titel": "ANTHROPOLOGIE",
-     "url": "https://www.volkstheater.at/spielstaetten/volkstheater-bezirke/vz-floridsdorf"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "GEGENWARTSKUNDE",
-     "url": "https://www.volkstheater.at/spielstaetten/rote-bar"
+     "url": "https://www.volkstheater.at/spielstaetten/volkstheater-bezirke/vz-doebling"
     }
    ],
    "quelle": "https://www.volkstheater.at/spielplan/",
@@ -454,9 +463,7 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Ariadne auf Naxos",
-     "url": "https://www.wiener-staatsoper.at/kalender/detail/ariadne-auf-naxos/2026-12-01/"
+     "titel": "kei­ne Vor­stel­lung"
     }
    ],
    "quelle": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
@@ -467,13 +474,8 @@
    "vorstellungen": [
     {
      "zeit": "19:00",
-     "titel": "01 Dez Adventsingen Weitere Termine",
-     "url": "https://www.volksoper.at/produktion/adventsingen-2025.1017567207.de.html"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Der Zarewitsch",
-     "url": "https://www.volksoper.at/produktion/der-zarewitsch-2026.1015172576.de.html"
+     "titel": "Marie Antoinette",
+     "url": "https://www.volksoper.at/produktion/marie-antoinette-2025.1014938940.de.html"
     }
    ],
    "quelle": "https://www.volksoper.at/spielplan",
@@ -494,14 +496,19 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "»MENDT im ADVENT«",
-     "url": "https://konzerthaus.at/de/programm-und-karten/mendt-im-advent/64229"
+     "zeit": "12:30",
+     "titel": "Nicholas McCarthy, Klavier",
+     "url": "https://konzerthaus.at/de/programm-und-karten/nicholas-mccarthy-klavier/63914"
     },
     {
-     "zeit": "20:30",
-     "titel": "Angélique Kidjo",
-     "url": "https://konzerthaus.at/de/programm-und-karten/angelique-kidjo/63956"
+     "zeit": "19:30",
+     "titel": "Anna Netrebko",
+     "url": "https://konzerthaus.at/de/programm-und-karten/anna-netrebko/63874"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Nina Hoss / Marina Piccinini",
+     "url": "https://konzerthaus.at/de/programm-und-karten/nina-hoss-marina-piccinini/63897"
     }
    ],
    "quelle": "https://konzerthaus.at/de/programm-und-karten",
@@ -533,14 +540,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:00",
-     "titel": "Die kleine Hexe",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-kleine-hexe/3089/"
+     "zeit": "19:00",
+     "titel": "Die Abenteuer des braven Soldaten Schwejk",
+     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-abenteuer-des-braven-soldaten-schwejk/3133/"
     },
     {
      "zeit": "20:00",
-     "titel": "fünf minuten stille",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/fuenf-minuten-stille/3305/"
+     "titel": "Zwischen Welten",
+     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/zwischen-welten-11140/3319/"
     }
    ],
    "quelle": "https://www.schauspielfrankfurt.de/spielplan",
@@ -586,29 +593,25 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:00",
-     "titel": "A Jazzy Christmas",
-     "url": "https://www.alteoper.de/de/programm/a-jazzy-christmas/19167"
-    },
-    {
      "zeit": "20:00",
-     "titel": "Seong-Jin Cho, Klavier",
-     "url": "https://www.alteoper.de/de/programm/seong-jin-cho-klavier/18839"
+     "titel": "Berliner Philharmoniker",
+     "url": "https://www.alteoper.de/de/programm/berliner-philharmoniker/18849"
     }
    ],
    "quelle": "https://www.alteoper.de/de/programm",
    "format": "html-datum"
   },
   "f-hr": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "13:00",
-     "titel": "Sendung"
-    }
-   ],
-   "quelle": "https://www.hr-sinfonieorchester.de/index.html",
-   "format": "html-time"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.hr-sinfonieorchester.de/spielplan -> 404",
+    "https://www.hr-sinfonieorchester.de/de/spielplan -> 404",
+    "https://www.hr-sinfonieorchester.de/programm -> 404",
+    "https://www.hr-sinfonieorchester.de/de/programm -> 404",
+    "https://www.hr-sinfonieorchester.de/kalender -> 404",
+    "https://www.hr-sinfonieorchester.de/de/kalender -> 404"
+   ]
   },
   "b-bab": {
    "status": "fehler",
@@ -626,9 +629,9 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Unter Schnee",
-     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/6045/                "
+     "zeit": "20:00",
+     "titel": "Raumgeben (7)",
+     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/6047/                "
     }
    ],
    "quelle": "https://www.arsenal-berlin.de/",
@@ -647,33 +650,28 @@
    ]
   },
   "b-kin": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "19:30",
-     "titel": "Special Screening: Das schweigende Klassenzimmer",
-     "url": "https://www.yorck.de/kinos/international"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Preview: Holy Wood Dust – Das Leben der heiligen Bäume",
-     "url": "https://www.yorck.de/kinos/international"
-    }
-   ],
-   "quelle": "https://www.yorck.de/kinos/international",
-   "format": "json-eingebettet"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.yorck.de/spielplan -> 404",
+    "https://www.yorck.de/de/spielplan -> 404",
+    "https://www.yorck.de/programm -> 404",
+    "https://www.yorck.de/de/programm -> 404",
+    "https://www.yorck.de/kalender -> 404",
+    "https://www.yorck.de/de/kalender -> 404"
+   ]
   },
   "b-dlx": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "19:30",
-     "titel": "Special Screening: Das schweigende Klassenzimmer",
-     "url": "https://www.yorck.de/kinos/delphi-lux"
-    }
-   ],
-   "quelle": "https://www.yorck.de/kinos/delphi-lux",
-   "format": "json-eingebettet"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.yorck.de/spielplan -> 404",
+    "https://www.yorck.de/de/spielplan -> 404",
+    "https://www.yorck.de/programm -> 404",
+    "https://www.yorck.de/de/programm -> 404",
+    "https://www.yorck.de/kalender -> 404",
+    "https://www.yorck.de/de/kalender -> 404"
+   ]
   },
   "b-fsk": {
    "status": "fehler",
@@ -691,12 +689,16 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "08:00",
-     "titel": "Filmklassiker im Lichtblick-Kino"
+     "zeit": "17:45",
+     "titel": "Too Drunk to WatchXIII. Punkfilmfest Berlin"
     },
     {
-     "titel": "Berlin – Filme der Stadt",
-     "url": "https://lichtblick-kino.org/uebergang-ein-film-fuer-thomas-heise/"
+     "zeit": "19:45",
+     "titel": "Too Drunk to WatchXIII. Punkfilmfest Berlin"
+    },
+    {
+     "titel": "Bernd – Operation Germanenkind",
+     "url": "https://lichtblick-kino.org/reihe/26-12-too-drunk-to-watch-xiii-punkfilmfest-berlin/punkfest26-bernd"
     }
    ],
    "quelle": "https://lichtblick-kino.org/",
@@ -760,23 +762,24 @@
    "vorstellungen": [
     {
      "zeit": "18:30",
-     "titel": "Der wilde Clown",
-     "url": "https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/aktueller-spielplan/details/der-wilde-clown-46781"
+     "titel": "Olivia",
+     "url": "https://www.muenchner-stadtmuseum.de/sammlungen/filmmuseum/aktueller-spielplan/details/olivia-46783"
     }
    ],
    "quelle": "https://www.muenchner-stadtmuseum.de/",
    "format": "html-datum"
   },
   "m-wk": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "titel": "Werkstattkino",
-     "url": "https://werkstattkino.de/"
-    }
-   ],
-   "quelle": "https://werkstattkino.de/",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.werkstattkino.de/spielplan -> 404",
+    "https://www.werkstattkino.de/de/spielplan -> 404",
+    "https://www.werkstattkino.de/kalender -> 404",
+    "https://www.werkstattkino.de/de/kalender -> 404",
+    "https://www.werkstattkino.de/termine -> 404",
+    "https://www.werkstattkino.de/konzerte -> 404"
+   ]
   },
   "m-tf": {
    "status": "fehler",
@@ -818,18 +821,24 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "1. Dezember 2026 bis 5. Jänner 2027",
-     "url": "https://www.filmmuseum.at/kinoprogramm/dez_2026"
+     "zeit": "18:00",
+     "titel": "A Normal Daughter / Stories of Our Lives | Siyabonana",
+     "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Kurzfilmprogramm | Siyabonana",
+     "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
     }
    ],
-   "quelle": "https://www.filmmuseum.at/",
-   "format": "html-datum"
+   "quelle": "https://www.filmmuseum.at/kinoprogramm/spielplan",
+   "format": "ical"
   },
   "w-fc": {
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Dienstag 1.12.",
+     "titel": "Mittwoch 2.12.",
      "url": "https://www.filmcasino.at/programm/?show=films&do=1"
     }
    ],
@@ -840,64 +849,59 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "12:00",
-     "titel": "Everytime Sandra Wollner",
-     "url": "https://www.votivkino.at/specials/babykino/#Programm"
-    },
-    {
-     "zeit": "12:30",
-     "titel": "Ein Talent fürs Morden Anton Corbijn",
-     "url": "https://www.votivkino.at/specials/babykino/#Programm"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Alte Liebe Andreas Dresen",
-     "url": "https://www.votivkino.at/film/alte-liebe/"
-    },
-    {
-     "zeit": "16:15",
-     "titel": "Schöne Seelen Tom Schreiber",
-     "url": "https://www.votivkino.at/film/schoene-seelen/"
-    },
-    {
-     "zeit": "16:45",
-     "titel": "Die Blutgräfin Ulrike Ottinger",
-     "url": "https://www.votivkino.at/film/die-blutgraefin/"
-    },
-    {
-     "zeit": "17:00",
+     "zeit": "15:30",
      "titel": "Wiener Blues: The Loneliest Man in Town Tizza Covi, Rainer Frimmel",
      "url": "https://www.votivkino.at/film/wiener-blues-the-loneliest-man-in-town/"
     },
     {
-     "zeit": "17:00",
+     "zeit": "15:45",
+     "titel": "Ein Talent fürs Morden Anton Corbijn",
+     "url": "https://www.votivkino.at/film/ein-talent-fuers-morden/"
+    },
+    {
+     "zeit": "16:15",
+     "titel": "Atmosphere Erwin Wagenhofer",
+     "url": "https://www.votivkino.at/film/atmosphere/"
+    },
+    {
+     "zeit": "16:15",
+     "titel": "Biermann Jens Meurer",
+     "url": "https://www.votivkino.at/film/biermann/"
+    },
+    {
+     "zeit": "16:30",
+     "titel": "Parallele Leben Asghar Farhadi",
+     "url": "https://www.votivkino.at/film/parallele-leben/"
+    },
+    {
+     "zeit": "17:15",
      "titel": "Die lieben Eltern Emmanuel Patron",
      "url": "https://www.votivkino.at/film/die-lieben-eltern/"
     },
     {
      "zeit": "18:00",
-     "titel": "Heimsuchung Volker Schlöndorff",
-     "url": "https://www.votivkino.at/specials/international-tuesday/#Programm"
+     "titel": "Everytime Sandra Wollner",
+     "url": "https://www.votivkino.at/film/everytime/"
     },
     {
      "zeit": "18:30",
-     "titel": "Palästina 36 Annemarie Jacir, Kamel El Basha",
+     "titel": "Heimsuchung Volker Schlöndorff",
+     "url": "https://www.votivkino.at/film/heimsuchung-eine-jahrhundertgeschichte/"
+    },
+    {
+     "zeit": "18:30",
+     "titel": "Digger Alejandro González Iñárritu",
+     "url": "https://www.votivkino.at/film/digger/"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "UNRWA Lyana Saleh und Nicolas Wadimoff",
      "url": "https://www.votivkino.at/specials/festivals/kanaan-palaestinensische-filmwoche/#Programm"
     },
     {
-     "zeit": "18:45",
-     "titel": "Biermann Jens Meurer",
-     "url": "https://www.votivkino.at/film/biermann/"
-    },
-    {
-     "zeit": "18:50",
-     "titel": "Parallele Leben Asghar Farhadi",
-     "url": "https://www.votivkino.at/film/parallele-leben/"
-    },
-    {
      "zeit": "19:15",
-     "titel": "Wild Horse Nine Martin McDonagh",
-     "url": "https://www.votivkino.at/film/wild-horse-nine/"
+     "titel": "Die andere Seite Mariko Minoguchi",
+     "url": "https://www.votivkino.at/film/die-andere-seite/"
     },
     {
      "zeit": "20:30",
@@ -906,23 +910,23 @@
     },
     {
      "zeit": "21:00",
-     "titel": "Once Upon a Time in Gaza Tarzan and Arab Nasser",
-     "url": "https://www.votivkino.at/specials/festivals/kanaan-palaestinensische-filmwoche/#Programm"
+     "titel": "Who is still alive? Nicolas Wadimoff",
+     "url": "https://www.votivkino.at/specials/film-gespraech/#Programm"
     },
     {
      "zeit": "21:00",
-     "titel": "Heimsuchung Volker Schlöndorff",
-     "url": "https://www.votivkino.at/specials/international-tuesday/#Programm"
-    },
-    {
-     "zeit": "21:30",
-     "titel": "Everytime Sandra Wollner",
-     "url": "https://www.votivkino.at/specials/babykino/#Programm"
-    },
-    {
-     "zeit": "21:30",
      "titel": "I Play Rocky Peter Farrelly",
      "url": "https://www.votivkino.at/film/i-play-rocky/"
+    },
+    {
+     "zeit": "21:30",
+     "titel": "Schöne Seelen Tom Schreiber",
+     "url": "https://www.votivkino.at/film/schoene-seelen/"
+    },
+    {
+     "zeit": "21:30",
+     "titel": "Wild Horse Nine Martin McDonagh",
+     "url": "https://www.votivkino.at/film/wild-horse-nine/"
     }
    ],
    "quelle": "https://www.votivkino.at/",
@@ -932,12 +936,7 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "17:30",
-     "titel": "WIENER BLUES: THE LONELIEST MAN IN TOWN",
-     "url": "https://www.gartenbaukino.at/programm/programmuebersicht/wiener-blues-the-loneliest-man-in-town/"
-    },
-    {
-     "zeit": "19:30",
+     "zeit": "20:30",
      "titel": "LA BOLA NEGRA",
      "url": "https://www.gartenbaukino.at/programm/la-bola-negra/"
     }
@@ -949,14 +948,9 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "15:15",
-     "titel": "The Third Man",
-     "url": "https://www.burgkino.at/movie/the-third-man"
-    },
-    {
-     "zeit": "15:20",
-     "titel": "Possible Love",
-     "url": "https://www.burgkino.at/movie/possible-love"
+     "zeit": "16:45",
+     "titel": "NAZA",
+     "url": "https://www.burgkino.at/movie/naza"
     },
     {
      "zeit": "17:15",
@@ -1036,12 +1030,12 @@
     {
      "zeit": "18:30",
      "titel": "Ein Nobody gegen Putin",
-     "url": "https://filmforum-hoechst.com/film/ein-nobody-gegen-putin/2026-12-01/"
+     "url": "https://filmforum-hoechst.com/film/ein-nobody-gegen-putin/2026-12-02/"
     },
     {
      "zeit": "20:30",
      "titel": "Минотавр / Minotaurus",
-     "url": "https://filmforum-hoechst.com/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/2026-12-01/"
+     "url": "https://filmforum-hoechst.com/film/%d0%bc%d0%b8%d0%bd%d0%be%d1%82%d0%b0%d0%b2%d1%80-minotaurus/2026-12-02/"
     }
    ],
    "quelle": "https://filmforum-hoechst.com/",
@@ -1136,22 +1130,28 @@
      "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/ruin-und-rausch/"
     },
     {
+     "titel": "Gerhard Richter. 100 Werke für Berlin",
+     "von": "2023-04-01",
+     "bis": "2027-01-24",
+     "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/gerhard-richter-100-werke-fuer-berlin/"
+    },
+    {
      "titel": "Maurizio Cattelan. NIGHT. Preis der Nationalgalerie 2026",
      "von": "2026-09-10",
      "bis": "2027-03-07",
      "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/maurizio-cattelan-night/"
     },
     {
+     "titel": "Christoph Schlingensief. Deutschlandsuche ’99",
+     "von": "2025-05-02",
+     "bis": "2027-04-04",
+     "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/christoph-schlingensief-deutschlandsuche-99/"
+    },
+    {
      "titel": "Zerreißprobe. Kunst zwischen Politik und Gesellschaft. Sammlung der Nationalgalerie 1945 – 2000",
      "von": "2023-11-18",
      "bis": "2027-04-04",
      "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/zerreissprobe-kunst-zwischen-politik-und-gesellschaft/"
-    },
-    {
-     "titel": "Christoph Schlingensief. Deutschlandsuche ’99",
-     "von": "2025-05-02",
-     "bis": "2027-04-25",
-     "url": "https://www.smb.museum/museen-einrichtungen/neue-nationalgalerie/ausstellungen/detail/christoph-schlingensief-deutschlandsuche-99/"
     },
     {
      "titel": "Ulay, Ulay & Abramović",
@@ -1255,25 +1255,25 @@
    "status": "ok",
    "ausstellungen": [
     {
-     "titel": "Nature and German History. Faith – Biology – Power",
+     "titel": "Natur und deutsche Geschichte. Glaube – Biologie – Macht",
      "von": "2025-11-14",
      "bis": "2027-01-17",
-     "url": "https://www.dhm.de/en/exhibitions/nature-and-german-history-faith-biology-power/"
+     "url": "https://www.dhm.de/ausstellungen/natur-und-deutsche-geschichte-glaube-biologie-macht/"
     },
     {
-     "titel": "Controversial Kinship. Colonial and National Socialist Violence",
+     "titel": "Umstrittene Verwandtschaft. Koloniale und nationalsozialistische Gewalt",
      "von": "2026-10-16",
      "bis": "2027-04-11",
-     "url": "https://www.dhm.de/en/exhibitions/controversial-kinship-colonial-and-national-socialist-violence/"
+     "url": "https://www.dhm.de/ausstellungen/umstrittene-verwandtschaft-koloniale-und-nationalsozialistische-gewalt/"
     },
     {
-     "titel": "Objects. History. Stories. Reviewing the Collection",
+     "titel": "Objekte. Geschichte. Geschichten. Blick in die Sammlung",
      "von": "2026-05-08",
      "bis": "2027-10-31",
-     "url": "https://www.dhm.de/en/exhibitions/objects-history-stories-reviewing-the-collection/"
+     "url": "https://www.dhm.de/ausstellungen/objekte-geschichte-geschichten-blick-in-die-sammlung/"
     }
    ],
-   "quelle": "https://www.dhm.de/en/exhibitions/our-exhibitions/",
+   "quelle": "https://www.dhm.de/ausstellungen/unsere-ausstellungen/",
    "format": "html-zeitraum"
   },
   "b-mfn": {
@@ -1283,6 +1283,11 @@
      "titel": "ZUGvögel – Eine Sammlung in Bewegung",
      "bis": "2027-06-30",
      "url": "https://www.museumfuernaturkunde.berlin/besuch-planen/die-ausstellung/zugvoegel/"
+    },
+    {
+     "titel": "DINOSAURIER! Zeitalter der Riesenechsen",
+     "bis": "2027-11-30",
+     "url": "https://www.museumfuernaturkunde.berlin/besuch-planen/die-ausstellung/dinosaurier/"
     }
    ],
    "quelle": "https://www.museumfuernaturkunde.berlin/besuch-planen/die-ausstellung",
@@ -1451,7 +1456,7 @@
      "url": "https://www.deichtorhallen.de/de/ausstellungen/hito-steyerl/"
     },
     {
-     "titel": "Tomorrow’s Ghosts – (Zeit-)­Geister des Fotografischen",
+     "titel": "Tomorrow’s Ghosts – (Zeit-)Geister des Fotografischen",
      "von": "2026-11-20",
      "bis": "2027-04-04",
      "url": "https://www.deichtorhallen.de/de/ausstellungen/expanded-horizons/"
@@ -1604,12 +1609,6 @@
   "m-mb": {
    "status": "ok",
    "ausstellungen": [
-    {
-     "titel": "Kate Newby: anything, anything",
-     "von": "2026-05-14",
-     "bis": "2027-05-30",
-     "url": "https://www.museum-brandhorst.de/ausstellungen/kate-newby-anything-anything/"
-    },
     {
      "titel": "In My Head. Künstlerische Positionen der Gegenwart",
      "von": "2026-10-30",
@@ -1860,10 +1859,10 @@
      "url": "https://www.mak.at/programm/ausstellungen/architekturbaukaesten_18901990"
     },
     {
-     "titel": "kurz und gut: VALLY WIESELTHIER",
-     "von": "2015-08-01",
-     "bis": "2045-08-01",
-     "url": "https://www.mak.at/vermittlung/kurz_und_gut_vally_wieselthier_2026-12-01_1815"
+     "titel": "100 BESTE PLAKATE 25",
+     "von": "2026-12-02",
+     "bis": "2027-04-04",
+     "url": "https://www.mak.at/programm/ausstellungen/100_beste_plakate_25"
     }
    ],
    "quelle": "https://www.mak.at/ausstellungen/aktuell",
@@ -1942,6 +1941,12 @@
      "von": "2026-05-20",
      "bis": "2027-01-17",
      "url": "https://www.staedelmuseum.de/de/elmgreen-dragset"
+    },
+    {
+     "titel": "SurFace. Über Haut",
+     "von": "2026-12-02",
+     "bis": "2027-02-28",
+     "url": "https://www.staedelmuseum.de/de/surface"
     }
    ],
    "quelle": "https://www.staedelmuseum.de/de/ausstellungen-programm",
@@ -2122,16 +2127,16 @@
      "url": "https://dam-online.de/veranstaltung/more-is-now-neue-tschechische-architektur-restaurierung-der-villa-tugendhat/"
     },
     {
-     "titel": "Aufmachen! Rethinking High-Rises",
-     "von": "2026-10-17",
-     "bis": "2027-01-17",
-     "url": "https://dam-online.de/veranstaltung/aufmachen-rethinking-high-rises/"
-    },
-    {
      "titel": "Too Hot – Heiße Städte, Neue Wege",
      "von": "2026-06-20",
      "bis": "2027-02-07",
      "url": "https://dam-online.de/veranstaltung/too-hot/"
+    },
+    {
+     "titel": "Aufmachen! Rethinking High-Rises",
+     "von": "2026-10-17",
+     "bis": "2027-02-07",
+     "url": "https://dam-online.de/veranstaltung/aufmachen-rethinking-high-rises/"
     },
     {
      "titel": "DAM on Tour in Wien: ARCHTEKTURBAUKÄSTEN 1890-1990. Die große Mitspielausstellung",

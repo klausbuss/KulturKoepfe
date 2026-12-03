@@ -1,4 +1,4 @@
-<!-- https://www.deichtorhallen.de/de/ausstellungen/ -->
+<!-- https://www.deichtorhallen.de/de/ausstellungen -->
 
 
 	<!doctype html>
@@ -1420,40 +1420,6 @@ function videoSize() {
 }
 videoSize();
 
-// Cart functionality for press images
-$('.add-to-cart').on("click", function(event){
-    event.preventDefault();
-    $(this).addClass("disabled"); $(this).attr("disabled", "disabled");
-    $.ajax({
-        type	: 'POST',
-        url     : '/de/presse/add/',
-        dataType: 'html',
-        cache: false,
-        data: { XID: "320b44cb21ebf783bb61b40c76feafca1203ab78", csrf_token: "320b44cb21ebf783bb61b40c76feafca1203ab78", imagedescription: $(this).data('image-description'), imagecopyright: $(this).data('image-copyright'), fullurl: $(this).data('full-url'), file: $(this).data('file-id'), entryid: $(this).data('entry-id'), relid: $(this).data('rel-id'), filetype: $(this).data('file-type') },
-        beforeSend: function( data ) {
-        },
-        success : function( data ) {
-            document.querySelector('#cartcount').innerText = data.replace(/\s/g, "");
-        },
-        error   : function( xhr, err ) {}});
-});
-
-$('.remove-from-cart').on("click", function(event){
-    event.preventDefault();
-    $(this).addClass("disabled"); $(this).attr("disabled", "disabled");
-    $.ajax({
-        type	: 'POST',
-        url     : '/de/presse/remove/',
-        dataType: 'html',
-        cache: false,
-        data: { XID: "320b44cb21ebf783bb61b40c76feafca1203ab78", csrf_token: "320b44cb21ebf783bb61b40c76feafca1203ab78", file: $(this).data('file-id') },
-        beforeSend: function( data ) {
-        },
-        success : function( data ) {location.reload();},
-        error   : function( xhr, err ) {$('.remove-from-cart').removeClass("disabled").removeAttr("disabled");}
-    });
-});
-
     var masonryContainers = document.querySelectorAll('[data-masonry]');
     
     if (masonryContainers.length === 0) return;
@@ -1472,9 +1438,9 @@ $('.remove-from-cart').on("click", function(event){
     window.addEventListener('load', function() {
         setTimeout(refreshAllMasonry, 100);
     });
-
 });
 </script>
+
 </body>
 </html>
-    
+<!-- gt_static 2026-12-03T21:10:17+00:00 -->

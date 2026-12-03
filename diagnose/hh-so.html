@@ -6,11 +6,97 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Die Hamburgische Staatsoper</title>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==">
+    (function (w, d) {
+        'use strict';
+
+        var GTM_ID = 'GTM-WFK8V3Z8';
+        var self = d.currentScript;
+        var nonce = self ? (self.nonce || self.getAttribute('nonce')) : '';
+        var dataLayer = w.dataLayer = w.dataLayer || [];
+        var lastState = null;
+        var gtmLoaded = false;
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        function granted(flag) {
+            return flag ? 'granted' : 'denied';
+        }
+
+        // Same defaults and data redaction the Cookiebot GTM template set.
+        // developer_id is Cookiebot's ID with Google, uc.js sets it as well.
+        gtag('consent', 'default', {
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied',
+            analytics_storage: 'denied',
+            functionality_storage: 'denied',
+            personalization_storage: 'denied',
+            security_storage: 'granted'
+        });
+        gtag('set', 'ads_data_redaction', true);
+        gtag('set', 'developer_id.dMWZhNz', true);
+
+        function loadGtm() {
+            gtmLoaded = true;
+            dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+            var script = d.createElement('script');
+            script.async = true;
+            script.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+            if (nonce) {
+                script.setAttribute('nonce', nonce);
+            }
+            d.head.appendChild(script);
+        }
+
+        function onConsent() {
+            var consent = w.Cookiebot && w.Cookiebot.consent;
+            if (!consent) {
+                return;
+            }
+            // Nothing to signal while GTM is absent and this decision does not
+            // load it. A queued event would also make GTM run Initialization
+            // ahead of a later consent update: a visitor who first declines and
+            // then accepts marketing would never get the Google Ads tag.
+            if (!gtmLoaded && !consent.statistics && !consent.marketing) {
+                return;
+            }
+            // Category mapping as in Cookiebot's own Consent Mode integration
+            var state = {
+                ad_storage: granted(consent.marketing),
+                ad_user_data: granted(consent.marketing),
+                ad_personalization: granted(consent.marketing),
+                analytics_storage: granted(consent.statistics),
+                functionality_storage: granted(consent.preferences),
+                personalization_storage: granted(consent.preferences),
+                security_storage: 'granted'
+            };
+            // Only signal a changed decision, so tags on cookie_consent_update
+            // (Matomo, Meta) cannot fire twice for the same one
+            var key = JSON.stringify(state);
+            if (key !== lastState) {
+                lastState = key;
+                gtag('consent', 'update', state);
+                gtag('set', 'ads_data_redaction', !consent.marketing);
+                dataLayer.push({event: 'cookie_consent_update'});
+            }
+            if (!gtmLoaded) {
+                loadGtm();
+            }
+        }
+
+        w.addEventListener('CookiebotOnAccept', onConsent);
+        w.addEventListener('CookiebotOnDecline', onConsent);
+    })(window, document);
+    </script>
+    <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="aa505ecb-e0f7-4994-8290-612b82d522cd" data-layer-name="cookiebotDataLayer" async></script>
     <link rel="stylesheet" type="text/css" media="all" href="/styles/splide-core.min.css">
     <link rel="stylesheet" type="text/css" media="all" href="/styles/cbplayer.css">
-    <link rel="stylesheet" type="text/css" media="all" href="/styles/main.css?v=20261111213615">
-    <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" async src="https://translate-cdn.eye-able.com/eye-able-translate.js"></script>
-    <link rel="stylesheet" type="text/css" media="all" href="/scripts/vue/nav-search.css?v=20261111213618">
+    <link rel="stylesheet" type="text/css" media="all" href="/styles/main.css?v=20261203101125">
+    <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" async src="https://translate-cdn.eye-able.com/eye-able-translate.js"></script>
+    <link rel="stylesheet" type="text/css" media="all" href="/scripts/vue/nav-search.css?v=20261203101128">
     <meta property="og:url" content="https://www.die-hamburgische-staatsoper.de/de">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Die Hamburgische Staatsoper">
@@ -25,7 +111,6 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <meta name="apple-mobile-web-app-title" content="Die Hamburgische Staatsoper">
     <link rel="manifest" href="/site.webmanifest">
-    <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==">(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;var n=d.querySelector('[nonce]');n&&j.setAttribute('nonce',n.nonce||n.getAttribute('nonce'));f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WFK8V3Z8');</script>
     <!--
         Design by Running Water (https://runningwater.eu/))
         Technical realization by Systemantics (https://www.systemantics.net/)
@@ -783,23 +868,23 @@
         
 
     <img
-        data-srcset="/external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=1728 1728w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=1280 1280w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=768 768w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=375 375w"
+        data-srcset="/external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=1728 1728w,
+    /external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=1280 1280w,
+    /external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=768 768w,
+    /external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=375 375w"
     sizes="(min-width: 1728px) 100vw,
     (min-width: 1280px) 100vw,
     (min-width: 768px) 100vw,
     (min-width: 375px) 100vw,
     100vw"
     src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
-    data-src="/external-images/fe439e39845dc3e893c281b27ecec3e1-website-7c3f448e.webp?w=375"
-        alt="Impression Il turco in Italia"
+    data-src="/external-images/53352d85255e6dffe294c8c4b6f763ec-website-c5b0b39f.webp?w=375"
+        alt="Impression Il Barbiere di Siviglia"
     class="lozad "
-    data-ratio="1.330773774365"
+    data-ratio="1.3331357439241"
     data-orientation="landscape"
     data-size="12"
-    style="--ratio-intrinsic:1.330773774365;"
+    style="--ratio-intrinsic:1.3331357439241;"
     
     />
 
@@ -819,11 +904,11 @@
                         </div>
                         
                                                 <div class="headline">
-                            <span>Il turco in Italia</span>
+                            <span>Il barbiere di Siviglia</span>
                         </div>
                         
                                                 <div class="underlinebig">
-                            <span>„Christof Loys Hamburger Neu&shy;inter&shy;pretation schlägt dem Stereotyp ein Schnippchen – mit viel Ironie und exzellenten Sängern.“ <br>DER SPIEGEL</span>
+                            <span>Komik, Krisen und Koloraturen in einem Meisterwerk für alle Zeiten</span>
                         </div>
                         
                                                 <div class="underlinesmall">
@@ -831,8 +916,32 @@
                                                         <span class="underlinesmall__text">Gioachino Rossini</span>
                             
                             
-                                                                                                                                                                                                                                                                                                                    <span class="date">2.12.</span>
-                                                                    
+                                                                                                                                                                                                                                    <ul class="toggable__elements is-limited">
+                                                                                    <li class="toggable__element">
+                                                <span class="date">13.12.</span>
+                                                <span class="date-sep">/</span>                                            </li>
+                                                                                    <li class="toggable__element">
+                                                <span class="date">15.12.</span>
+                                                <span class="date-sep">/</span>                                            </li>
+                                                                                    <li class="toggable__element">
+                                                <span class="date">21.12.</span>
+                                                <span class="date-sep">/</span>                                            </li>
+                                                                                    <li class="toggable__element is-over-limit">
+                                                <span class="date">26.12.</span>
+                                                <span class="date-sep">/</span>                                            </li>
+                                                                                    <li class="toggable__element is-over-limit">
+                                                <span class="date">29.12.</span>
+                                                <span class="date-sep">/</span>                                            </li>
+                                                                                    <li class="toggable__element is-over-limit">
+                                                <span class="date">31.12.</span>
+                                                                                            </li>
+                                                                                <li class="toggable__element" aria-hidden="true">
+                                            <button type="button" class="toggable__elements__toggle js-toggle-collapsible-sections" aria-expanded="true" aria-label="3 weitere Termine anzeigen">
+                                                <span class="btn__text">3</span>
+                                            </button>
+                                        </li>
+                                    </ul>
+                                
                             
                         </div>
                         
@@ -848,7 +957,7 @@
 
 
 
-<a href="/de/programm/oper/529-il-turco-in-italia" class="btn btn--default">
+<a href="/de/programm/oper/1909-il-barbiere-di-siviglia" class="btn btn--default">
 
         <span class="btn__label">Details</span>
     
@@ -863,7 +972,7 @@
 
 
 
-<a href="/de/programm/oper/529-il-turco-in-italia#tickets" class="btn btn--default">
+<a href="/de/programm/oper/1909-il-barbiere-di-siviglia#tickets" class="btn btn--default">
 
         <span class="btn__label">Tickets</span>
     
@@ -925,85 +1034,6 @@
 
             <div class="splide__track">
                 <ul class="splide__list">
-                                        <li class="splide__slide production-slide">
-                        <div class="production-slide__inner" data-id="">
-                            
-
-
-<a class="block block--production block--production--has-image" href="/de/programm/oper/529-il-turco-in-italia">
-
-    <div class="block__content block__content--poster">
-                    <div class="image" aria-hidden="true">
-                
-
-    
-                                                    
-
-        
-                        
-        
-                
-
-    
-    
-                
-                
-        
-                                
-                
-    
-                                            
-        
-
-    <img
-        data-srcset="/external-images/fe439e39845dc3e893c281b27ecec3e1-website-2-21424f25.webp?w=1728 1728w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-2-21424f25.webp?w=1280 1280w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-2-21424f25.webp?w=768 768w,
-    /external-images/fe439e39845dc3e893c281b27ecec3e1-website-2-21424f25.webp?w=375 375w"
-    sizes="(min-width: 1728px) 100vw,
-    (min-width: 1280px) 100vw,
-    (min-width: 768px) 100vw,
-    (min-width: 375px) 100vw,
-    100vw"
-    src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
-    data-src="/external-images/fe439e39845dc3e893c281b27ecec3e1-website-2-21424f25.webp?w=375"
-        alt="Impression Il turco in Italia"
-    class="lozad "
-    data-ratio="1.330773774365"
-    data-orientation="landscape"
-    data-size="12"
-    style="--ratio-intrinsic:1.330773774365;"
-    
-    />
-
-            </div>
-                <div class="foreground">
-            <div class="title"><div class="title__inner">Il turco in Italia</div></div>
-            <div class="info">
-                <div class="subline">Gioachino Rossini</div>
-                <div class="dates">
-                                                        <span class="date">2.12.</span>
-            
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="block__content block__content--sub">
-        <div class="title"><div class="title__inner">Il turco in Italia</div></div>
-        <div class="info">
-            <div class="subline">Gioachino Rossini</div>
-            <div class="dates">
-                                                    <span class="date">2.12.</span>
-            
-            </div>
-        </div>
-    </div>
-
-    
-</a>
-                        </div>
-                    </li>
                                         <li class="splide__slide production-slide">
                         <div class="production-slide__inner" data-id="">
                             
@@ -6618,578 +6648,12 @@
 
                             
                                                                                                                                                                 
-                                <div class="cal__day" data-day="2026-12-02">
-
-                                    <div class="day__info" data-id="2026-12-02">
-                                        <div class="day__info__inner">
-
-                                                                                        <span class="day__info__today">Heute</span>
-                                            
-                                            <span class="day__info__name">Mittwoch</span>
-                                            <span class="day__info__name_short">Mi</span>
-                                            <span class="day__info__number">2.12.</span>
-                                        </div>
-                                    </div>
-
-                                    <ul class="events-list">
-
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--supporting has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">10:00</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Werkstätten - Rothenburgsort</span>
-                </div>
-
-            </div>
-
-            
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Führung durch die Werkstätten</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>Ein Blick hinter die Kulissen der Kulissen</span>
-            </div>
-                    </div>
-
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                        
-                        
-                                                <div class="extra__tags">
-                            Ab 16 Jahre &middot; 12€
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/details/2147484767-fuehrung-durch-die-werkstaetten"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-            
-
-
-
-
-
-<a
-href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
-
-        <span class="btn__label">Verkauf geschlossen</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/details/2147484767-fuehrung-durch-die-werkstaetten/502358.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 10:00 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">16:30</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Staatsoper, Garderobenfoyer</span>
-                </div>
-
-            </div>
-
-            
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Advents&shy;kalender</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>23 künstlerische Kostbarkeiten</span>
-            </div>
-                    </div>
-
-                <div class="event__supportingprogram">
-            Ukrainische Lieder
-        </div>
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                        
-                        
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/details/687-adventskalender"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-            
-
-
-
-
-
-<a
-href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
-
-        <span class="btn__label">Tickets</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 16:30 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">19:00</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Staatsoper, Großes Haus</span>
-                </div>
-
-            </div>
-
-            
-                        <div class="event__top__right">
-                <div class="event__category"><span>Oper</span></div>
-            </div>
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Il turco in Italia</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>Gioachino Rossini</span>
-            </div>
-                    </div>
-
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                                                <div class="extra__list">
-                            <ul class="production-infos__list production-infos__list--spacious">
-                                                            <li class="production-infos__item">
-                                    <span class="label">Musikalische Leitung</span>
-                                    <span class="content">
-                                                                                <a href="/de/personen/39913263-francesco-lanzillotta">Francesco Lanzillotta</a>
-                                                                            </span>
-                                    </li>
-                                                            <li class="production-infos__item">
-                                    <span class="label">Inszenierung</span>
-                                    <span class="content">
-                                                                                <a href="/de/personen/3496-christof-loy">Christof Loy</a>
-                                                                            </span>
-                                    </li>
-                                                        </ul>
-                        </div>
-                        
-                                                <div class="extra__text">
-                            <p>Mit: <a href="/de/personen/4056-tigran-martirossian">Tigran Martiros&shy;sian</a>, <a href="/de/personen/39912747-julie-fuchs">Julie Fuchs</a>, <a href="/de/personen/39914880-elena-tsallagova">Elena Tsalla&shy;gova</a>, <a href="/de/personen/39916306-marco-filippo-romano">Marco Filippo Romano</a>, <a href="/de/personen/39912431-levy-sekgapane">Levy Sekgapane</a>, <a href="/de/personen/39916007-andrew-hamilton">Andrew Hamilton</a>, <a href="/de/personen/39912864-kady-evanyshyn">Kady Evanyshyn</a>, <a href="/de/personen/39916237-colin-aikins">Colin Aikins</a>, <a href="/de/personen/5469-chor-der-hamburgischen-staatsoper">Chor der Hamburgischen Staatsoper</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
-                        </div>
-                        
-                                                <div class="extra__tags">
-                            Ab 12 Jahren / Klasse 7 &middot; Wochentags-Abo (Mi1) &middot; <span class="tag--disabled">6€</span> &nbsp;12€ &nbsp;19€ &nbsp;35€ &nbsp;51€ &nbsp;64€ &nbsp;76€ &nbsp;87€ &nbsp;99€ &nbsp;112€
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/oper/529-il-turco-in-italia"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                                                            <div class="event__controls__col event__controls__col--center" data-ticket-closes-in="478" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
-                                    <div class="ticket-hint">Onlineverkauf schließt in 8 Min</div>
-                                </div>
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-
-
-
-
-
-
-<a
-href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11202"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="478" data-ticket-closed-text="Verkauf geschlossen">
-
-        <span class="btn__label">Tickets</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/oper/529-il-turco-in-italia/278419.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 19:00 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                        
-                                    </ul>
-                                </div>
-                            
-                                                                                                                                                                
                                 <div class="cal__day" data-day="2026-12-03">
 
                                     <div class="day__info" data-id="2026-12-03">
                                         <div class="day__info__inner">
 
+                                                                                        <span class="day__info__today">Heute</span>
                                             
                                             <span class="day__info__name">Donnerstag</span>
                                             <span class="day__info__name_short">Do</span>
@@ -7435,6 +6899,9 @@ href="/de/programm/ballett/3053-balletttester-innen/502300.ics"class="btn btn--i
             </div>
                     </div>
 
+                <div class="event__supportingprogram">
+            Liebesträume in der Adventszeit
+        </div>
         
         
         
@@ -7472,9 +6939,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -7664,9 +7128,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -7894,7 +7355,7 @@ href="/de/programm/oper/2011-sneak-klub"class="btn btn--standard"
 
 <a
 href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="166078" data-ticket-closed-text="Verkauf geschlossen">
+ aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="64647" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Ausverkauft</span>
     
@@ -8061,7 +7522,7 @@ href="/de/programm/konzert/2147484971-club-zone-schall-und-rau-s-ch"class="btn b
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="169678" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="68247" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -8077,7 +7538,7 @@ href="/de/programm/konzert/2147484971-club-zone-schall-und-rau-s-ch"class="btn b
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11502"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="169678" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="68247" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -8400,9 +7861,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -8606,7 +8064,7 @@ class="btn btn--icon btn--icon--square"
                         
                         
                                                 <div class="extra__text">
-                            <p>Mit: <a href="/de/personen/1171-thomas-hampson">Thomas Hampson</a>, <a href="/de/personen/1023-silvia-azzoni">Silvia Azzoni</a>, <a href="/de/personen/2147484943-charlotte-larzelere">Charlotte Larzelere</a>, <a href="/de/personen/1067-alexandre-riabko">Alexandre Riabko</a>, <a href="/de/personen/2147496248-callum-linnane">Callum Linnane</a>, <a href="/de/personen/3269-anna-laudere">Anna Laudere</a>, <a href="/de/personen/39912365-futaba-ishizaki">Futaba Ishizaki</a>, <a href="/de/personen/2147484505-florian-pohl">Florian Pohl</a>, <a href="/de/personen/2147485680-daniele-bonelli">Daniele Bonelli</a>, <a href="/de/personen/2147485073-ana-torrequebrada">Ana Torrequebrada</a>, <a href="/de/personen/2147485316-louis-musin">Louis Musin</a>, <a href="/de/personen/2147485678-evan-l-039-hirondelle">Evan L&#039;Hirondelle</a>, <a href="/de/personen/2147485335-francesco-cortese">Francesco Cortese</a>, <a href="/de/personen/2147485313-paula-iniesta">Paula Iniesta</a>, <a href="/de/personen/39912273-nathan-brock">Nathan Brock</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
+                            <p>Mit: <a href="/de/personen/1171-thomas-hampson">Thomas Hampson</a>, <a href="/de/personen/1023-silvia-azzoni">Silvia Azzoni</a>, <a href="/de/personen/2147484943-charlotte-larzelere">Charlotte Larzelere</a>, <a href="/de/personen/1067-alexandre-riabko">Alexandre Riabko</a>, <a href="/de/personen/2147496248-callum-linnane">Callum Linnane</a>, <a href="/de/personen/3269-anna-laudere">Anna Laudere</a>, <a href="/de/personen/39912365-futaba-ishizaki">Futaba Ishizaki</a>, <a href="/de/personen/2147484505-florian-pohl">Florian Pohl</a>, <a href="/de/personen/2147485680-daniele-bonelli">Daniele Bonelli</a>, <a href="/de/personen/2147485073-ana-torrequebrada">Ana Torrequebrada</a>, <a href="/de/personen/2147485316-louis-musin">Louis Musin</a>, <a href="/de/personen/2147485678-evan-l-039-hirondelle">Evan L&#039;Hirondelle</a>, <a href="/de/personen/2147485335-francesco-cortese">Francesco Cortese</a>, <a href="/de/personen/2147485313-paula-iniesta">Paula Iniesta</a>, <span>Ensemble des Hamburg Ballett</span>, <span>Ensemble des Hamburg Ballett</span>, <a href="/de/personen/39912273-nathan-brock">Nathan Brock</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
                         </div>
                         
                                                 <div class="extra__tags">
@@ -8638,7 +8096,7 @@ href="/de/programm/ballett/1905-neue-welten"class="btn btn--standard"
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="256078" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="154647" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -8654,7 +8112,7 @@ href="/de/programm/ballett/1905-neue-welten"class="btn btn--standard"
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11154"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="256078" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="154647" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -8804,9 +8262,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -9039,7 +8494,7 @@ href="/de/programm/oper/1904-ruslan-und-ljudmila"class="btn btn--standard"
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="335278" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="233847" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -9055,7 +8510,7 @@ href="/de/programm/oper/1904-ruslan-und-ljudmila"class="btn btn--standard"
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11185"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="335278" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="233847" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -9074,6 +8529,398 @@ href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?even
 <a
 href="/de/programm/oper/1904-ruslan-und-ljudmila/278410.ics"class="btn btn--icon btn--icon--square"
  aria-label="Die Veranstaltung am So 6.12.26 um 16:00 Uhr zum Kalender hinzufügen">
+
+    
+        <span class="btn__icon">
+                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
+</svg>
+            </span>
+    
+</a>
+                                                            </div>
+
+                        </div>
+                        
+                    </div>
+                </div>
+            </details>
+        
+    </div>
+
+
+</div>
+                                            </li>
+                                        
+                                    </ul>
+                                </div>
+                            
+                                                                                                                                                                
+                                <div class="cal__day" data-day="2026-12-07">
+
+                                    <div class="day__info" data-id="2026-12-07">
+                                        <div class="day__info__inner">
+
+                                            
+                                            <span class="day__info__name">Montag</span>
+                                            <span class="day__info__name_short">Mo</span>
+                                            <span class="day__info__number">7.12.</span>
+                                        </div>
+                                    </div>
+
+                                    <ul class="events-list">
+
+                                                                                    <li class="event-entry">
+                                                                                                                                                                                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
+    <div class="event__main">
+
+        <div class="event__top">
+
+            <div class="event__top__left">
+
+                
+                
+                <div class="event__datetime">
+                    <span class="event__date">Mo 7.12.26</span>
+                    <span class="event__datetime">16:30</span>
+                </div>
+
+                <div class="event__location">
+                    <span>Staatsoper, Garderobenfoyer</span>
+                </div>
+
+            </div>
+
+            
+            
+        </div>
+
+        <div class="event__text js_detailsTrigger">
+
+            
+                                        
+            <div class="event__title">
+                                <span>Advents&shy;kalender</span>
+                            </div>
+                                    <div class="event__subtitle">
+                <span>23 künstlerische Kostbarkeiten</span>
+            </div>
+                    </div>
+
+        
+        
+        
+    </div>
+
+    
+    <div class="event__extra">
+
+                    <details>
+                <summary>
+                    
+
+    
+
+    
+
+                    
+
+
+<button
+class="btn btn--icon btn--icon--square"
+ aria-label="Mehr Informationen zum Termin anzeigen">
+
+    
+        <span class="btn__icon">
+                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
+            </span>
+    
+</button>
+                </summary>
+                <div class="foldout__content">
+                    <div class="foldout__content__inner">
+
+                                                
+                                                
+                        
+                        
+                        
+                        
+                                                <div class="event__controls">
+
+                            <div class="event__controls__col event__controls__col--left">
+                                <div class="extra__link">
+                                    
+
+    
+
+
+
+
+
+
+<a
+href="/de/programm/details/687-adventskalender"class="btn btn--standard"
+ aria-label="Details">
+
+        <span class="btn__label">Details</span>
+    
+    
+</a>
+                                </div>
+                            </div>
+
+                            
+                            <div class="event__controls__col event__controls__col--right">
+                                                                    
+
+    
+            
+
+
+
+
+
+<a
+href="#"class="btn btn--standard"
+ aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
+
+        <span class="btn__label">Tickets</span>
+    
+    
+</a>
+                                
+                                                                    
+
+    
+
+    
+
+
+            
+
+<a
+href="/de/programm/details/687-adventskalender/502475.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 16:30 Uhr zum Kalender hinzufügen">
+
+    
+        <span class="btn__icon">
+                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
+</svg>
+            </span>
+    
+</a>
+                                                            </div>
+
+                        </div>
+                        
+                    </div>
+                </div>
+            </details>
+        
+    </div>
+
+
+</div>
+                                            </li>
+                                                                                    <li class="event-entry">
+                                                                                                                                                                                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
+    <div class="event__main">
+
+        <div class="event__top">
+
+            <div class="event__top__left">
+
+                
+                
+                <div class="event__datetime">
+                    <span class="event__date">Mo 7.12.26</span>
+                    <span class="event__datetime">19:00</span>
+                </div>
+
+                <div class="event__location">
+                    <span>Staatsoper, Großes Haus</span>
+                </div>
+
+            </div>
+
+            
+                        <div class="event__top__right">
+                <div class="event__category"><span>Oper</span></div>
+            </div>
+            
+        </div>
+
+        <div class="event__text js_detailsTrigger">
+
+            
+                                        
+            <div class="event__title">
+                                <span>Dornröschen</span>
+                            </div>
+                                    <div class="event__subtitle">
+                <span>Engelbert Humperdinck</span>
+            </div>
+                    </div>
+
+        
+                <ul class="event__supportingprogram">
+                            <li>
+                     Einführung 45 Minuten vor der Vorstellung
+                </li>
+                    </ul>
+        
+        
+    </div>
+
+    
+    <div class="event__extra">
+
+                    <details>
+                <summary>
+                    
+
+    
+
+    
+
+                    
+
+
+<button
+class="btn btn--icon btn--icon--square"
+ aria-label="Mehr Informationen zum Termin anzeigen">
+
+    
+        <span class="btn__icon">
+                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
+            </span>
+    
+</button>
+                </summary>
+                <div class="foldout__content">
+                    <div class="foldout__content__inner">
+
+                                                
+                                                
+                                                <div class="extra__list">
+                            <ul class="production-infos__list production-infos__list--spacious">
+                                                            <li class="production-infos__item">
+                                    <span class="label">Musikalische Leitung</span>
+                                    <span class="content">
+                                                                                <a href="/de/personen/39911740-markus-poschner">Markus Poschner</a>
+                                                                            </span>
+                                    </li>
+                                                            <li class="production-infos__item">
+                                    <span class="label">Inszenierung</span>
+                                    <span class="content">
+                                                                                <a href="/de/personen/39916112-anna-bergmann">Anna Bergmann</a>
+                                                                            </span>
+                                    </li>
+                                                        </ul>
+                        </div>
+                        
+                                                <div class="extra__text">
+                            <p>Mit: <a href="/de/personen/39916574-nicole-heesters">Nicole Heesters</a>, <a href="/de/personen/39912957-elbenita-kajtazi">Elbenita Kajtazi</a>, <a href="/de/personen/39916472-franziska-machens">Franziska Machens</a>, <a href="/de/personen/39916575-tim-porath">Tim Porath</a>, <a href="/de/personen/39912547-oleksiy-palchykov">Oleksiy Palchykov</a>, <a href="/de/personen/2147496474-stepanka-pucalkova">Štěpánka Pučálková</a>, <a href="/de/personen/2147496291-philipp-plessmann">Philipp Plessmann</a>, <a href="/de/personen/39912231-narea-son">Narea Son</a>, <a href="/de/personen/39912864-kady-evanyshyn">Kady Evanyshyn</a>, <a href="/de/personen/1991-katja-pieweck">Katja Pieweck</a>, <a href="/de/personen/39915363-pavla-mlcakova">Pavla Mlčáková</a>, <a href="/de/personen/39915039-clara-kunzke">Clara Kunzke</a>, <a href="/de/personen/39916516-brigitta-listra">Brigitta Listra</a>, <a href="/de/personen/2147496357-lindsey-reynolds">Lindsey Reynolds</a>, <a href="/de/personen/39911749-ida-aldrian">Ida Aldrian</a>, <a href="/de/personen/5166-veselina-teneva">Veselina Teneva</a>, <a href="/de/personen/39916464-mariana-poltorak">Mariana Poltorak</a>, <a href="/de/personen/39912401-malgorzata-bak">Malgorzata Bak</a>, <a href="/de/personen/39916517-ines-lopez-fernandez">Inés López Fernández</a>, <a href="/de/personen/2147496400-aristeo-audollent">Aristeo Audollent</a>, <a href="/de/personen/2147496401-ruezgar-ayaz">Rüzgar Ayaz</a>, <a href="/de/personen/2147496402-jacob-barrow">Jacob Barrow</a>, <a href="/de/personen/2147496403-arthur-cadet">Arthur Cadet</a>, <a href="/de/personen/2147496404-paul-cohen">Paul Cohen</a>, <a href="/de/personen/2147496405-giulio-commerso">Giulio Commerso</a>, <a href="/de/personen/2147496406-jules-duesener">Jules Düsener</a>, <a href="/de/personen/2147496407-federico-gatta">Federico Gatta</a>, <a href="/de/personen/2147496408-mihail-moisei">Mihail Moisei</a>, <a href="/de/personen/2147496409-jo-nakamura">Jo Nakamura</a>, <a href="/de/personen/2147496410-ephraim-owusu">Ephraim Owusu</a>, <a href="/de/personen/2147496429-zane-robinson">Zane Robinson</a>, <a href="/de/personen/2147496411-andrea-rubino">Andrea Rubino</a>, <a href="/de/personen/2147496412-victor-hugo-santos">Victor Hugo Santos</a>, <a href="/de/personen/2147496413-marcus-vinicius-rufino">Marcus Vinícius Rufino</a>, <a href="/de/personen/2147496414-jacob-winter">Jacob Winter</a>, <a href="/de/personen/5469-chor-der-hamburgischen-staatsoper">Chor der Hamburgischen Staatsoper</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a>, <span>Komparserie der Hamburgischen Staatsoper</span></p>
+                        </div>
+                        
+                                                <div class="extra__tags">
+                            Ab 10 Jahren / Klasse 5 &middot; Kombi-Abo (KA3a) &middot; Kombi-Abo (KA3b) &middot; <span class="tag--disabled">7€</span> &nbsp;<span class="tag--disabled">13€</span> &nbsp;<span class="tag--disabled">21€</span> &nbsp;<span class="tag--disabled">38€</span> &nbsp;<span class="tag--disabled">56€</span> &nbsp;71€ &nbsp;83€ &nbsp;95€ &nbsp;109€ &nbsp;122€
+                        </div>
+                        
+                        
+                                                <div class="event__controls">
+
+                            <div class="event__controls__col event__controls__col--left">
+                                <div class="extra__link">
+                                    
+
+    
+
+
+
+
+
+
+<a
+href="/de/programm/oper/1937-dornroeschen"class="btn btn--standard"
+ aria-label="Details">
+
+        <span class="btn__label">Details</span>
+    
+    
+</a>
+                                </div>
+                            </div>
+
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="331047" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                    <div class="ticket-hint"></div>
+                                </div>
+                            
+                            <div class="event__controls__col event__controls__col--right">
+                                                                    
+
+    
+
+
+
+
+
+
+<a
+href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11085"class="btn btn--standard"
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="331047" data-ticket-closed-text="Verkauf geschlossen">
+
+        <span class="btn__label">Tickets</span>
+    
+    
+</a>
+                                
+                                                                    
+
+    
+
+    
+
+
+            
+
+<a
+href="/de/programm/oper/1937-dornroeschen/278452.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 19:00 Uhr zum Kalender hinzufügen">
 
     
         <span class="btn__icon">
@@ -9133,578 +8980,12 @@ href="/de/kalender"class="btn btn--standard"
 
                             
                                                                                                                                                                 
-                                <div class="cal__day" data-day="2026-12-02">
-
-                                    <div class="day__info" data-id="2026-12-02">
-                                        <div class="day__info__inner">
-
-                                                                                        <span class="day__info__today">Heute</span>
-                                            
-                                            <span class="day__info__name">Mittwoch</span>
-                                            <span class="day__info__name_short">Mi</span>
-                                            <span class="day__info__number">2.12.</span>
-                                        </div>
-                                    </div>
-
-                                    <ul class="events-list">
-
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--supporting has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">10:00</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Werkstätten - Rothenburgsort</span>
-                </div>
-
-            </div>
-
-            
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Führung durch die Werkstätten</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>Ein Blick hinter die Kulissen der Kulissen</span>
-            </div>
-                    </div>
-
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                        
-                        
-                                                <div class="extra__tags">
-                            Ab 16 Jahre &middot; 12€
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/details/2147484767-fuehrung-durch-die-werkstaetten"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-            
-
-
-
-
-
-<a
-href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
-
-        <span class="btn__label">Verkauf geschlossen</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/details/2147484767-fuehrung-durch-die-werkstaetten/502358.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 10:00 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">16:30</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Staatsoper, Garderobenfoyer</span>
-                </div>
-
-            </div>
-
-            
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Advents&shy;kalender</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>23 künstlerische Kostbarkeiten</span>
-            </div>
-                    </div>
-
-                <div class="event__supportingprogram">
-            Ukrainische Lieder
-        </div>
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                        
-                        
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/details/687-adventskalender"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-            
-
-
-
-
-
-<a
-href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
-
-        <span class="btn__label">Tickets</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 16:30 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">19:00</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Staatsoper, Großes Haus</span>
-                </div>
-
-            </div>
-
-            
-                        <div class="event__top__right">
-                <div class="event__category"><span>Oper</span></div>
-            </div>
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Il turco in Italia</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>Gioachino Rossini</span>
-            </div>
-                    </div>
-
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                                                <div class="extra__list">
-                            <ul class="production-infos__list production-infos__list--spacious">
-                                                            <li class="production-infos__item">
-                                    <span class="label">Musikalische Leitung</span>
-                                    <span class="content">
-                                                                                <a href="/de/personen/39913263-francesco-lanzillotta">Francesco Lanzillotta</a>
-                                                                            </span>
-                                    </li>
-                                                            <li class="production-infos__item">
-                                    <span class="label">Inszenierung</span>
-                                    <span class="content">
-                                                                                <a href="/de/personen/3496-christof-loy">Christof Loy</a>
-                                                                            </span>
-                                    </li>
-                                                        </ul>
-                        </div>
-                        
-                                                <div class="extra__text">
-                            <p>Mit: <a href="/de/personen/4056-tigran-martirossian">Tigran Martiros&shy;sian</a>, <a href="/de/personen/39912747-julie-fuchs">Julie Fuchs</a>, <a href="/de/personen/39914880-elena-tsallagova">Elena Tsalla&shy;gova</a>, <a href="/de/personen/39916306-marco-filippo-romano">Marco Filippo Romano</a>, <a href="/de/personen/39912431-levy-sekgapane">Levy Sekgapane</a>, <a href="/de/personen/39916007-andrew-hamilton">Andrew Hamilton</a>, <a href="/de/personen/39912864-kady-evanyshyn">Kady Evanyshyn</a>, <a href="/de/personen/39916237-colin-aikins">Colin Aikins</a>, <a href="/de/personen/5469-chor-der-hamburgischen-staatsoper">Chor der Hamburgischen Staatsoper</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
-                        </div>
-                        
-                                                <div class="extra__tags">
-                            Ab 12 Jahren / Klasse 7 &middot; Wochentags-Abo (Mi1) &middot; <span class="tag--disabled">6€</span> &nbsp;12€ &nbsp;19€ &nbsp;35€ &nbsp;51€ &nbsp;64€ &nbsp;76€ &nbsp;87€ &nbsp;99€ &nbsp;112€
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/oper/529-il-turco-in-italia"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                                                            <div class="event__controls__col event__controls__col--center" data-ticket-closes-in="478" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
-                                    <div class="ticket-hint">Onlineverkauf schließt in 8 Min</div>
-                                </div>
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-
-
-
-
-
-
-<a
-href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11202"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="478" data-ticket-closed-text="Verkauf geschlossen">
-
-        <span class="btn__label">Tickets</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/oper/529-il-turco-in-italia/278419.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 19:00 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                        
-                                    </ul>
-                                </div>
-                            
-                                                                                                                                                                
                                 <div class="cal__day" data-day="2026-12-03">
 
                                     <div class="day__info" data-id="2026-12-03">
                                         <div class="day__info__inner">
 
+                                                                                        <span class="day__info__today">Heute</span>
                                             
                                             <span class="day__info__name">Donnerstag</span>
                                             <span class="day__info__name_short">Do</span>
@@ -9767,6 +9048,9 @@ href="/de/programm/oper/529-il-turco-in-italia/278419.ics"class="btn btn--icon b
             </div>
                     </div>
 
+                <div class="event__supportingprogram">
+            Liebesträume in der Adventszeit
+        </div>
         
         
         
@@ -9804,9 +9088,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -9996,9 +9277,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -10188,9 +9466,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -10380,9 +9655,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -10615,7 +9887,7 @@ href="/de/programm/oper/1904-ruslan-und-ljudmila"class="btn btn--standard"
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="335278" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="233847" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -10631,7 +9903,7 @@ href="/de/programm/oper/1904-ruslan-und-ljudmila"class="btn btn--standard"
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11185"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="335278" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="233847" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -10650,6 +9922,398 @@ href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?even
 <a
 href="/de/programm/oper/1904-ruslan-und-ljudmila/278410.ics"class="btn btn--icon btn--icon--square"
  aria-label="Die Veranstaltung am So 6.12.26 um 16:00 Uhr zum Kalender hinzufügen">
+
+    
+        <span class="btn__icon">
+                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
+</svg>
+            </span>
+    
+</a>
+                                                            </div>
+
+                        </div>
+                        
+                    </div>
+                </div>
+            </details>
+        
+    </div>
+
+
+</div>
+                                            </li>
+                                        
+                                    </ul>
+                                </div>
+                            
+                                                                                                                                                                
+                                <div class="cal__day" data-day="2026-12-07">
+
+                                    <div class="day__info" data-id="2026-12-07">
+                                        <div class="day__info__inner">
+
+                                            
+                                            <span class="day__info__name">Montag</span>
+                                            <span class="day__info__name_short">Mo</span>
+                                            <span class="day__info__number">7.12.</span>
+                                        </div>
+                                    </div>
+
+                                    <ul class="events-list">
+
+                                                                                    <li class="event-entry">
+                                                                                                                                                                                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
+    <div class="event__main">
+
+        <div class="event__top">
+
+            <div class="event__top__left">
+
+                
+                
+                <div class="event__datetime">
+                    <span class="event__date">Mo 7.12.26</span>
+                    <span class="event__datetime">16:30</span>
+                </div>
+
+                <div class="event__location">
+                    <span>Staatsoper, Garderobenfoyer</span>
+                </div>
+
+            </div>
+
+            
+            
+        </div>
+
+        <div class="event__text js_detailsTrigger">
+
+            
+                                        
+            <div class="event__title">
+                                <span>Advents&shy;kalender</span>
+                            </div>
+                                    <div class="event__subtitle">
+                <span>23 künstlerische Kostbarkeiten</span>
+            </div>
+                    </div>
+
+        
+        
+        
+    </div>
+
+    
+    <div class="event__extra">
+
+                    <details>
+                <summary>
+                    
+
+    
+
+    
+
+                    
+
+
+<button
+class="btn btn--icon btn--icon--square"
+ aria-label="Mehr Informationen zum Termin anzeigen">
+
+    
+        <span class="btn__icon">
+                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
+            </span>
+    
+</button>
+                </summary>
+                <div class="foldout__content">
+                    <div class="foldout__content__inner">
+
+                                                
+                                                
+                        
+                        
+                        
+                        
+                                                <div class="event__controls">
+
+                            <div class="event__controls__col event__controls__col--left">
+                                <div class="extra__link">
+                                    
+
+    
+
+
+
+
+
+
+<a
+href="/de/programm/details/687-adventskalender"class="btn btn--standard"
+ aria-label="Details">
+
+        <span class="btn__label">Details</span>
+    
+    
+</a>
+                                </div>
+                            </div>
+
+                            
+                            <div class="event__controls__col event__controls__col--right">
+                                                                    
+
+    
+            
+
+
+
+
+
+<a
+href="#"class="btn btn--standard"
+ aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
+
+        <span class="btn__label">Tickets</span>
+    
+    
+</a>
+                                
+                                                                    
+
+    
+
+    
+
+
+            
+
+<a
+href="/de/programm/details/687-adventskalender/502475.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 16:30 Uhr zum Kalender hinzufügen">
+
+    
+        <span class="btn__icon">
+                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
+</svg>
+            </span>
+    
+</a>
+                                                            </div>
+
+                        </div>
+                        
+                    </div>
+                </div>
+            </details>
+        
+    </div>
+
+
+</div>
+                                            </li>
+                                                                                    <li class="event-entry">
+                                                                                                                                                                                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
+    <div class="event__main">
+
+        <div class="event__top">
+
+            <div class="event__top__left">
+
+                
+                
+                <div class="event__datetime">
+                    <span class="event__date">Mo 7.12.26</span>
+                    <span class="event__datetime">19:00</span>
+                </div>
+
+                <div class="event__location">
+                    <span>Staatsoper, Großes Haus</span>
+                </div>
+
+            </div>
+
+            
+                        <div class="event__top__right">
+                <div class="event__category"><span>Oper</span></div>
+            </div>
+            
+        </div>
+
+        <div class="event__text js_detailsTrigger">
+
+            
+                                        
+            <div class="event__title">
+                                <span>Dornröschen</span>
+                            </div>
+                                    <div class="event__subtitle">
+                <span>Engelbert Humperdinck</span>
+            </div>
+                    </div>
+
+        
+                <ul class="event__supportingprogram">
+                            <li>
+                     Einführung 45 Minuten vor der Vorstellung
+                </li>
+                    </ul>
+        
+        
+    </div>
+
+    
+    <div class="event__extra">
+
+                    <details>
+                <summary>
+                    
+
+    
+
+    
+
+                    
+
+
+<button
+class="btn btn--icon btn--icon--square"
+ aria-label="Mehr Informationen zum Termin anzeigen">
+
+    
+        <span class="btn__icon">
+                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
+            </span>
+    
+</button>
+                </summary>
+                <div class="foldout__content">
+                    <div class="foldout__content__inner">
+
+                                                
+                                                
+                                                <div class="extra__list">
+                            <ul class="production-infos__list production-infos__list--spacious">
+                                                            <li class="production-infos__item">
+                                    <span class="label">Musikalische Leitung</span>
+                                    <span class="content">
+                                                                                <a href="/de/personen/39911740-markus-poschner">Markus Poschner</a>
+                                                                            </span>
+                                    </li>
+                                                            <li class="production-infos__item">
+                                    <span class="label">Inszenierung</span>
+                                    <span class="content">
+                                                                                <a href="/de/personen/39916112-anna-bergmann">Anna Bergmann</a>
+                                                                            </span>
+                                    </li>
+                                                        </ul>
+                        </div>
+                        
+                                                <div class="extra__text">
+                            <p>Mit: <a href="/de/personen/39916574-nicole-heesters">Nicole Heesters</a>, <a href="/de/personen/39912957-elbenita-kajtazi">Elbenita Kajtazi</a>, <a href="/de/personen/39916472-franziska-machens">Franziska Machens</a>, <a href="/de/personen/39916575-tim-porath">Tim Porath</a>, <a href="/de/personen/39912547-oleksiy-palchykov">Oleksiy Palchykov</a>, <a href="/de/personen/2147496474-stepanka-pucalkova">Štěpánka Pučálková</a>, <a href="/de/personen/2147496291-philipp-plessmann">Philipp Plessmann</a>, <a href="/de/personen/39912231-narea-son">Narea Son</a>, <a href="/de/personen/39912864-kady-evanyshyn">Kady Evanyshyn</a>, <a href="/de/personen/1991-katja-pieweck">Katja Pieweck</a>, <a href="/de/personen/39915363-pavla-mlcakova">Pavla Mlčáková</a>, <a href="/de/personen/39915039-clara-kunzke">Clara Kunzke</a>, <a href="/de/personen/39916516-brigitta-listra">Brigitta Listra</a>, <a href="/de/personen/2147496357-lindsey-reynolds">Lindsey Reynolds</a>, <a href="/de/personen/39911749-ida-aldrian">Ida Aldrian</a>, <a href="/de/personen/5166-veselina-teneva">Veselina Teneva</a>, <a href="/de/personen/39916464-mariana-poltorak">Mariana Poltorak</a>, <a href="/de/personen/39912401-malgorzata-bak">Malgorzata Bak</a>, <a href="/de/personen/39916517-ines-lopez-fernandez">Inés López Fernández</a>, <a href="/de/personen/2147496400-aristeo-audollent">Aristeo Audollent</a>, <a href="/de/personen/2147496401-ruezgar-ayaz">Rüzgar Ayaz</a>, <a href="/de/personen/2147496402-jacob-barrow">Jacob Barrow</a>, <a href="/de/personen/2147496403-arthur-cadet">Arthur Cadet</a>, <a href="/de/personen/2147496404-paul-cohen">Paul Cohen</a>, <a href="/de/personen/2147496405-giulio-commerso">Giulio Commerso</a>, <a href="/de/personen/2147496406-jules-duesener">Jules Düsener</a>, <a href="/de/personen/2147496407-federico-gatta">Federico Gatta</a>, <a href="/de/personen/2147496408-mihail-moisei">Mihail Moisei</a>, <a href="/de/personen/2147496409-jo-nakamura">Jo Nakamura</a>, <a href="/de/personen/2147496410-ephraim-owusu">Ephraim Owusu</a>, <a href="/de/personen/2147496429-zane-robinson">Zane Robinson</a>, <a href="/de/personen/2147496411-andrea-rubino">Andrea Rubino</a>, <a href="/de/personen/2147496412-victor-hugo-santos">Victor Hugo Santos</a>, <a href="/de/personen/2147496413-marcus-vinicius-rufino">Marcus Vinícius Rufino</a>, <a href="/de/personen/2147496414-jacob-winter">Jacob Winter</a>, <a href="/de/personen/5469-chor-der-hamburgischen-staatsoper">Chor der Hamburgischen Staatsoper</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a>, <span>Komparserie der Hamburgischen Staatsoper</span></p>
+                        </div>
+                        
+                                                <div class="extra__tags">
+                            Ab 10 Jahren / Klasse 5 &middot; Kombi-Abo (KA3a) &middot; Kombi-Abo (KA3b) &middot; <span class="tag--disabled">7€</span> &nbsp;<span class="tag--disabled">13€</span> &nbsp;<span class="tag--disabled">21€</span> &nbsp;<span class="tag--disabled">38€</span> &nbsp;<span class="tag--disabled">56€</span> &nbsp;71€ &nbsp;83€ &nbsp;95€ &nbsp;109€ &nbsp;122€
+                        </div>
+                        
+                        
+                                                <div class="event__controls">
+
+                            <div class="event__controls__col event__controls__col--left">
+                                <div class="extra__link">
+                                    
+
+    
+
+
+
+
+
+
+<a
+href="/de/programm/oper/1937-dornroeschen"class="btn btn--standard"
+ aria-label="Details">
+
+        <span class="btn__label">Details</span>
+    
+    
+</a>
+                                </div>
+                            </div>
+
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="331047" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                    <div class="ticket-hint"></div>
+                                </div>
+                            
+                            <div class="event__controls__col event__controls__col--right">
+                                                                    
+
+    
+
+
+
+
+
+
+<a
+href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11085"class="btn btn--standard"
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="331047" data-ticket-closed-text="Verkauf geschlossen">
+
+        <span class="btn__label">Tickets</span>
+    
+    
+</a>
+                                
+                                                                    
+
+    
+
+    
+
+
+            
+
+<a
+href="/de/programm/oper/1937-dornroeschen/278452.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 19:00 Uhr zum Kalender hinzufügen">
 
     
         <span class="btn__icon">
@@ -10709,207 +10373,12 @@ href="/de/kalender/oper"class="btn btn--standard"
 
                             
                                                                                                                                                                 
-                                <div class="cal__day" data-day="2026-12-02">
-
-                                    <div class="day__info" data-id="2026-12-02">
-                                        <div class="day__info__inner">
-
-                                                                                        <span class="day__info__today">Heute</span>
-                                            
-                                            <span class="day__info__name">Mittwoch</span>
-                                            <span class="day__info__name_short">Mi</span>
-                                            <span class="day__info__number">2.12.</span>
-                                        </div>
-                                    </div>
-
-                                    <ul class="events-list">
-
-                                                                                    <li class="event-entry">
-                                                                                                                                                                                                    
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
-    <div class="event__main">
-
-        <div class="event__top">
-
-            <div class="event__top__left">
-
-                
-                
-                <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
-                    <span class="event__datetime">16:30</span>
-                </div>
-
-                <div class="event__location">
-                    <span>Staatsoper, Garderobenfoyer</span>
-                </div>
-
-            </div>
-
-            
-            
-        </div>
-
-        <div class="event__text js_detailsTrigger">
-
-            
-                                        
-            <div class="event__title">
-                                <span>Advents&shy;kalender</span>
-                            </div>
-                                    <div class="event__subtitle">
-                <span>23 künstlerische Kostbarkeiten</span>
-            </div>
-                    </div>
-
-                <div class="event__supportingprogram">
-            Ukrainische Lieder
-        </div>
-        
-        
-        
-    </div>
-
-    
-    <div class="event__extra">
-
-                    <details>
-                <summary>
-                    
-
-    
-
-    
-
-                    
-
-
-<button
-class="btn btn--icon btn--icon--square"
- aria-label="Mehr Informationen zum Termin anzeigen">
-
-    
-        <span class="btn__icon">
-                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
-            </span>
-    
-</button>
-                </summary>
-                <div class="foldout__content">
-                    <div class="foldout__content__inner">
-
-                                                
-                                                
-                        
-                        
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
-                        
-                        
-                                                <div class="event__controls">
-
-                            <div class="event__controls__col event__controls__col--left">
-                                <div class="extra__link">
-                                    
-
-    
-
-
-
-
-
-
-<a
-href="/de/programm/details/687-adventskalender"class="btn btn--standard"
- aria-label="Details">
-
-        <span class="btn__label">Details</span>
-    
-    
-</a>
-                                </div>
-                            </div>
-
-                            
-                            <div class="event__controls__col event__controls__col--right">
-                                                                    
-
-    
-            
-
-
-
-
-
-<a
-href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
-
-        <span class="btn__label">Tickets</span>
-    
-    
-</a>
-                                
-                                                                    
-
-    
-
-    
-
-
-            
-
-<a
-href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 16:30 Uhr zum Kalender hinzufügen">
-
-    
-        <span class="btn__icon">
-                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
-</svg>
-            </span>
-    
-</a>
-                                                            </div>
-
-                        </div>
-                        
-                    </div>
-                </div>
-            </details>
-        
-    </div>
-
-
-</div>
-                                            </li>
-                                        
-                                    </ul>
-                                </div>
-                            
-                                                                                                                                                                
                                 <div class="cal__day" data-day="2026-12-03">
 
                                     <div class="day__info" data-id="2026-12-03">
                                         <div class="day__info__inner">
 
+                                                                                        <span class="day__info__today">Heute</span>
                                             
                                             <span class="day__info__name">Donnerstag</span>
                                             <span class="day__info__name_short">Do</span>
@@ -11155,6 +10624,9 @@ href="/de/programm/ballett/3053-balletttester-innen/502300.ics"class="btn btn--i
             </div>
                     </div>
 
+                <div class="event__supportingprogram">
+            Liebesträume in der Adventszeit
+        </div>
         
         
         
@@ -11192,9 +10664,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -11384,9 +10853,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -11614,7 +11080,7 @@ href="/de/programm/oper/2011-sneak-klub"class="btn btn--standard"
 
 <a
 href="#"class="btn btn--standard"
- aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="166078" data-ticket-closed-text="Verkauf geschlossen">
+ aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="64647" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Ausverkauft</span>
     
@@ -11937,9 +11403,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -12143,7 +11606,7 @@ class="btn btn--icon btn--icon--square"
                         
                         
                                                 <div class="extra__text">
-                            <p>Mit: <a href="/de/personen/1171-thomas-hampson">Thomas Hampson</a>, <a href="/de/personen/1023-silvia-azzoni">Silvia Azzoni</a>, <a href="/de/personen/2147484943-charlotte-larzelere">Charlotte Larzelere</a>, <a href="/de/personen/1067-alexandre-riabko">Alexandre Riabko</a>, <a href="/de/personen/2147496248-callum-linnane">Callum Linnane</a>, <a href="/de/personen/3269-anna-laudere">Anna Laudere</a>, <a href="/de/personen/39912365-futaba-ishizaki">Futaba Ishizaki</a>, <a href="/de/personen/2147484505-florian-pohl">Florian Pohl</a>, <a href="/de/personen/2147485680-daniele-bonelli">Daniele Bonelli</a>, <a href="/de/personen/2147485073-ana-torrequebrada">Ana Torrequebrada</a>, <a href="/de/personen/2147485316-louis-musin">Louis Musin</a>, <a href="/de/personen/2147485678-evan-l-039-hirondelle">Evan L&#039;Hirondelle</a>, <a href="/de/personen/2147485335-francesco-cortese">Francesco Cortese</a>, <a href="/de/personen/2147485313-paula-iniesta">Paula Iniesta</a>, <a href="/de/personen/39912273-nathan-brock">Nathan Brock</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
+                            <p>Mit: <a href="/de/personen/1171-thomas-hampson">Thomas Hampson</a>, <a href="/de/personen/1023-silvia-azzoni">Silvia Azzoni</a>, <a href="/de/personen/2147484943-charlotte-larzelere">Charlotte Larzelere</a>, <a href="/de/personen/1067-alexandre-riabko">Alexandre Riabko</a>, <a href="/de/personen/2147496248-callum-linnane">Callum Linnane</a>, <a href="/de/personen/3269-anna-laudere">Anna Laudere</a>, <a href="/de/personen/39912365-futaba-ishizaki">Futaba Ishizaki</a>, <a href="/de/personen/2147484505-florian-pohl">Florian Pohl</a>, <a href="/de/personen/2147485680-daniele-bonelli">Daniele Bonelli</a>, <a href="/de/personen/2147485073-ana-torrequebrada">Ana Torrequebrada</a>, <a href="/de/personen/2147485316-louis-musin">Louis Musin</a>, <a href="/de/personen/2147485678-evan-l-039-hirondelle">Evan L&#039;Hirondelle</a>, <a href="/de/personen/2147485335-francesco-cortese">Francesco Cortese</a>, <a href="/de/personen/2147485313-paula-iniesta">Paula Iniesta</a>, <span>Ensemble des Hamburg Ballett</span>, <span>Ensemble des Hamburg Ballett</span>, <a href="/de/personen/39912273-nathan-brock">Nathan Brock</a>, <a href="/de/personen/1929-philharmonisches-staatsorchester-hamburg">Philhar&shy;mo&shy;nisches Staats&shy;orchester Hamburg</a></p>
                         </div>
                         
                                                 <div class="extra__tags">
@@ -12175,7 +11638,7 @@ href="/de/programm/ballett/1905-neue-welten"class="btn btn--standard"
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="256078" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="154647" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -12191,7 +11654,7 @@ href="/de/programm/ballett/1905-neue-welten"class="btn btn--standard"
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11154"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="256078" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="154647" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -12341,9 +11804,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -12428,49 +11888,16 @@ href="/de/programm/details/687-adventskalender/502474.ics"class="btn btn--icon b
                                     </ul>
                                 </div>
                             
-                        </div>
-
-                        <div class="cal__more">
-                                                                                        
-                            
-
-    
-
-
-
-
-
-
-<a
-href="/de/kalender/ballett"class="btn btn--standard"
->
-
-        <span class="btn__label">Alle Termine im Kalender</span>
-    
-    
-</a>
-                        </div>
-
-                    </div>
-
-                </div>
-                            <div class="cal__category" data-id="concert">
-                    <div class="cal__category__wrapper">
-
-                        <div class="cal__category__inner">
-
-                            
                                                                                                                                                                 
-                                <div class="cal__day" data-day="2026-12-02">
+                                <div class="cal__day" data-day="2026-12-07">
 
-                                    <div class="day__info" data-id="2026-12-02">
+                                    <div class="day__info" data-id="2026-12-07">
                                         <div class="day__info__inner">
 
-                                                                                        <span class="day__info__today">Heute</span>
                                             
-                                            <span class="day__info__name">Mittwoch</span>
-                                            <span class="day__info__name_short">Mi</span>
-                                            <span class="day__info__number">2.12.</span>
+                                            <span class="day__info__name">Montag</span>
+                                            <span class="day__info__name_short">Mo</span>
+                                            <span class="day__info__number">7.12.</span>
                                         </div>
                                     </div>
 
@@ -12503,7 +11930,7 @@ href="/de/kalender/ballett"class="btn btn--standard"
                 
                 
                 <div class="event__datetime">
-                    <span class="event__date">Mi 2.12.26</span>
+                    <span class="event__date">Mo 7.12.26</span>
                     <span class="event__datetime">16:30</span>
                 </div>
 
@@ -12529,9 +11956,6 @@ href="/de/kalender/ballett"class="btn btn--standard"
             </div>
                     </div>
 
-                <div class="event__supportingprogram">
-            Ukrainische Lieder
-        </div>
         
         
         
@@ -12569,9 +11993,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -12628,8 +12049,8 @@ href="#"class="btn btn--standard"
             
 
 <a
-href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon btn--icon--square"
- aria-label="Die Veranstaltung am Mi 2.12.26 um 16:30 Uhr zum Kalender hinzufügen">
+href="/de/programm/details/687-adventskalender/502475.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 16:30 Uhr zum Kalender hinzufügen">
 
     
         <span class="btn__icon">
@@ -12656,12 +12077,45 @@ href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon b
                                     </ul>
                                 </div>
                             
+                        </div>
+
+                        <div class="cal__more">
+                                                                                        
+                            
+
+    
+
+
+
+
+
+
+<a
+href="/de/kalender/ballett"class="btn btn--standard"
+>
+
+        <span class="btn__label">Alle Termine im Kalender</span>
+    
+    
+</a>
+                        </div>
+
+                    </div>
+
+                </div>
+                            <div class="cal__category" data-id="concert">
+                    <div class="cal__category__wrapper">
+
+                        <div class="cal__category__inner">
+
+                            
                                                                                                                                                                 
                                 <div class="cal__day" data-day="2026-12-03">
 
                                     <div class="day__info" data-id="2026-12-03">
                                         <div class="day__info__inner">
 
+                                                                                        <span class="day__info__today">Heute</span>
                                             
                                             <span class="day__info__name">Donnerstag</span>
                                             <span class="day__info__name_short">Do</span>
@@ -12724,6 +12178,9 @@ href="/de/programm/details/687-adventskalender/502470.ics"class="btn btn--icon b
             </div>
                     </div>
 
+                <div class="event__supportingprogram">
+            Liebesträume in der Adventszeit
+        </div>
         
         
         
@@ -12761,9 +12218,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -12953,9 +12407,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -13162,7 +12613,7 @@ href="/de/programm/konzert/2147484971-club-zone-schall-und-rau-s-ch"class="btn b
                                 </div>
                             </div>
 
-                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="169678" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
+                                                            <div class="event__controls__col event__controls__col--center" style="display:none" data-ticket-closes-in="68247" data-ticket-closed-text="" data-ticket-countdown="120" data-ticket-countdown-text="Onlineverkauf schließt in %d Min">
                                     <div class="ticket-hint"></div>
                                 </div>
                             
@@ -13178,7 +12629,7 @@ href="/de/programm/konzert/2147484971-club-zone-schall-und-rau-s-ch"class="btn b
 
 <a
 href="https://webshop.die-hamburgische-staatsoper.de/webshop/webticket/shop?event=11502"class="btn btn--standard"
- aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="169678" data-ticket-closed-text="Verkauf geschlossen">
+ aria-label="Link zum externen Ticketshop"  data-ticket-closes-in="68247" data-ticket-closed-text="Verkauf geschlossen">
 
         <span class="btn__label">Tickets</span>
     
@@ -13328,9 +12779,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -13520,9 +12968,6 @@ class="btn btn--icon btn--icon--square"
                                                 
                         
                         
-                                                <div class="extra__tags">
-                            Ab 4 Jahre
-                        </div>
                         
                         
                                                 <div class="event__controls">
@@ -13581,6 +13026,195 @@ href="#"class="btn btn--standard"
 <a
 href="/de/programm/details/687-adventskalender/502474.ics"class="btn btn--icon btn--icon--square"
  aria-label="Die Veranstaltung am So 6.12.26 um 12:00 Uhr zum Kalender hinzufügen">
+
+    
+        <span class="btn__icon">
+                     <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0.490234 0.903717H3.48195V0.203125H4.97781V0.903717H10.9423V0.203125H12.4382V0.903717H15.4299V7.68242C14.5841 7.22798 13.6374 7.00076 12.5896 7.00076C12.0595 7.00076 11.523 7.07334 10.9802 7.21851C10.4374 7.36368 9.964 7.56249 9.56006 7.81496V7.47413H6.36006V9.97354H7.72337C7.55927 10.327 7.42672 10.7057 7.32574 11.1096H6.36006V13.609H7.36361C7.48984 14.1266 7.70443 14.6378 8.00739 15.1428H0.490234V0.903717ZM5.22396 13.609V11.1096H2.02396V13.609H5.22396ZM5.22396 9.97354V7.47413H2.02396V9.97354H5.22396ZM5.22396 6.33804V3.83863H2.02396V6.33804H5.22396ZM12.5896 16.2031C11.8827 16.2031 11.2295 16.0264 10.6299 15.6729C10.0303 15.3195 9.55375 14.8461 9.20029 14.2528C8.84684 13.6595 8.67012 13.0094 8.67012 12.3025C8.67012 11.5956 8.84684 10.9424 9.20029 10.3428C9.55375 9.74316 10.0303 9.26979 10.6299 8.92265C11.2295 8.57551 11.8827 8.40194 12.5896 8.40194C13.2965 8.40194 13.9498 8.57551 14.5494 8.92265C15.149 9.26979 15.6255 9.74316 15.979 10.3428C16.3324 10.9424 16.5092 11.5956 16.5092 12.3025C16.5092 13.0094 16.3324 13.6595 15.979 14.2528C15.6255 14.8461 15.149 15.3195 14.5494 15.6729C13.9498 16.0264 13.2965 16.2031 12.5896 16.2031ZM13.1577 15.086V12.8706H15.392V11.7534H13.1577V9.5191H12.0405V11.7534H9.80621V12.8706H12.0405V15.086H13.1577ZM9.56006 6.33804V3.83863H6.36006V6.33804H9.56006ZM13.8962 6.33804V3.83863H10.6962V6.33804H13.8962Z" fill="black"/>
+</svg>
+            </span>
+    
+</a>
+                                                            </div>
+
+                        </div>
+                        
+                    </div>
+                </div>
+            </details>
+        
+    </div>
+
+
+</div>
+                                            </li>
+                                        
+                                    </ul>
+                                </div>
+                            
+                                                                                                                                                                
+                                <div class="cal__day" data-day="2026-12-07">
+
+                                    <div class="day__info" data-id="2026-12-07">
+                                        <div class="day__info__inner">
+
+                                            
+                                            <span class="day__info__name">Montag</span>
+                                            <span class="day__info__name_short">Mo</span>
+                                            <span class="day__info__number">7.12.</span>
+                                        </div>
+                                    </div>
+
+                                    <ul class="events-list">
+
+                                                                                    <li class="event-entry">
+                                                                                                                                                                                                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="block block--event block--event--small block--event--main has-extra" data-ticket-status="default">
+    <div class="event__main">
+
+        <div class="event__top">
+
+            <div class="event__top__left">
+
+                
+                
+                <div class="event__datetime">
+                    <span class="event__date">Mo 7.12.26</span>
+                    <span class="event__datetime">16:30</span>
+                </div>
+
+                <div class="event__location">
+                    <span>Staatsoper, Garderobenfoyer</span>
+                </div>
+
+            </div>
+
+            
+            
+        </div>
+
+        <div class="event__text js_detailsTrigger">
+
+            
+                                        
+            <div class="event__title">
+                                <span>Advents&shy;kalender</span>
+                            </div>
+                                    <div class="event__subtitle">
+                <span>23 künstlerische Kostbarkeiten</span>
+            </div>
+                    </div>
+
+        
+        
+        
+    </div>
+
+    
+    <div class="event__extra">
+
+                    <details>
+                <summary>
+                    
+
+    
+
+    
+
+                    
+
+
+<button
+class="btn btn--icon btn--icon--square"
+ aria-label="Mehr Informationen zum Termin anzeigen">
+
+    
+        <span class="btn__icon">
+                     <span class="btn__icon__plus">+</span><span class="btn__icon__minus">–</span>
+            </span>
+    
+</button>
+                </summary>
+                <div class="foldout__content">
+                    <div class="foldout__content__inner">
+
+                                                
+                                                
+                        
+                        
+                        
+                        
+                                                <div class="event__controls">
+
+                            <div class="event__controls__col event__controls__col--left">
+                                <div class="extra__link">
+                                    
+
+    
+
+
+
+
+
+
+<a
+href="/de/programm/details/687-adventskalender"class="btn btn--standard"
+ aria-label="Details">
+
+        <span class="btn__label">Details</span>
+    
+    
+</a>
+                                </div>
+                            </div>
+
+                            
+                            <div class="event__controls__col event__controls__col--right">
+                                                                    
+
+    
+            
+
+
+
+
+
+<a
+href="#"class="btn btn--standard"
+ aria-disabled="true" tabindex="-1" aria-label="Link zum externen Ticketshop">
+
+        <span class="btn__label">Tickets</span>
+    
+    
+</a>
+                                
+                                                                    
+
+    
+
+    
+
+
+            
+
+<a
+href="/de/programm/details/687-adventskalender/502475.ics"class="btn btn--icon btn--icon--square"
+ aria-label="Die Veranstaltung am Mo 7.12.26 um 16:30 Uhr zum Kalender hinzufügen">
 
     
         <span class="btn__icon">
@@ -14017,84 +13651,7 @@ href="https://www.die-hamburgische-staatsoper.de/de/artikel/international-opera-
 
     
                                 
-                                                                <div class="block block--teaser block--teaser--narrow block--teaser--titlesize-small" style="">
-                            <div class="block__content block__content--image">
-                    <div class="image">
-
-                        
-
-        
-    
-                                                            
-                
-
-    
-    
-                
-                
-        
-                                
-                
-    
-                                            
-        
-
-    <img
-        data-srcset="/images/2._Kammerkonzert_web2.jpg?w=1728 1728w,
-    /images/2._Kammerkonzert_web2.jpg?w=1280 1280w,
-    /images/2._Kammerkonzert_web2.jpg?w=768 768w,
-    /images/2._Kammerkonzert_web2.jpg?w=375 375w"
-    sizes="(min-width: 1728px) 100vw,
-    (min-width: 1280px) 100vw,
-    (min-width: 768px) 100vw,
-    (min-width: 375px) 100vw,
-    100vw"
-    src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw=="
-    data-src="/images/2._Kammerkonzert_web2.jpg?w=375"
-        alt="Konradin Seitzer, Olivia Jeremias und Bogdan Dumitraşcu"
-    class="lozad "
-    data-ratio="1.7463333333333"
-    data-orientation="landscape"
-    data-size="12"
-    style="--ratio-intrinsic:1.7463333333333;"
-    
-    />
-
-</div>
-                </div>
-                        <div class="block__content block__content--text">
-                <div class="title" style="--color-text: #8f5ce5;">Ein Werk, zwei Deutungen, Zwei Konzerterlebnisse</div>
-                <div class="text">
-                    <p><a href="https://www.die-hamburgische-staatsoper.de/de/personen/5083-olivia-jeremias">Olivia Jeremias</a>, <a href="https://www.die-hamburgische-staatsoper.de/de/personen/39911971-konradin-seitzer">Konradin Seitzer</a> und <a href="https://www.die-hamburgische-staatsoper.de/de/personen/39915450-bogdan-dumitrascu">Bogdan Dumitraşcu</a> im Gespräch mit Svenja Tschirner</p>
-
-                                        
-
-    
-
-
-
-
-
-
-<a
-href="https://www.die-hamburgische-staatsoper.de/de/artikel/ein-werk-zwei-deutungen-zwei-konzerterlebnisse"class="btn btn--standard"
- aria-label="Zum Interview">
-
-        <span class="btn__label">Zum Interview</span>
-    
-    
-</a>
-                                    </div>
-            </div>
-        </div>
-
-    
-    
-            
-
-    
-                                
-                                                                <div class="block block--teaser block--teaser--narrow-2cols-imageleft block--teaser--titlesize-small" style="">
+                                                                <div class="block block--teaser block--teaser--wide-2cols-imageright block--teaser--titlesize-small" style="">
                             <div class="block__content block__content--image">
                     <div class="image">
 
@@ -14835,29 +14392,29 @@ href="/de/newsletter"class="btn btn--standard"
 </footer>
 
     
-    <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" defer src="/scripts/csp-handlers.js?v=20260924235817"></script>
-            <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/cash.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/jquery-3.7.1.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/jquery.form.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/dragscroll.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/fastclick.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/splide.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/ScrollToPlugin.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/ScrollTrigger.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/snappy.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/lozad.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/marquee.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/gsap.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/imagesloaded.pkgd.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/lottie.min.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/details.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/reveal.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/fittext.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/vendor/tabs.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/layer.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" src="/scripts/calendar-filter.js"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" type="module" src="/scripts/vue/nav-search.js?v=20261111213618"></script>
-        <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" defer src="/scripts/main.js?v=20261013114300"></script>
-                <script nonce="8BsSjZcRmhVnQ9Z5GlYBkg==" defer src="/scripts/ticket-sale-stop.js?v=20261014155128"></script>
+    <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" defer src="/scripts/csp-handlers.js?v=20260924235817"></script>
+            <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/cash.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/jquery-3.7.1.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/jquery.form.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/dragscroll.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/fastclick.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/splide.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/ScrollToPlugin.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/ScrollTrigger.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/snappy.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/lozad.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/marquee.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/gsap.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/imagesloaded.pkgd.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/lottie.min.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/details.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/reveal.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/fittext.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/vendor/tabs.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/layer.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" src="/scripts/calendar-filter.js"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" type="module" src="/scripts/vue/nav-search.js?v=20261203101128"></script>
+        <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" defer src="/scripts/main.js?v=20261203101123"></script>
+                <script nonce="4C4bLaxqbiHLTYDvYcC8mQ==" defer src="/scripts/ticket-sale-stop.js?v=20261014155128"></script>
     </body>
 </html>
