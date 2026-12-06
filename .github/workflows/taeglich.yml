@@ -13,6 +13,12 @@ on:
 permissions:
   contents: write
 
+# Nie zwei Läufe gleichzeitig: GitHub startet beide Cron-Zeiten oft verspätet zusammen. Der zweite
+# Lauf wartet dann, sieht danach das fertige heute.json und überspringt sich.
+concurrency:
+  group: heute-laeuft
+  cancel-in-progress: false
+
 jobs:
   abruf:
     runs-on: ubuntu-latest
@@ -50,7 +56,8 @@ jobs:
           git add heute.json vortag.json diagnose || git add heute.json vortag.json
           git commit -m "Heute läuft: ${{ steps.zeit.outputs.ziel }}" || echo "Keine Änderung"
           for versuch in 1 2 3; do
-            git pull --rebase origin main && git push && exit 0
+            git pull --rebase -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
             echo "Push fehlgeschlagen (Versuch $versuch), neuer Versuch"
             sleep 5
           done
