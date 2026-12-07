@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-07",
- "stand": "2026-12-07T03:32+01:00",
+ "stand": "2026-12-07T04:02+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -367,14 +367,14 @@
   },
   "m-gp": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
+    "https://www.gaertnerplatztheater.de/de/spielplan -> 404",
+    "https://www.gaertnerplatztheater.de/programm -> 404",
+    "https://www.gaertnerplatztheater.de/de/programm -> 404",
+    "https://www.gaertnerplatztheater.de/kalender -> 404",
+    "https://www.gaertnerplatztheater.de/de/kalender -> 404",
+    "https://www.gaertnerplatztheater.de/termine -> 404"
    ]
   },
   "m-mph": {
@@ -711,14 +711,14 @@
   },
   "hh-abk": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.abaton.de/programm -> ConnectTimeout",
-    "https://www.abaton.de/spielplan -> ConnectTimeout",
-    "https://www.abaton.de/de/spielplan -> ConnectTimeout",
-    "https://www.abaton.de/de/programm -> ConnectTimeout",
-    "https://www.abaton.de/kalender -> ConnectTimeout",
-    "https://www.abaton.de/de/kalender -> ConnectTimeout"
+    "https://www.abaton.de/programm -> 403",
+    "https://www.abaton.de/spielplan -> 404",
+    "https://www.abaton.de/de/spielplan -> 404",
+    "https://www.abaton.de/de/programm -> 404",
+    "https://www.abaton.de/kalender -> 404",
+    "https://www.abaton.de/de/kalender -> 404"
    ]
   },
   "hh-3001": {
@@ -740,14 +740,14 @@
   },
   "hh-bmv": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.b-movie.de/ -> ConnectTimeout",
-    "https://www.b-movie.de/spielplan -> ConnectTimeout",
-    "https://www.b-movie.de/de/spielplan -> ConnectTimeout",
-    "https://www.b-movie.de/programm -> ConnectTimeout",
-    "https://www.b-movie.de/de/programm -> ConnectTimeout",
-    "https://www.b-movie.de/kalender -> ConnectTimeout"
+    "https://www.b-movie.de/spielplan -> 404",
+    "https://www.b-movie.de/de/spielplan -> 404",
+    "https://www.b-movie.de/de/programm -> 404",
+    "https://www.b-movie.de/kalender -> 404",
+    "https://www.b-movie.de/de/kalender -> 404",
+    "https://www.b-movie.de/termine -> 404"
    ]
   },
   "hh-zei": {

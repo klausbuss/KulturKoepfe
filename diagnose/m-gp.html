@@ -558,7 +558,7 @@
                                 <div class="d-flex input-daterange justify-content-between">
                                     <div class="dateRangeFromContainer position-relative w-40">
                                         <label class="visually-hidden" for="dateRangeForm">von</label>
-                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-03" aria-label="Von">
+                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-07" aria-label="Von">
                                     </div>
                                     <label for="dateRangeUntil" class="input-group-addon p-2 my-1">&nbsp;bis&nbsp;</label>
                                     <div class="w-40">
@@ -584,7 +584,6 @@
                     <div class="accordion-body">
                         <select name="produktionen" class="form-select w-100 filter" id="produktionsFilter">
                             <option value="">Bitte wählen</option>
-                                                            <option value="1018">»It's the most wonderful time of the year«</option>
                                                             <option value="1066">Als Hitler das rosa Kaninchen stahl</option>
                                                             <option value="1071">Ariadne auf Naxos</option>
                                                             <option value="996">Aschenbrödel</option>
@@ -841,7 +840,7 @@ if (Cookies.get('filterProduktion')) {
     }
 }
 
-var filter = filter("#spielplan", false, "2026-12-03", "2027-07-29");
+var filter = filter("#spielplan", false, "2026-12-07", "2027-07-29");
 
 function spielplanNachladen(letzterTermin = 0) {
     if (!stopSpielplanLoading) {
