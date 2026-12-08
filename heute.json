@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-08",
- "stand": "2026-12-08T08:07+01:00",
+ "stand": "2026-12-08T08:30+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -273,10 +273,24 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Signa"
+     "zeit": "15:00",
+     "titel": "Juha Valkeapää: Trumpit",
+     "url": "https://kampnagel.de/produktionen/juha-valkeapaeae-trumpit"
     },
     {
-     "titel": "Sounding Situations"
+     "zeit": "18:00",
+     "titel": "Signa: Ich lüge, um zu weinen",
+     "url": "https://kampnagel.de/produktionen/kandthecity-signa-ich-lüge-um-zu-weinen"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Sounding Situations: Secret Sun",
+     "url": "https://kampnagel.de/produktionen/kandthecity-sounding-situations"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "Convoi Exceptionnel: Detached from others",
+     "url": "https://kampnagel.de/produktionen/convoi-exceptionnel"
     }
    ],
    "quelle": "https://kampnagel.de/",
