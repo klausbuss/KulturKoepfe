@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-10",
- "stand": "2026-12-10T10:36+01:00",
+ "stand": "2026-12-10T11:03+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -76,7 +76,7 @@
     {
      "zeit": "19:00",
      "titel": "Einblicke: Open Space",
-     "url": "https://www.berliner-ensemble.de/inszenierung/einblicke-open-space"
+     "url": "https://www.berliner-ensemble.de/index.php/inszenierung/einblicke-open-space"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -190,16 +190,16 @@
    "format": "html-time"
   },
   "ph": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "20:00",
-     "titel": "Marek Janowski dirigiert Bruckners Achte",
-     "url": "https://www.berliner-philharmoniker.de/konzerte/kalender/57074/"
-    }
-   ],
-   "quelle": "https://www.berliner-philharmoniker.de/",
-   "format": "html-time"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.berliner-philharmoniker.de/spielplan -> 403",
+    "https://www.berliner-philharmoniker.de/de/spielplan -> 403",
+    "https://www.berliner-philharmoniker.de/programm -> 403",
+    "https://www.berliner-philharmoniker.de/de/programm -> 403",
+    "https://www.berliner-philharmoniker.de/kalender -> 403",
+    "https://www.berliner-philharmoniker.de/de/kalender -> 403"
+   ]
   },
   "kh": {
    "status": "fehler",
@@ -1719,34 +1719,16 @@
    "format": "html-zeitraum"
   },
   "m-lb": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "Shifting the Silence. Die Stille verschieben. Gegenwartskunst im Lenbachhaus",
-     "von": "2025-10-14",
-     "bis": "2027-01-31",
-     "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/shifting-the-silence"
-    },
-    {
-     "titel": "Maria Jarema. Revolutionäre Kommissarin der Abstraktion",
-     "von": "2026-10-27",
-     "bis": "2027-04-25",
-     "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/maria-jarema"
-    },
-    {
-     "titel": "Über die Welt hinaus. Der Blaue Reiter",
-     "von": "2026-03-10",
-     "bis": "2027-09-05",
-     "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/ueber-die-welt-hinaus-der-blaue-reiter"
-    },
-    {
-     "titel": "Was zu verschwinden droht, wird Bild. Mensch – Natur – Kunst",
-     "bis": "2028-01-31",
-     "url": "https://www.lenbachhaus.de/programm/ausstellungen/detail/was-zu-verschwinden-droht-wird-bild"
-    }
-   ],
-   "quelle": "https://www.lenbachhaus.de/programm/ausstellungen",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.lenbachhaus.de/entdecken/ausstellungen -> ReadTimeout",
+    "https://www.lenbachhaus.de/ausstellungen -> ReadTimeout",
+    "https://www.lenbachhaus.de/de/ausstellungen -> ReadTimeout",
+    "https://www.lenbachhaus.de/ausstellungen/aktuell -> ReadTimeout",
+    "https://www.lenbachhaus.de/exhibitions -> ReadTimeout",
+    "https://www.lenbachhaus.de/en/exhibitions -> ReadTimeout"
+   ]
   },
   "m-dm": {
    "status": "fehler",
