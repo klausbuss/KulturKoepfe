@@ -153,6 +153,7 @@ MUSEEN = {
     "b-hkw": ("hkw.de", ["https://www.hkw.de/programm"]),
     "b-gb":  ("berlinerfestspiele.de", ["https://www.berlinerfestspiele.de/gropius-bau"]),
     "b-fut": ("futurium.de", ["https://futurium.de/de/ausstellung"]),
+    "b-exil": ("exilmuseum.berlin", ["https://exilmuseum.berlin/"]),
     # Hamburg
     "hh-kh":    ("hamburger-kunsthalle.de", ["https://www.hamburger-kunsthalle.de/ausstellungen"]),
     "hh-mkg":   ("mkg-hamburg.de", ["https://www.mkg-hamburg.de/ausstellungen"]),
