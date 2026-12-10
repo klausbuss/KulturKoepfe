@@ -696,7 +696,7 @@ holeJson("heute.json").then(async d=>{
 const STAEDTE = {berlin:"Berlins", hamburg:"Hamburgs", muenchen:"Münchens", wien:"Wiens", frankfurt:"Frankfurts"};
 const imOrt = h => h.stadt===state.stadt;
 // Diese Häuser stehen in ihrer Liste ganz oben (Reihenfolge = Rang), alle anderen behalten ihre Reihenfolge
-const NACH_OBEN = ["ko","b-hkw","bf"];
+const NACH_OBEN = ["ko","b-hkw","b-exil","b-fut","b-mfn","b-gb","bf"];
 const rang = id => { const i = NACH_OBEN.indexOf(id); return i<0 ? NACH_OBEN.length : i; };
 const nachRang = (a,b) => rang(a.id)-rang(b.id);   // Array.sort ist stabil
 const anzahl = b => HAEUSER.filter(h=>imOrt(h) && h.bereich===b).length;
