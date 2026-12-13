@@ -70,6 +70,9 @@
   .info{padding:4px 18px 0;color:var(--grau);max-width:60ch}
   .link{display:inline-block;margin:0 18px 8px;padding:12px 18px;background:#000;color:#fff;text-decoration:none;font-weight:700}
   .stand{padding:24px 18px 0;font-size:13px;color:var(--grau)}
+  .impressum{padding:10px 18px 0;font-size:13px;color:var(--grau)}
+  .impressum summary{cursor:pointer;text-decoration:underline}
+  .impressum p{margin-top:8px}
   button:focus-visible,a:focus-visible{outline:3px solid var(--u9);outline-offset:2px}
 </style>
 </head>
@@ -83,6 +86,10 @@
   <nav class="pfad" id="pfad" aria-label="Pfad"></nav>
   <main id="view"></main>
   <p class="stand">Stand Oktober 2026</p>
+  <details class="impressum">
+    <summary>Impressum</summary>
+    <p>Verantwortlich für diese Seite:<br>Klaus Buss<br>Berlin</p>
+  </details>
 </div>
 <script>
 const SPARTEN = {"Theater":"var(--u6)","Festival":"var(--u2)","Oper":"var(--u3)","Tanz":"var(--u7)","Konzert":"var(--u5)","Museum":"var(--u8)","Kino":"var(--u9)"};
