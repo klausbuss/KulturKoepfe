@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-13",
- "stand": "2026-12-13T10:06+01:00",
+ "stand": "2026-12-13T10:25+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -697,7 +697,7 @@
   },
   "f-et": {
    "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
     "https://www.english-theatre.org/spielplan -> 404",
     "https://www.english-theatre.org/de/spielplan -> 404",
