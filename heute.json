@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-14",
- "stand": "2026-12-14T10:31+01:00",
+ "stand": "2026-12-14T10:54+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -419,16 +419,21 @@
    ]
   },
   "m-gp": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:00",
+     "titel": "Aschenbrödel",
+     "url": "https://www.gaertnerplatztheater.de/de/start/produktionen/aschenbroedel.html?ID_Vorstellung=5174&m=345"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "U30",
+     "url": "https://www.gaertnerplatztheater.de/de/type/u30-.html"
+    }
+   ],
+   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
+   "format": "html-datum"
   },
   "m-mph": {
    "status": "fehler",
@@ -1784,13 +1789,14 @@
   },
   "m-gly": {
    "status": "fehler",
-   "grund": "geladen, aber keine Ausstellungsdaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
     "https://antike-am-koenigsplatz.mwn.de/ -> ConnectionError",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/programm -> 404"
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/exhibitions -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/en/exhibitions -> 503"
    ]
   },
   "m-m5k": {
