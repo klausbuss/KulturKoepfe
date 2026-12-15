@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-15",
- "stand": "2026-12-15T16:25+01:00",
+ "stand": "2026-12-15T16:44+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -447,21 +447,16 @@
    ]
   },
   "m-gp": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "11:00",
-     "titel": "Als Hitler das rosa Kaninchen stahl",
-     "url": "https://www.gaertnerplatztheater.de/de/start/produktionen/als-hitler-das-rosa-kaninchen-stahl.html?ID_Vorstellung=5243&m=345"
-    },
-    {
-     "zeit": "19:30",
-     "titel": "Der Besuch der alten Dame",
-     "url": "https://www.gaertnerplatztheater.de/de/start/produktionen/der-besuch-der-alten-dame.html?ID_Vorstellung=5201&m=345"
-    }
-   ],
-   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
+   ]
   },
   "m-mph": {
    "status": "ok",
@@ -1582,7 +1577,7 @@
      "url": "https://www.deichtorhallen.de/de/ausstellungen/joyce-pensato/"
     }
    ],
-   "quelle": "https://www.deichtorhallen.de/de/ausstellungen",
+   "quelle": "https://www.deichtorhallen.de/de/ausstellungen/",
    "format": "html-zeitraum"
   },
   "hh-bkf": {
@@ -2042,10 +2037,16 @@
    "format": "html-zeitraum"
   },
   "w-tmw": {
-   "status": "keine",
-   "ausstellungen": [],
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "More than Recycling",
+     "bis": "2027-02-07",
+     "url": "https://www.technischesmuseum.at/ausstellung/more_than_recycling"
+    }
+   ],
    "quelle": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart",
-   "format": "json-ld"
+   "format": "html-zeitraum"
   },
   "w-wmw": {
    "status": "keine",
