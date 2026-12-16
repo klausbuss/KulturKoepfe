@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-16",
- "stand": "2026-12-16T10:30+01:00",
+ "stand": "2026-12-16T10:56+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -597,12 +597,12 @@
     {
      "zeit": "18:00",
      "titel": "Vorpremiere: Wiener Advent",
-     "url": "https://www.wienersymphoniker.at/index.php/konzert/vorpremiere-wiener-advent-16-12-2026"
+     "url": "https://www.wienersymphoniker.at/konzert/vorpremiere-wiener-advent-16-12-2026"
     },
     {
      "zeit": "20:30",
      "titel": "Wiener Advent",
-     "url": "https://www.wienersymphoniker.at/index.php/wiener-advent"
+     "url": "https://www.wienersymphoniker.at/wiener-advent"
     }
    ],
    "quelle": "https://www.wienersymphoniker.at/kalender",
@@ -1326,17 +1326,16 @@
    ]
   },
   "b-jmb": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "Das Gegenteil von Jetzt",
-     "von": "2026-09-04",
-     "bis": "2027-01-10",
-     "url": "https://www.jmberlin.de/ausstellung-gegenteil-von-jetzt"
-    }
-   ],
-   "quelle": "https://www.jmberlin.de/aktuelle-ausstellungen",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.jmberlin.de/ausstellungen -> SSLError",
+    "https://www.jmberlin.de/de/ausstellungen -> SSLError",
+    "https://www.jmberlin.de/ausstellungen/aktuell -> SSLError",
+    "https://www.jmberlin.de/exhibitions -> SSLError",
+    "https://www.jmberlin.de/en/exhibitions -> SSLError",
+    "https://www.jmberlin.de/programm -> SSLError"
+   ]
   },
   "b-dhm": {
    "status": "ok",
