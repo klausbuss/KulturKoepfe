@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-17",
- "stand": "2026-12-17T02:46+01:00",
+ "stand": "2026-12-17T03:08+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -202,14 +202,14 @@
   },
   "ph": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.berliner-philharmoniker.de/konzerte/kalender/ -> 403",
     "https://www.berliner-philharmoniker.de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/programm -> 403",
     "https://www.berliner-philharmoniker.de/de/programm -> 403",
-    "https://www.berliner-philharmoniker.de/kalender -> 403"
+    "https://www.berliner-philharmoniker.de/kalender -> 403",
+    "https://www.berliner-philharmoniker.de/de/kalender -> 403"
    ]
   },
   "kh": {
@@ -451,17 +451,17 @@
     {
      "zeit": "19:30",
      "titel": "Treulose",
-     "url": "https://www.burgtheater.at/veranstaltungen/treulose/2026-12-17"
+     "url": "https://www.burgtheater.at/index.php/veranstaltungen/treulose/2026-12-17"
     },
     {
      "zeit": "20:00",
      "titel": "Philosophieren mit Hirn goes BURG",
-     "url": "https://www.burgtheater.at/veranstaltungen/philosophieren-mit-hirn-goes-burg/2026-12-17"
+     "url": "https://www.burgtheater.at/index.php/veranstaltungen/philosophieren-mit-hirn-goes-burg/2026-12-17"
     },
     {
      "zeit": "20:00",
      "titel": "Hotel Savoy",
-     "url": "https://www.burgtheater.at/veranstaltungen/hotel-savoy/2026-12-17"
+     "url": "https://www.burgtheater.at/index.php/veranstaltungen/hotel-savoy/2026-12-17"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
