@@ -14,7 +14,7 @@
 
 	<link rel="stylesheet" type="text/css" media="all" href="/styles/datepicker.min.css" />
 	<link rel="stylesheet" type="text/css" media="all" href="/styles/cbplayer.css" />
-			<link rel="stylesheet" type="text/css" media="all" href="/styles/main.css?v=20261216093839" />
+			<link rel="stylesheet" type="text/css" media="all" href="/styles/main.css?v=20261217154318" />
 					<meta property="og:url" content="/de/programm/" />
 		<meta property="og:type" content="article" />
 		<meta property="og:title" content="Spielplan - Kammerspiele" />
@@ -124,23 +124,32 @@
 	<li class="on-mobile-hide on-cart-show">
 		<button class="breadcrumb__item button--highlight breadcrumb__item--cart js-cart-toggle" aria-expanded="false" aria-label="Warenkorb öffnen">
 			<span class="breadcrumb__icon">
-				<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12.4664 14.2299C12.4664 14.7158 12.64 15.1323 12.987 15.4794C13.3341 15.8265 13.7506 16 14.2365 16C14.7224 16 15.1389 15.8265 15.4859 15.4794C15.833 15.1323 16.0065 14.7158 16.0065 14.2299C16.0065 13.7325 15.833 13.3102 15.4859 12.9631C15.1389 12.616 14.7224 12.4425 14.2365 12.4425C13.7506 12.4425 13.3341 12.616 12.987 12.9631C12.64 13.3102 12.4664 13.7325 12.4664 14.2299ZM3.58139 14.2299C3.58139 14.7158 3.75492 15.1323 4.10199 15.4794C4.44907 15.8265 4.86555 16 5.35145 16C5.83735 16 6.25384 15.8265 6.60091 15.4794C6.94798 15.1323 7.12152 14.7158 7.12152 14.2299C7.12152 13.7325 6.94798 13.3102 6.60091 12.9631C6.25384 12.616 5.83735 12.4425 5.35145 12.4425C4.86555 12.4425 4.44907 12.616 4.10199 12.9631C3.75492 13.3102 3.58139 13.7325 3.58139 14.2299ZM6.72238 9.92625L16.5619 7.13232C16.6544 7.09761 16.7354 7.03688 16.8048 6.95011C16.8742 6.86334 16.9089 6.7679 16.9089 6.66377V1.78742H4.46642V0.364425C4.46642 0.260303 4.43171 0.173536 4.3623 0.104121C4.29288 0.0347066 4.20612 0 4.10199 0H1.25601C1.16345 0 1.08247 0.0347066 1.01306 0.104121C0.943642 0.173536 0.908936 0.260303 0.908936 0.364425V1.78742H2.679L4.37965 9.73536L4.46642 10.5857V12.0434C4.46642 12.1475 4.50113 12.2343 4.57054 12.3037C4.63996 12.3731 4.72094 12.4078 4.81349 12.4078H16.5445C16.6486 12.4078 16.7354 12.3702 16.8048 12.295C16.8742 12.2198 16.9089 12.1359 16.9089 12.0434V10.6725H6.91327C6.40423 10.6725 6.13815 10.5799 6.11501 10.3948C6.09187 10.2097 6.29433 10.0535 6.72238 9.92625Z" fill="black"/>
-</svg>
-
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M320 53.1L337.4 71.5L481.4 223.5L481.9 224L592 224L592 288L568.9 288L512 544L128 544L71.1 288L48 288L48 224L158.1 224L158.6 223.5L302.6 71.5L320 53.1zM320 122.9L224.2 224L415.8 224L320 122.9zM240 328L240 304L192 304L192 464L240 464L240 328zM344 304L296 304L296 464L344 464L344 304zM448 328L448 304L400 304L400 464L448 464L448 328z"/></svg>
 			</span>
 			<span class="cart__number">0</span>
 		</button>
 
 				<div class="header__box header__box--cart header__box--desktop">
 			<div class="cart__element">
-				<div class="cart__headline">Dein Warenkorb <span>(0)</span></div>
+				<div class="cart__headline">
+					Ihr Warenkorb <span>(0)</span>
+
+					<button class="cart__close js-cart-toggle"></button>
+				</div>
 			</div>
 			<ul class="cart__element cart__items">
 
 			</ul>
+
+			<div class="cart__element">
+				<div class="cart__total-title">
+					Zwischensumme
+				</div>
+				<div class="cart__total-value"></div>
+			</div>
+
 			<div class="cart__element cart__button">
-				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Zum Warenkorb</span><span aria-hidden="true"></span></a>
+				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Warenkorb ansehen</span><span aria-hidden="true"></span></a>
 			</div>
 		</div>		
 	</li>
@@ -313,23 +322,32 @@ Dienstags ist die Theaterkasse per Telefon &amp; E-Mail erreichbar.</p>
 				<li class="on-cart-show"> 
 			<button class="header__button button--highlight breadcrumb__item--cart header__button--cart js-cart-toggle on-mobile-show" aria-expanded="false" aria-label="Warenkorb öffnen">
 				<span class="breadcrumb__icon">
-					<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12.4664 14.2299C12.4664 14.7158 12.64 15.1323 12.987 15.4794C13.3341 15.8265 13.7506 16 14.2365 16C14.7224 16 15.1389 15.8265 15.4859 15.4794C15.833 15.1323 16.0065 14.7158 16.0065 14.2299C16.0065 13.7325 15.833 13.3102 15.4859 12.9631C15.1389 12.616 14.7224 12.4425 14.2365 12.4425C13.7506 12.4425 13.3341 12.616 12.987 12.9631C12.64 13.3102 12.4664 13.7325 12.4664 14.2299ZM3.58139 14.2299C3.58139 14.7158 3.75492 15.1323 4.10199 15.4794C4.44907 15.8265 4.86555 16 5.35145 16C5.83735 16 6.25384 15.8265 6.60091 15.4794C6.94798 15.1323 7.12152 14.7158 7.12152 14.2299C7.12152 13.7325 6.94798 13.3102 6.60091 12.9631C6.25384 12.616 5.83735 12.4425 5.35145 12.4425C4.86555 12.4425 4.44907 12.616 4.10199 12.9631C3.75492 13.3102 3.58139 13.7325 3.58139 14.2299ZM6.72238 9.92625L16.5619 7.13232C16.6544 7.09761 16.7354 7.03688 16.8048 6.95011C16.8742 6.86334 16.9089 6.7679 16.9089 6.66377V1.78742H4.46642V0.364425C4.46642 0.260303 4.43171 0.173536 4.3623 0.104121C4.29288 0.0347066 4.20612 0 4.10199 0H1.25601C1.16345 0 1.08247 0.0347066 1.01306 0.104121C0.943642 0.173536 0.908936 0.260303 0.908936 0.364425V1.78742H2.679L4.37965 9.73536L4.46642 10.5857V12.0434C4.46642 12.1475 4.50113 12.2343 4.57054 12.3037C4.63996 12.3731 4.72094 12.4078 4.81349 12.4078H16.5445C16.6486 12.4078 16.7354 12.3702 16.8048 12.295C16.8742 12.2198 16.9089 12.1359 16.9089 12.0434V10.6725H6.91327C6.40423 10.6725 6.13815 10.5799 6.11501 10.3948C6.09187 10.2097 6.29433 10.0535 6.72238 9.92625Z" fill="black"/>
-</svg>
-
+					<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M320 53.1L337.4 71.5L481.4 223.5L481.9 224L592 224L592 288L568.9 288L512 544L128 544L71.1 288L48 288L48 224L158.1 224L158.6 223.5L302.6 71.5L320 53.1zM320 122.9L224.2 224L415.8 224L320 122.9zM240 328L240 304L192 304L192 464L240 464L240 328zM344 304L296 304L296 464L344 464L344 304zM448 328L448 304L400 304L400 464L448 464L448 328z"/></svg>
 				</span>
 				<span class="cart__number">0</span>
 			</button>
 
 					<div class="header__box header__box--cart header__box--mobile">
 			<div class="cart__element">
-				<div class="cart__headline">Dein Warenkorb <span>(0)</span></div>
+				<div class="cart__headline">
+					Ihr Warenkorb <span>(0)</span>
+
+					<button class="cart__close js-cart-toggle"></button>
+				</div>
 			</div>
 			<ul class="cart__element cart__items">
 
 			</ul>
+
+			<div class="cart__element">
+				<div class="cart__total-title">
+					Zwischensumme
+				</div>
+				<div class="cart__total-value"></div>
+			</div>
+
 			<div class="cart__element cart__button">
-				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Zum Warenkorb</span><span aria-hidden="true"></span></a>
+				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Warenkorb ansehen</span><span aria-hidden="true"></span></a>
 			</div>
 		</div>		</li>
 			</ul>
@@ -383,23 +401,32 @@ Dienstags ist die Theaterkasse per Telefon &amp; E-Mail erreichbar.</p>
 	<li class="on-mobile-hide on-cart-show">
 		<button class="breadcrumb__item button--highlight breadcrumb__item--cart js-cart-toggle" aria-expanded="false" aria-label="Warenkorb öffnen">
 			<span class="breadcrumb__icon">
-				<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M12.4664 14.2299C12.4664 14.7158 12.64 15.1323 12.987 15.4794C13.3341 15.8265 13.7506 16 14.2365 16C14.7224 16 15.1389 15.8265 15.4859 15.4794C15.833 15.1323 16.0065 14.7158 16.0065 14.2299C16.0065 13.7325 15.833 13.3102 15.4859 12.9631C15.1389 12.616 14.7224 12.4425 14.2365 12.4425C13.7506 12.4425 13.3341 12.616 12.987 12.9631C12.64 13.3102 12.4664 13.7325 12.4664 14.2299ZM3.58139 14.2299C3.58139 14.7158 3.75492 15.1323 4.10199 15.4794C4.44907 15.8265 4.86555 16 5.35145 16C5.83735 16 6.25384 15.8265 6.60091 15.4794C6.94798 15.1323 7.12152 14.7158 7.12152 14.2299C7.12152 13.7325 6.94798 13.3102 6.60091 12.9631C6.25384 12.616 5.83735 12.4425 5.35145 12.4425C4.86555 12.4425 4.44907 12.616 4.10199 12.9631C3.75492 13.3102 3.58139 13.7325 3.58139 14.2299ZM6.72238 9.92625L16.5619 7.13232C16.6544 7.09761 16.7354 7.03688 16.8048 6.95011C16.8742 6.86334 16.9089 6.7679 16.9089 6.66377V1.78742H4.46642V0.364425C4.46642 0.260303 4.43171 0.173536 4.3623 0.104121C4.29288 0.0347066 4.20612 0 4.10199 0H1.25601C1.16345 0 1.08247 0.0347066 1.01306 0.104121C0.943642 0.173536 0.908936 0.260303 0.908936 0.364425V1.78742H2.679L4.37965 9.73536L4.46642 10.5857V12.0434C4.46642 12.1475 4.50113 12.2343 4.57054 12.3037C4.63996 12.3731 4.72094 12.4078 4.81349 12.4078H16.5445C16.6486 12.4078 16.7354 12.3702 16.8048 12.295C16.8742 12.2198 16.9089 12.1359 16.9089 12.0434V10.6725H6.91327C6.40423 10.6725 6.13815 10.5799 6.11501 10.3948C6.09187 10.2097 6.29433 10.0535 6.72238 9.92625Z" fill="black"/>
-</svg>
-
+				<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M320 53.1L337.4 71.5L481.4 223.5L481.9 224L592 224L592 288L568.9 288L512 544L128 544L71.1 288L48 288L48 224L158.1 224L158.6 223.5L302.6 71.5L320 53.1zM320 122.9L224.2 224L415.8 224L320 122.9zM240 328L240 304L192 304L192 464L240 464L240 328zM344 304L296 304L296 464L344 464L344 304zM448 328L448 304L400 304L400 464L448 464L448 328z"/></svg>
 			</span>
 			<span class="cart__number">0</span>
 		</button>
 
 				<div class="header__box header__box--cart header__box--desktop">
 			<div class="cart__element">
-				<div class="cart__headline">Dein Warenkorb <span>(0)</span></div>
+				<div class="cart__headline">
+					Ihr Warenkorb <span>(0)</span>
+
+					<button class="cart__close js-cart-toggle"></button>
+				</div>
 			</div>
 			<ul class="cart__element cart__items">
 
 			</ul>
+
+			<div class="cart__element">
+				<div class="cart__total-title">
+					Zwischensumme
+				</div>
+				<div class="cart__total-value"></div>
+			</div>
+
 			<div class="cart__element cart__button">
-				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Zum Warenkorb</span><span aria-hidden="true"></span></a>
+				<a class="button button--darkgrey button--highlight button--go-to-cart" href="#"><span>Warenkorb ansehen</span><span aria-hidden="true"></span></a>
 			</div>
 		</div>		
 	</li>
@@ -678,7 +705,7 @@ Dienstags ist die Theaterkasse per Telefon &amp; E-Mail erreichbar.</p>
 
 				<div class="program-overlayer__content program-overlayer__content--calendar">
 					<div class="calender-top__calendar" aria-hidden="true">
-						<div class="calendar js-calendar" data-events="[{&quot;date&quot;:&quot;2026\/12\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2026\/12\/18&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/19&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/22&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/23&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/30&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/31&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/02&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/06&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/07&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/09&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/10&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/13&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/14&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/15&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/16&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/22&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/23&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/26&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/28&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/29&quot;,&quot;size&quot;:5},{&quot;date&quot;:&quot;2027\/01\/30&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/31&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/04&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/05&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/12&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/13&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/02\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/16&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/17&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/23&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/25&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/07&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/16&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/19&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/15&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/22&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/20&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/11\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/12\/15&quot;,&quot;size&quot;:1}]"
+						<div class="calendar js-calendar" data-events="[{&quot;date&quot;:&quot;2026\/12\/18&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/19&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/22&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/23&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/30&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/31&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/02&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/06&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/07&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/09&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/10&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/13&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/14&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/15&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/16&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/22&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/23&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/26&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/28&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/29&quot;,&quot;size&quot;:5},{&quot;date&quot;:&quot;2027\/01\/30&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/31&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/04&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/05&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/12&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/13&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/02\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/16&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/17&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/23&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/25&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/07&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/16&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/19&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/15&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/22&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/20&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/11\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/12\/15&quot;,&quot;size&quot;:1}]"
 							data-thismonth="12" data-thisyear="2026"></div>
 					</div>
 				</div>
@@ -1011,7 +1038,7 @@ Dienstags ist die Theaterkasse per Telefon &amp; E-Mail erreichbar.</p>
 								</div>
 
 								<div class="calender-top__calendar on-mobile-hide" aria-hidden="true">
-									<div class="calendar js-calendar" data-events="[{&quot;date&quot;:&quot;2026\/12\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2026\/12\/18&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/19&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/22&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/23&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/30&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/31&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/02&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/06&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/07&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/09&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/10&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/13&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/14&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/15&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/16&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/22&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/23&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/26&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/28&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/29&quot;,&quot;size&quot;:5},{&quot;date&quot;:&quot;2027\/01\/30&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/31&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/04&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/05&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/12&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/13&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/02\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/16&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/17&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/23&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/25&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/07&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/16&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/19&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/15&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/22&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/20&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/11\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/12\/15&quot;,&quot;size&quot;:1}]"
+									<div class="calendar js-calendar" data-events="[{&quot;date&quot;:&quot;2026\/12\/18&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/19&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2026\/12\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/22&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/23&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2026\/12\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/30&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2026\/12\/31&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/02&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/06&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/07&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/09&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/10&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/13&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/14&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/15&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/16&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/01\/17&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/22&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/23&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/01\/25&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/26&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/27&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/28&quot;,&quot;size&quot;:3},{&quot;date&quot;:&quot;2027\/01\/29&quot;,&quot;size&quot;:5},{&quot;date&quot;:&quot;2027\/01\/30&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/01\/31&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/04&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/05&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/12&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/13&quot;,&quot;size&quot;:4},{&quot;date&quot;:&quot;2027\/02\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/16&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/17&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/19&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/20&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/21&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/02\/23&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/24&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/25&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/02\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/01&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/03&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/07&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/16&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/18&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/03\/19&quot;,&quot;size&quot;:2},{&quot;date&quot;:&quot;2027\/03\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/08&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/12&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/15&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/22&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/28&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/04\/29&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/02&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/11&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/13&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/05\/14&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/09&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/10&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/21&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/26&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/06\/27&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/04&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/05&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/06&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/07\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/07&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/10\/20&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/11\/17&quot;,&quot;size&quot;:1},{&quot;date&quot;:&quot;2027\/12\/15&quot;,&quot;size&quot;:1}]"
 										data-thismonth="12" data-thisyear="2026"></div>
 								</div>
 							</div>
@@ -1033,156 +1060,6 @@ Dienstags ist die Theaterkasse per Telefon &amp; E-Mail erreichbar.</p>
 										</section>
 
 										
-																					<div class="events-group" data-date="2026-12-17">
-   <div class="events-group__top">
-      <div class="events-group__top-day">
-         Donnerstag
-      </div>
-
-      <h2 class="events-group__top-date" aria-label="17.12.2026">
-         <span aria-hidden="true">17.12.</span>
-      </h2>
-   </div>
-
-   <ul class="preview-events">
-                                                                           <li class="preview-event preview-event--size-l clickable-block js-hover"
-            data-href="/de/programm/51771-jugend-ohne-gott?activity=52289">
-            <div class="preview-event__left">
-               <a href="/de/programm/51771-jugend-ohne-gott?activity=52289" class="preview-event__title">
-                                 Jugend ohne Gott
-                                                </a>
-               
-               <div class="event-labels">
-                                       <span
-                        class="event-label event-label--grey">Donnerstags-Abo</span>
-                                       <span
-                        class="event-label event-label--grey">Englische Übertitel</span>
-                                 </div>
-            </div>
-
-            <div class="preview-event__text">
-                                                <p>Eine Jugend im Zeitalter der Fische<br />
-nach dem Roman von Ödön von Horváth<br />
-mit Szenen von Anne Habermehl</p>
-
-                                                                              <p>Einführung ab 19:30</p>
-                           <p>20:00&thinsp;–&thinsp;21:45 Schauspielhaus</p>
-                           </div>
-
-            <div class="preview-event__right">
-               <div class="event-buttons-container">
-         
-   
-<div class="event-buttons event-buttons--overview">
-         <a href="/de/programm/51771-jugend-ohne-gott/52289.ics"
-         class="event-button event-button--ical" aria-label="Ical für Jugend ohne Gott am 17.12.2026 um 20:00–21:45">
-         <span aria-hidden="true"></sspan>
-      </a>
-   
-   
-    <a href="https://tickets.muenchner-kammerspiele.de/de/buyingflow/tickets/16482/40138"
-        class="event-button event-button--ticket" aria-label="Ticket für  am 17.12.2026 um 20:00–21:45">
-        Tickets
-        <span class="event-button__icon event-button__icon--ticket"></span>    </a>
-
-         <a href="/de/programm/51771-jugend-ohne-gott"
-         class="event-button event-button--details on-mobile-show" aria-label="Ticket für Jugend ohne Gott am 17.12.2026 um 20:00–21:45">Details</a>
-   </div>
-   </div>
-            </div>
-         </li>
-                                                                                    <li class="preview-event preview-event--size-s clickable-block js-hover"
-            data-href="/de/programm/52841-jour-fixe-fur-lehrkrafte">
-            <div class="preview-event__left">
-               <a href="/de/programm/52841-jour-fixe-fur-lehrkrafte" class="preview-event__title">
-                                 Jour Fixe für Lehrkräfte „Jugend ohne Gott“
-                                                </a>
-               
-               <div class="event-labels">
-                                       <span
-                        class="event-label event-label--grey">Mitmachen </span>
-                                 </div>
-            </div>
-
-            <div class="preview-event__text">
-                                                <p>Gemeinsamer Vorstellungsbesuch und anschließendes Gespräch mit Thomas Ritter und Gästen im Habibi Kiosk</p>
-
-                                                                        <p> Habibi Kiosk </p>
-                           </div>
-
-            <div class="preview-event__right">
-               <div class="event-buttons-container">
-         
-
-<div class="event-buttons event-buttons--overview">
-         <a href="/de/programm/52841-jour-fixe-fur-lehrkrafte/55217.ics"
-         class="event-button event-button--ical" aria-label="Ical für Jour Fixe für Lehrkräfte „Jugend ohne Gott“ am 17.12.2026 um ">
-         <span aria-hidden="true"></sspan>
-      </a>
-   
-   
-    <a href="mailto:mitmachen@kammerspiele.de"
-        class="event-button event-button--ticket " aria-label="Ticket für Jour Fixe für Lehrkräfte „Jugend ohne Gott“ am 17.12.2026 um ">
-        <div class="event-button__wrap">
-            <span class="event-button__wrap__label">Anmeldung und Kartenreservierung</span>
-            <span class="event-button__wrap__note">mitmachen@kammerspiele.de</span>
-        </div>
-        <span class="event-button__icon event-button__icon--link"></span>    </a>
-
-         <a href="/de/programm/52841-jour-fixe-fur-lehrkrafte"
-         class="event-button event-button--details on-mobile-show" aria-label="Ticket für Jour Fixe für Lehrkräfte „Jugend ohne Gott“ am 17.12.2026 um ">Details</a>
-   </div>
-   </div>
-            </div>
-         </li>
-                                                                                    <li class="preview-event preview-event--size-s clickable-block js-hover"
-            data-href="/de/programm/54774-mk-x-dance-2-ceren-oran-moving-borders-showing?activity=54778">
-            <div class="preview-event__left">
-               <a href="/de/programm/54774-mk-x-dance-2-ceren-oran-moving-borders-showing?activity=54778" class="preview-event__title">
-                                 MK x DANCE #2 Ceren Oran & Moving Borders: Showing
-                                                </a>
-               
-               <div class="event-labels">
-                                       <span
-                        class="event-label event-label--grey">Werkraum</span>
-                                       <span
-                        class="event-label event-label--grey">Audiodeskription</span>
-                                       <span
-                        class="event-label event-label--grey">Tastführung</span>
-                                 </div>
-            </div>
-
-            <div class="preview-event__text">
-                                                <p>Arbeitsprobe &amp; Austausch</p>
-
-                                                                              <p>19:00 Tastführung</p>
-                           <p>19:30 Werkraum</p>
-                           </div>
-
-            <div class="preview-event__right">
-               <div class="event-buttons-container">
-         
-   
-<div class="event-buttons event-buttons--overview">
-         <a href="/de/programm/54774-mk-x-dance-2-ceren-oran-moving-borders-showing/54778.ics"
-         class="event-button event-button--ical" aria-label="Ical für MK x DANCE #2 Ceren Oran & Moving Borders: Showing am 17.12.2026 um 19:30">
-         <span aria-hidden="true"></sspan>
-      </a>
-   
-   
-    <a href="https://tickets.muenchner-kammerspiele.de/de/buyingflow/tickets/17756/46450"
-        class="event-button event-button--ticket" aria-label="Ticket für  am 17.12.2026 um 19:30">
-        Tickets
-        <span class="event-button__icon event-button__icon--ticket"></span>    </a>
-
-         <a href="/de/programm/54774-mk-x-dance-2-ceren-oran-moving-borders-showing"
-         class="event-button event-button--details on-mobile-show" aria-label="Ticket für MK x DANCE #2 Ceren Oran &amp; Moving Borders: Showing am 17.12.2026 um 19:30">Details</a>
-   </div>
-   </div>
-            </div>
-         </li>
-                  </ul>
-</div>
 																					<div class="events-group" data-date="2026-12-18">
    <div class="events-group__top">
       <div class="events-group__top-day">
@@ -4336,12 +4213,11 @@ von Post Paradies und Ensemble</p>
    
    
     <a href="https://tickets.muenchner-kammerspiele.de/de/buyingflow/tickets/15734/48225"
-        class="event-button event-button--ticket" aria-label="Ticket für  am 21.1.2027 um 19:30">
-        Tickets
+        class="event-button event-button--ticket event-button--xsmall" aria-label="Ticket für  am 21.1.2027 um 19:30">Wenige Tickets
         <span class="event-button__icon event-button__icon--ticket"></span>    </a>
 
          <a href="/de/programm/47732-showcase"
-         class="event-button event-button--details on-mobile-show" aria-label="Ticket für Showcase am 21.1.2027 um 19:30">Details</a>
+         class="event-button event-button--details event-button--xsmall on-mobile-show" aria-label="Ticket für Showcase am 21.1.2027 um 19:30">Details</a>
    </div>
    </div>
             </div>
@@ -10139,7 +10015,7 @@ Vimeo wird von dieser Website im Modus »Do Not Track« ohne Cookies verwendet. 
 	<script type="text/javascript" src="/scripts/cookieoojah.js"></script>
 	<script type="text/javascript" src="/scripts/jquery.cookie.js"></script>
 	<script type="text/javascript" src="/scripts/cbplayer.js"></script>
-			<script type="text/javascript" src="/scripts/main.js?v=20261216090357"></script>
+			<script type="text/javascript" src="/scripts/main.js?v=20261217152157"></script>
 	</body>
 
 </html>
