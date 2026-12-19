@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-19",
- "stand": "2026-12-19T01:29+01:00",
+ "stand": "2026-12-19T01:55+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -455,21 +455,16 @@
    ]
   },
   "m-gp": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "14:30",
-     "titel": "Workshop »Aschenbrödel«",
-     "url": "https://www.gaertnerplatztheater.de/de/start/produktionen/workshop.html?ID_Vorstellung=5478&m=345"
-    },
-    {
-     "zeit": "19:30",
-     "titel": "U30",
-     "url": "https://www.gaertnerplatztheater.de/de/type/u30-.html"
-    }
-   ],
-   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
+   ]
   },
   "m-mph": {
    "status": "fehler",
@@ -2223,6 +2218,11 @@
      "titel": "OUT OF THE BOX: Gisèle Freund",
      "von": "2026-11-20",
      "bis": "2027-04-25"
+    },
+    {
+     "titel": "Chawruta - Kunst im Dialog über jüdische Existenz",
+     "von": "2026-12-18",
+     "bis": "2028-01-02"
     }
    ],
    "quelle": "https://www.juedischesmuseum.de/programm",
