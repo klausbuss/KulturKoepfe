@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-20",
- "stand": "2026-12-20T00:52+01:00",
+ "stand": "2026-12-20T01:16+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -432,16 +432,21 @@
    ]
   },
   "m-gp": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "14:00",
+     "titel": "Als Hitler das rosa Kaninchen stahl",
+     "url": "https://www.gaertnerplatztheater.de/de/type/familienvorstellung-.html"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Aschenbrödel",
+     "url": "https://www.gaertnerplatztheater.de/de/type/familienvorstellung-.html"
+    }
+   ],
+   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
+   "format": "html-datum"
   },
   "m-mph": {
    "status": "fehler",
@@ -557,16 +562,15 @@
    "format": "html-time"
   },
   "w-tadw": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.theater-wien.at/spielplan -> ConnectTimeout",
-    "https://www.theater-wien.at/de/spielplan -> ConnectTimeout",
-    "https://www.theater-wien.at/programm -> ConnectTimeout",
-    "https://www.theater-wien.at/de/programm -> ConnectTimeout",
-    "https://www.theater-wien.at/kalender -> ConnectTimeout",
-    "https://www.theater-wien.at/de/kalender -> ConnectTimeout"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "00:00",
+     "titel": "Juditha TriumphansAntonio Vivaldi"
+    }
+   ],
+   "quelle": "https://www.theater-wien.at/de/home",
+   "format": "html-time"
   },
   "w-kh": {
    "status": "ok",
@@ -617,7 +621,7 @@
     {
      "zeit": "19:00",
      "titel": "Bach \"Weihnachtsoratorium\" mit Alessandro de Marchi",
-     "url": "https://www.wienersymphoniker.at/index.php/konzert/bach-weihnachtsoratorium-mit-alessandro-de-marchi-20-12-2026"
+     "url": "https://www.wienersymphoniker.at/konzert/bach-weihnachtsoratorium-mit-alessandro-de-marchi-20-12-2026"
     }
    ],
    "quelle": "https://www.wienersymphoniker.at/kalender",
