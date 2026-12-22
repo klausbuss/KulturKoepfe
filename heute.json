@@ -1,6 +1,6 @@
 {
- "datum": "2026-12-21",
- "stand": "2026-12-21T01:44+01:00",
+ "datum": "2026-12-22",
+ "stand": "2026-12-22T03:40+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -8,17 +8,12 @@
     {
      "zeit": "18:15",
      "titel": "Vor-Führung",
-     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/vor-fuehrung.22834/#event-179791"
+     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/vor-fuehrung.22834/#event-179792"
     },
     {
      "zeit": "19:30",
-     "titel": "2 Chapters Love",
-     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/2-chapters-love.13679/#event-155225"
-    },
-    {
-     "zeit": "21:30",
-     "titel": "Nach(t)führung",
-     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nach-t-fuehrung.10795/#event-179810"
+     "titel": "Nabucco",
+     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/#event-154379"
     }
    ],
    "quelle": "https://www.staatsoper-berlin.de/de/spielplan/",
@@ -40,38 +35,32 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "18:00",
-     "titel": "Hänsel und Gre­tel",
-     "url": "https://www.komische-oper-berlin.de/spielplan/kalender/haensel-und-gretel/1239/"
+     "zeit": "19:00",
+     "titel": "Jew­geni Onegin",
+     "url": "https://www.komische-oper-berlin.de/spielplan/kalender/jewgeni-onegin/1258/"
     }
    ],
    "quelle": "https://www.komische-oper-berlin.de/spielplan/",
    "format": "microdata"
   },
   "sb": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.staatsballett-berlin.de/de/spielplan -> ConnectionError",
-    "https://www.staatsballett-berlin.de/spielplan -> ConnectionError",
-    "https://www.staatsballett-berlin.de/programm -> ConnectionError",
-    "https://www.staatsballett-berlin.de/de/programm -> ConnectionError",
-    "https://www.staatsballett-berlin.de/kalender -> ConnectionError",
-    "https://www.staatsballett-berlin.de/de/kalender -> ConnectionError"
-   ]
+   "status": "keine",
+   "vorstellungen": [],
+   "quelle": "https://www.staatsballett-berlin.de/spielplan",
+   "format": "ical"
   },
   "dt": {
    "status": "ok",
    "vorstellungen": [
     {
      "zeit": "19:30",
-     "titel": "Die Räuber",
-     "url": "https://www.deutschestheater.de/programm/produktionen/die-raeuber"
+     "titel": "Spirit And The Dust",
+     "url": "https://www.deutschestheater.de/programm/produktionen/spirit-and-the-dust"
     },
     {
      "zeit": "20:00",
-     "titel": "Polaris",
-     "url": "https://www.deutschestheater.de/programm/produktionen/polaris"
+     "titel": "Unter Vögeln",
+     "url": "https://www.deutschestheater.de/programm/produktionen/unter-voegeln-bookpink-new-arrivals"
     },
     {
      "zeit": "20:00",
@@ -87,8 +76,8 @@
    "vorstellungen": [
     {
      "zeit": "19:30",
-     "titel": "Utopia",
-     "url": "https://www.berliner-ensemble.de/inszenierung/utopia"
+     "titel": "Ein wenig Licht. Und diese Ruhe.",
+     "url": "https://www.berliner-ensemble.de/inszenierung/ein-wenig-licht-und-diese-ruhe"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -100,12 +89,12 @@
     {
      "zeit": "16:30",
      "titel": "CURSED – a preinvented world.",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/cursed-a-preinvented-world/20261221-1900/"
+     "url": "https://www.volksbuehne-berlin.de/produktionen/cursed-a-preinvented-world/20261222-1900/"
     },
     {
-     "zeit": "20:00",
-     "titel": "Kuttner: Doomscrolling und Videoschnipsel CLXXXV",
-     "url": "https://www.volksbuehne-berlin.de/reihen-und-projekte/kuttner-doomscrolling-und-videoschnipsel/kuttner-doomscrolling-und-videoschnipsel-clxxxv/"
+     "zeit": "19:30",
+     "titel": "Große Bühne ja nichts ist ok Pollesch/Hinrichs",
+     "url": "https://www.volksbuehne-berlin.de/produktionen/ja-nichts-ist-ok/20261222-1930/"
     }
    ],
    "quelle": "https://www.volksbuehne-berlin.de/",
@@ -152,10 +141,16 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Sheena McGrandles – all over you",
-     "ort": "HAU3",
-     "url": "https://www.hebbel-am-ufer.de/programm/pdetail/sheena-mcgrandles-all-over-you/"
+     "zeit": "17:00",
+     "titel": "Ivo Dimchev – Di/STRAUSS technique",
+     "ort": "HAU2",
+     "url": "https://www.hebbel-am-ufer.de/programm/pdetail/ivo-dimchev-di-strauss-technique/"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "Ivo Dimchev – Di/STRAUSS technique",
+     "ort": "HAU2",
+     "url": "https://www.hebbel-am-ufer.de/programm/pdetail/ivo-dimchev-di-strauss-technique/"
     }
    ],
    "quelle": "https://www.hebbel-am-ufer.de/programm/spielplan-tickets/",
@@ -167,7 +162,12 @@
     {
      "zeit": "16:00",
      "titel": "SPOOKY Charlottenburg",
-     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7725"
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7015"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "The Future Was GLAMOUROUS",
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7834"
     }
    ],
    "quelle": "https://www.palast.berlin/",
@@ -178,13 +178,13 @@
    "vorstellungen": [
     {
      "zeit": "10:00",
-     "titel": "Der satan­archäo­lü­gen­ialko­höllische Wunschpunsch(7+)",
-     "url": "https://www.parkaue.de/spielplan/spielplan/der-wunschpunsch/1876/"
+     "titel": "Pinocchio(6+)",
+     "url": "https://www.parkaue.de/spielplan/spielplan/pinocchio/1875/"
     },
     {
      "zeit": "10:00",
      "titel": "16GB: Tisch­tennis­platten­politik(14+)",
-     "url": "https://www.parkaue.de/spielplan/spielplan/16gb-tischtennisplattenpolitik/1981/"
+     "url": "https://www.parkaue.de/spielplan/spielplan/16gb-tischtennisplattenpolitik/1980/"
     }
    ],
    "quelle": "https://www.parkaue.de/spielplan/",
@@ -196,7 +196,12 @@
     {
      "zeit": "10:00",
      "titel": "Laura war hier",
-     "url": "https://www.grips-theater.de/de/spielplan/laura-war-hier/3347"
+     "url": "https://www.grips-theater.de/de/spielplan/laura-war-hier/3348"
+    },
+    {
+     "zeit": "11:00",
+     "titel": "Das Herz eines Boxers",
+     "url": "https://www.grips-theater.de/de/spielplan/das-herz-eines-boxers/3349"
     }
    ],
    "quelle": "https://www.grips-theater.de/de/spielplan",
@@ -231,11 +236,11 @@
    "vorstellungen": [
     {
      "zeit": "20:00",
-     "titel": "Belgrade Chamber Orchestra, Daniel Geiss",
-     "url": "https://www.konzerthaus.de/de/programm/belgrade-chamber-orchestra-daniel-geiss/12548"
+     "titel": "Johann Sebastian Bach: Weihnachtsoratorium, Kantaten I-III und VI",
+     "url": "https://www.konzerthaus.de/de/programm/johann-sebastian-bach-weihnachtsoratorium-kantaten-i-iii-und-vi/13452"
     }
    ],
-   "quelle": "https://www.konzerthaus.de/de/programm/21-12-2026",
+   "quelle": "https://www.konzerthaus.de/de/programm/22-12-2026",
    "format": "html-time"
   },
   "pbs": {
@@ -251,8 +256,15 @@
    ]
   },
   "roc": {
-   "status": "keine",
-   "vorstellungen": [],
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "21:00",
+     "titel": "Weihnachtskonzert 2026",
+     "ort": "Berliner Dom",
+     "url": "https://www.roc-berlin.de/konzerte/weihnachtskonzert-2026/concert/227177/"
+    }
+   ],
    "quelle": "https://www.roc-berlin.de/kalender/",
    "format": "json-ld"
   },
@@ -260,9 +272,14 @@
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "19:00",
+     "titel": "Ubasute",
+     "url": "https://schauspielhaus.de/stuecke/ubasute"
+    },
+    {
      "zeit": "19:30",
-     "titel": "Weisse Flotte",
-     "url": "https://schauspielhaus.de/stuecke/weisse-flotte"
+     "titel": "A Perfect Sky",
+     "url": "https://schauspielhaus.de/stuecke/perfect-sky"
     }
    ],
    "quelle": "https://schauspielhaus.de/spielplan",
@@ -272,28 +289,44 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "The Embassy",
-     "url": "https://www.thalia-theater.de/de/stuecke/the-embassy/269"
+     "titel": "Kabale und Liebe",
+     "url": "https://www.thalia-theater.de/de/stuecke/kabale-und-liebe/346"
     }
    ],
    "quelle": "https://www.thalia-theater.de/de/termine",
    "format": "html-datum"
   },
   "hh-kn": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.kampnagel.de/spielplan -> 404",
-    "https://www.kampnagel.de/de/spielplan -> 404",
-    "https://www.kampnagel.de/programm -> 404",
-    "https://www.kampnagel.de/de/programm -> 404",
-    "https://www.kampnagel.de/de/kalender -> 404",
-    "https://www.kampnagel.de/termine -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "10:00",
+     "titel": "Signa: Ich lüge, um zu weinen",
+     "url": "https://kampnagel.de/produktionen/kandthecity-signa-ich-lüge-um-zu-weinen"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Viva la Vida - A Tribute to Frida Kahlo",
+     "url": "https://kampnagel.de/produktionen/viva-la-vida---a-tribute-to-frida-kahlo"
+    }
+   ],
+   "quelle": "https://kampnagel.de/kalender",
+   "format": "json-eingebettet"
   },
   "hh-so": {
-   "status": "keine",
-   "vorstellungen": [],
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "16:30",
+     "titel": "Advents­\\;kalender",
+     "ort": "Staatsoper, Garderobenfoyer"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "Der Nussknacker",
+     "ort": "Staatsoper, Großes Haus"
+    }
+   ],
    "quelle": "https://www.die-hamburgische-staatsoper.de/de",
    "format": "ical"
   },
@@ -301,19 +334,24 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "Paulius Andersson / Klavierabend",
-     "url": "https://www.elbphilharmonie.de/de/programm/paulius-andersson-klavierabend/28789"
+     "zeit": "15:00",
+     "titel": "Hänsel und Gretel",
+     "url": "https://www.elbphilharmonie.de/de/programm/hansel-und-gretel/29242"
     },
     {
      "zeit": "20:00",
-     "titel": "Philharmonisches Staatsorchester Hamburg / Christian Tetzlaff / Omer Meir Wellber",
-     "url": "https://www.elbphilharmonie.de/de/programm/philharmonisches-staatsorchester-hamburg-christian-tetzlaff-omer-meir-wellber/27791"
+     "titel": "Tristan Brusch",
+     "url": "https://www.elbphilharmonie.de/de/programm/tristan-brusch/28386"
     },
     {
      "zeit": "20:00",
-     "titel": "Max and Friends",
-     "url": "https://www.elbphilharmonie.de/de/programm/max-and-friends/27717"
+     "titel": "Jonathan Tetelman",
+     "url": "https://www.elbphilharmonie.de/de/programm/jonathan-tetelman/28788"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "Philipp Poisel",
+     "url": "https://www.elbphilharmonie.de/de/programm/philipp-poisel/27694"
     }
    ],
    "quelle": "https://www.elbphilharmonie.de/de/programm/",
@@ -335,19 +373,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "10:00",
-     "titel": "Pippi Langstrumpf",
-     "url": "https://www.residenztheater.de/stuecke/detail/pippi-langstrumpf"
-    },
-    {
      "zeit": "19:30",
-     "titel": "Munich Machine",
-     "url": "https://www.residenztheater.de/stuecke/detail/munich-machine"
+     "titel": "Ödipus",
+     "url": "https://www.residenztheater.de/stuecke/detail/oedipus"
     },
     {
      "zeit": "20:00",
-     "titel": "Marat/Sade",
-     "url": "https://www.residenztheater.de/stuecke/detail/marat-sade"
+     "titel": "Mercury",
+     "url": "https://www.residenztheater.de/stuecke/detail/mercury"
     }
    ],
    "quelle": "https://www.residenztheater.de/spielplan",
@@ -357,8 +390,12 @@
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "19:30",
+     "titel": "The Truest True Crime"
+    },
+    {
      "zeit": "20:00",
-     "titel": "Wokey Wokey"
+     "titel": "Limina"
     }
    ],
    "quelle": "https://www.muenchner-kammerspiele.de/de/programm/",
@@ -368,12 +405,11 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Philophobia",
-     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/philophobia"
+     "titel": "Salon Sonnenberg #9",
+     "url": "https://www.muenchner-volkstheater.de/programm/extra/salon-sonnenberg-9"
     }
    ],
-   "quelle": "https://www.muenchner-volkstheater.de/programm/spielplan",
+   "quelle": "https://www.muenchner-volkstheater.de/",
    "format": "html-datum"
   },
   "m-bso": {
@@ -389,16 +425,21 @@
    ]
   },
   "m-gp": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:00",
+     "titel": "Als Hitler das rosa Kaninchen stahl",
+     "url": "https://www.gaertnerplatztheater.de/de/start/produktionen/als-hitler-das-rosa-kaninchen-stahl.html?ID_Vorstellung=5248&m=345"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "U30",
+     "url": "https://www.gaertnerplatztheater.de/de/type/u30-.html"
+    }
+   ],
+   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
+   "format": "html-datum"
   },
   "m-mph": {
    "status": "ok",
@@ -428,14 +469,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "Die Physiker",
-     "url": "https://www.burgtheater.at/veranstaltungen/die-physiker/2026-12-21"
+     "zeit": "18:30",
+     "titel": "Das Ferienhaus",
+     "url": "https://www.burgtheater.at/veranstaltungen/das-ferienhaus/2026-12-22"
     },
     {
      "zeit": "19:30",
-     "titel": "Volksvernichtung oder meine Leber ist sinnlos",
-     "url": "https://www.burgtheater.at/veranstaltungen/volksvernichtung-oder-meine-leber-ist-sinnlos/2026-12-21"
+     "titel": "Ungeduld des Herzens",
+     "url": "https://www.burgtheater.at/veranstaltungen/ungeduld-des-herzens/2026-12-22"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
@@ -446,12 +487,12 @@
    "vorstellungen": [
     {
      "zeit": "19:00",
-     "titel": "MYTHEN DES ALLTAGS",
+     "titel": "THE BOYS ARE KISSING",
      "url": "https://www.volkstheater.at/spielstaetten/volkstheater"
     },
     {
-     "zeit": "20:00",
-     "titel": "DAS MONSTER",
+     "zeit": "21:30",
+     "titel": "1000 TAKTE TANZ",
      "url": "https://www.volkstheater.at/spielstaetten/rote-bar"
     }
    ],
@@ -474,9 +515,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "Schwanen­see",
-     "url": "https://www.wiener-staatsoper.at/kalender/detail/schwanensee/2026-12-21/"
+     "titel": "Abo 4",
+     "url": "https://www.wiener-staatsoper.at/kalender/detail/kallirhoe/2025-10-28/"
     }
    ],
    "quelle": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
@@ -486,47 +526,43 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "Killing Carmen",
-     "url": "https://www.volksoper.at/produktion/killing-carmen-at-2025.1013961606.de.html"
+     "zeit": "11:00",
+     "titel": "Max und Moritz",
+     "url": "https://www.volksoper.at/produktion/max-und-moritz-2007.1016750743.de.html"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "22 Dez Adventsingen Weitere Termine",
+     "url": "https://www.volksoper.at/produktion/adventsingen-2025.1017567376.de.html"
     }
    ],
    "quelle": "https://www.volksoper.at/spielplan",
    "format": "html-time"
   },
   "w-tadw": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "00:00",
-     "titel": "Der kleine PrinzPierangelo Valtinoni"
-    }
-   ],
-   "quelle": "https://www.theater-wien.at/de/home",
-   "format": "html-time"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.theater-wien.at/spielplan -> ConnectTimeout",
+    "https://www.theater-wien.at/de/spielplan -> ConnectTimeout",
+    "https://www.theater-wien.at/programm -> ConnectTimeout",
+    "https://www.theater-wien.at/de/programm -> ConnectTimeout",
+    "https://www.theater-wien.at/kalender -> ConnectTimeout",
+    "https://www.theater-wien.at/de/kalender -> ConnectTimeout"
+   ]
   },
   "w-kh": {
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "09:00",
-     "titel": "Allez hop",
-     "url": "https://konzerthaus.at/de/programm-und-karten/allez-hop/64185"
-    },
-    {
-     "zeit": "10:30",
-     "titel": "Allez hop",
-     "url": "https://konzerthaus.at/de/programm-und-karten/allez-hop/64186"
-    },
-    {
      "zeit": "19:00",
      "titel": "Wiener Symphoniker / Wiener Singakademie / De Marchi",
-     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-symphoniker-wiener-singakademie-de-marchi/63699"
+     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-symphoniker-wiener-singakademie-de-marchi/63697"
     },
     {
      "zeit": "19:30",
      "titel": "Homin",
-     "url": "https://konzerthaus.at/de/programm-und-karten/homin/64176"
+     "url": "https://konzerthaus.at/de/programm-und-karten/homin/64177#important-info"
     }
    ],
    "quelle": "https://konzerthaus.at/de/programm-und-karten",
@@ -549,17 +585,17 @@
     {
      "zeit": "10:00",
      "titel": "Valtinoni \"Der kleine Prinz\"",
-     "url": "https://www.wienersymphoniker.at/konzert/valtinoni-der-kleine-prinz-21-12-2026-0"
+     "url": "https://www.wienersymphoniker.at/konzert/valtinoni-der-kleine-prinz-22-12-2026"
     },
     {
      "zeit": "12:00",
      "titel": "Valtinoni \"Der kleine Prinz\"",
-     "url": "https://www.wienersymphoniker.at/konzert/valtinoni-der-kleine-prinz-21-12-2026"
+     "url": "https://www.wienersymphoniker.at/konzert/valtinoni-der-kleine-prinz-22-12-2026-0"
     },
     {
      "zeit": "19:00",
      "titel": "Bach \"Weihnachtsoratorium\" mit Alessandro de Marchi",
-     "url": "https://www.wienersymphoniker.at/konzert/bach-weihnachtsoratorium-mit-alessandro-de-marchi-21-12-2026"
+     "url": "https://www.wienersymphoniker.at/konzert/bach-weihnachtsoratorium-mit-alessandro-de-marchi-22-12-2026"
     }
    ],
    "quelle": "https://www.wienersymphoniker.at/kalender",
@@ -571,17 +607,7 @@
     {
      "zeit": "09:00",
      "titel": "Die kleine Hexe",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-kleine-hexe/3103/"
-    },
-    {
-     "zeit": "11:30",
-     "titel": "Die kleine Hexe",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-kleine-hexe/3189/"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Die Affäre auf der Straße nach Monaco / L’affare di via Monaco (UA)",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-affaere-auf-der-strasse-nach-monaco/3288/"
+     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/die-kleine-hexe/3190/"
     }
    ],
    "quelle": "https://www.schauspielfrankfurt.de/spielplan",
@@ -601,14 +627,14 @@
   },
   "f-et": {
    "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
-    "https://www.english-theatre.org/spielplan -> 404",
-    "https://www.english-theatre.org/de/spielplan -> 404",
-    "https://www.english-theatre.org/programm -> 404",
-    "https://www.english-theatre.org/de/programm -> 404",
-    "https://www.english-theatre.org/kalender -> 404",
-    "https://www.english-theatre.org/de/kalender -> 404"
+    "https://www.english-theatre.org/spielplan -> ConnectionError",
+    "https://www.english-theatre.org/de/spielplan -> ConnectionError",
+    "https://www.english-theatre.org/programm -> ConnectionError",
+    "https://www.english-theatre.org/de/programm -> ConnectionError",
+    "https://www.english-theatre.org/kalender -> ConnectionError",
+    "https://www.english-theatre.org/de/kalender -> ConnectionError"
    ]
   },
   "f-op": {
@@ -624,27 +650,27 @@
    ]
   },
   "f-ao": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.alteoper.de/spielplan -> 404",
-    "https://www.alteoper.de/de/spielplan -> 404",
-    "https://www.alteoper.de/kalender -> 404",
-    "https://www.alteoper.de/de/kalender -> 404",
-    "https://www.alteoper.de/termine -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "19:30",
+     "titel": "Romeo & Julia – Liebe ist alles",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18791"
+    }
+   ],
+   "quelle": "https://www.alteoper.de/de/programm",
+   "format": "html-datum"
   },
   "f-hr": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.hr-sinfonieorchester.de/spielplan -> 404",
-    "https://www.hr-sinfonieorchester.de/de/spielplan -> 404",
-    "https://www.hr-sinfonieorchester.de/programm -> 404",
-    "https://www.hr-sinfonieorchester.de/de/programm -> 404",
-    "https://www.hr-sinfonieorchester.de/kalender -> 404",
-    "https://www.hr-sinfonieorchester.de/de/kalender -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "13:00",
+     "titel": "Sendung"
+    }
+   ],
+   "quelle": "https://www.hr-sinfonieorchester.de/index.html",
+   "format": "html-time"
   },
   "b-bab": {
    "status": "fehler",
@@ -663,8 +689,8 @@
    "vorstellungen": [
     {
      "zeit": "20:00",
-     "titel": "Kaddu Beykat",
-     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/kaddu-beykat-6118/                "
+     "titel": "Gremlins",
+     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/gremlins-6120/                "
     }
    ],
    "quelle": "https://www.arsenal-berlin.de/",
@@ -722,12 +748,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "17:00",
-     "titel": "Der Kurzfilmtag"
+     "zeit": "19:15",
+     "titel": "La bola negra (OmU)"
     },
     {
-     "titel": "Die DEFA-Stiftung präsentiert:",
-     "url": "https://lichtblick-kino.org/reihe/26-12-21-der-kurzfilmtag/26-12-21-achtung-fertig-abflug"
+     "titel": "Animationsfilm für die ganze Familie",
+     "url": "https://lichtblick-kino.org/papayas-grosse-reise/"
     }
    ],
    "quelle": "https://lichtblick-kino.org/",
@@ -822,15 +848,16 @@
    ]
   },
   "m-ck": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "21:15",
-     "titel": "Queer Mixtape Kurzfilmtag 2026"
-    }
-   ],
-   "quelle": "https://www.city-kinos.de/",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.city-kinos.de/spielplan -> 404",
+    "https://www.city-kinos.de/de/spielplan -> 404",
+    "https://www.city-kinos.de/programm -> 404",
+    "https://www.city-kinos.de/de/programm -> 404",
+    "https://www.city-kinos.de/kalender -> 404",
+    "https://www.city-kinos.de/de/kalender -> 404"
+   ]
   },
   "m-lk": {
    "status": "fehler",
@@ -849,12 +876,12 @@
    "vorstellungen": [
     {
      "zeit": "18:00",
-     "titel": "Bright Star | Jane Campion",
+     "titel": "Was ist Film: Programm 27 | Was ist Film",
      "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
     },
     {
      "zeit": "20:30",
-     "titel": "★ | Durch die Nacht",
+     "titel": "Was ist Film: Programm 28 | Was ist Film",
      "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
     }
    ],
@@ -865,7 +892,7 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Montag 21.12.",
+     "titel": "Dienstag 22.12.",
      "url": "https://www.filmcasino.at/programm/?show=films&do=1"
     }
    ],
@@ -876,52 +903,57 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "16:00",
-     "titel": "Leica Reiner Holzemer",
-     "url": "https://www.votivkino.at/film/leica/"
+     "zeit": "15:45",
+     "titel": "Die Blutgräfin Ulrike Ottinger",
+     "url": "https://www.votivkino.at/film/die-blutgraefin/"
     },
     {
      "zeit": "16:00",
-     "titel": "Die lieben Eltern Emmanuel Patron",
-     "url": "https://www.votivkino.at/film/die-lieben-eltern/"
+     "titel": "Sterben für Anfänger Kurt Langbein",
+     "url": "https://www.votivkino.at/film/sterben-fuer-anfaenger/"
     },
     {
      "zeit": "16:15",
-     "titel": "No good Men Shahrbanoo Sadat",
-     "url": "https://www.votivkino.at/film/no-good-men/"
+     "titel": "Die andere Seite Mariko Minoguchi",
+     "url": "https://www.votivkino.at/film/die-andere-seite/"
     },
     {
      "zeit": "16:15",
-     "titel": "Wild Horse Nine Martin McDonagh",
-     "url": "https://www.votivkino.at/film/wild-horse-nine/"
+     "titel": "Biermann Jens Meurer",
+     "url": "https://www.votivkino.at/film/biermann/"
     },
     {
-     "zeit": "17:15",
-     "titel": "Minotaurus Andreï Zviaguintsev",
-     "url": "https://www.votivkino.at/film/minotaurus/"
-    },
-    {
-     "zeit": "17:45",
+     "zeit": "16:30",
      "titel": "Parallele Leben Asghar Farhadi",
      "url": "https://www.votivkino.at/film/parallele-leben/"
     },
     {
      "zeit": "18:00",
-     "titel": "Lieblingsmenschen Helena Hufnagel",
-     "url": "https://www.votivkino.at/film/lieblingsmenschen/"
+     "titel": "Behemoth! Tony Gilroy",
+     "url": "https://www.votivkino.at/film/behemoth/"
     },
     {
-     "zeit": "18:30",
+     "zeit": "18:00",
      "titel": "Heimsuchung Volker Schlöndorff",
      "url": "https://www.votivkino.at/film/heimsuchung-eine-jahrhundertgeschichte/"
     },
     {
-     "zeit": "18:30",
-     "titel": "Everytime Sandra Wollner",
-     "url": "https://www.votivkino.at/film/everytime/"
+     "zeit": "18:45",
+     "titel": "Lieblingsmenschen Helena Hufnagel",
+     "url": "https://www.votivkino.at/film/lieblingsmenschen/"
     },
     {
-     "zeit": "20:00",
+     "zeit": "18:45",
+     "titel": "No good Men Shahrbanoo Sadat",
+     "url": "https://www.votivkino.at/film/no-good-men/"
+    },
+    {
+     "zeit": "19:15",
+     "titel": "Nur geträumt Eric Toledano, Olivier Nakache",
+     "url": "https://www.votivkino.at/film/nur-getraeumt/"
+    },
+    {
+     "zeit": "20:30",
      "titel": "You can see everything Nathan Fielder, Lance Oppenheim",
      "url": "https://www.votivkino.at/film/you-can-see-everything/"
     },
@@ -932,11 +964,16 @@
     },
     {
      "zeit": "21:00",
-     "titel": "Nur geträumt Eric Toledano, Olivier Nakache",
-     "url": "https://www.votivkino.at/film/nur-getraeumt/"
+     "titel": "Minotaurus Andreï Zviaguintsev",
+     "url": "https://www.votivkino.at/specials/international-tuesday/#Programm"
     },
     {
      "zeit": "21:00",
+     "titel": "Wild Horse Nine Martin McDonagh",
+     "url": "https://www.votivkino.at/film/wild-horse-nine/"
+    },
+    {
+     "zeit": "21:30",
      "titel": "Broken English: Marianne Faithfull Jane Pollard, Iain Forsyth",
      "url": "https://www.votivkino.at/film/broken-english-marianne-faithfull/"
     }
@@ -948,12 +985,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "17:30",
-     "titel": "WIENER BLUES: THE LONELIEST MAN IN TOWN",
-     "url": "https://www.gartenbaukino.at/programm/wiener-blues-the-loneliest-man-in-town/"
+     "zeit": "18:00",
+     "titel": "GREMLINS",
+     "url": "https://www.gartenbaukino.at/programm/gremlins/"
     },
     {
-     "zeit": "19:30",
+     "zeit": "20:15",
      "titel": "YOU CAN SEE EVERYTHING",
      "url": "https://www.gartenbaukino.at/programm/you-can-see-everything/"
     }
@@ -1026,13 +1063,13 @@
    "vorstellungen": [
     {
      "zeit": "18:30",
-     "titel": "GoShorts Kurzfilmtour – Revolutions per Minute",
-     "url": "https://filmforum-hoechst.com/film/goshorts-kurzfilmtour-revolutions-per-minute/"
+     "titel": "Iván & Hadoum",
+     "url": "https://filmforum-hoechst.com/film/ivan-hadoum/2026-12-22/"
     },
     {
      "zeit": "20:30",
-     "titel": "höchst short präsentiert: Überraschungskurzfilme, KurzfilmJAM & Pub- Quiz",
-     "url": "https://filmforum-hoechst.com/film/hoechst-short-praesentiert-ueberraschungskurzfilme-kurzfilmjam-pub-quiz/"
+     "titel": "La Bola Negra",
+     "url": "https://filmforum-hoechst.com/film/la-bola-negra-2/"
     }
    ],
    "quelle": "https://filmforum-hoechst.com/",
@@ -1482,7 +1519,7 @@
      "url": "https://www.deichtorhallen.de/de/ausstellungen/joyce-pensato/"
     }
    ],
-   "quelle": "https://www.deichtorhallen.de/de/ausstellungen",
+   "quelle": "https://www.deichtorhallen.de/de/ausstellungen/",
    "format": "html-zeitraum"
   },
   "hh-bkf": {
@@ -1597,28 +1634,28 @@
    "format": "html-zeitraum"
   },
   "m-ap": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "Liaisons françaises",
-     "bis": "2027-04-04",
-     "url": "https://www.pinakothek.de/de/ausstellung/liaisons-francaises"
-    }
-   ],
-   "quelle": "https://www.pinakothek.de/de",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.pinakothek.de/de/alte-pinakothek/ausstellungen -> 404",
+    "https://www.pinakothek.de/ausstellungen -> ConnectionError",
+    "https://www.pinakothek.de/de/ausstellungen -> ConnectionError",
+    "https://www.pinakothek.de/ausstellungen/aktuell -> ConnectionError",
+    "https://www.pinakothek.de/exhibitions -> ConnectionError",
+    "https://www.pinakothek.de/en/exhibitions -> ConnectionError"
+   ]
   },
   "m-pdm": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "Die Nacht berührt die Erde",
-     "bis": "2027-02-21",
-     "url": "https://www.pinakothek.de/de/ausstellung/fritz-winter-die-nacht-beruehrt-die-erde"
-    }
-   ],
-   "quelle": "https://www.pinakothek.de/de",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.pinakothek.de/de/pinakothek-der-moderne/ausstellungen -> ConnectionError",
+    "https://www.pinakothek.de/ausstellungen -> ConnectionError",
+    "https://www.pinakothek.de/de/ausstellungen -> ConnectionError",
+    "https://www.pinakothek.de/ausstellungen/aktuell -> ConnectionError",
+    "https://www.pinakothek.de/exhibitions -> ConnectionError",
+    "https://www.pinakothek.de/en/exhibitions -> ConnectionError"
+   ]
   },
   "m-mb": {
    "status": "ok",
@@ -1670,15 +1707,16 @@
    "format": "html-zeitraum"
   },
   "m-dm": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Ausstellungsdaten erkannt",
-   "versuche": [
-    "https://www.deutsches-museum.de/ausstellungen -> 404",
-    "https://www.deutsches-museum.de/ausstellungen/aktuell -> 404",
-    "https://www.deutsches-museum.de/exhibitions -> 404",
-    "https://www.deutsches-museum.de/en/exhibitions -> 404",
-    "https://www.deutsches-museum.de/programm -> 404"
-   ]
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "Mehr zur Sonderausstellung",
+     "bis": "2027-08-31",
+     "url": "https://www.deutsches-museum.de/museumsinsel/ausstellung/sonderausstellungen/datong-chinesische-musikinstrumente-auf-grosser-reise"
+    }
+   ],
+   "quelle": "https://www.deutsches-museum.de/museumsinsel/ausstellung/alle-ausstellungen",
+   "format": "html-zeitraum"
   },
   "m-bnm": {
    "status": "ok",
@@ -2081,17 +2119,16 @@
    "format": "html-zeitraum"
   },
   "f-wkm": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "The Seruya Archive. Studies of the Wafuranki",
-     "von": "2026-11-13",
-     "bis": "2027-02-14",
-     "url": "https://www.weltkulturenmuseum.de/de/ausstellungen/The-Seruya-Archive"
-    }
-   ],
-   "quelle": "https://www.weltkulturenmuseum.de/de/ausstellungen/",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://weltkulturenmuseum.de/de/ausstellungen/ -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/ausstellungen -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/de/ausstellungen -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/ausstellungen/aktuell -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/exhibitions -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/en/exhibitions -> ConnectTimeout"
+   ]
   },
   "f-mak": {
    "status": "ok",
