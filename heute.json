@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-22",
- "stand": "2026-12-22T03:40+01:00",
+ "stand": "2026-12-22T04:08+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -999,16 +999,41 @@
    "format": "html-time"
   },
   "w-bk": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.burgkino.at/spielplan -> 404",
-    "https://www.burgkino.at/de/spielplan -> 404",
-    "https://www.burgkino.at/programm -> 404",
-    "https://www.burgkino.at/de/programm -> 404",
-    "https://www.burgkino.at/kalender -> 404",
-    "https://www.burgkino.at/de/kalender -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "15:10",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "15:15",
+     "titel": "The Third Man",
+     "url": "https://www.burgkino.at/movie/the-third-man"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "You Can See Everything",
+     "url": "https://www.burgkino.at/movie/you-can-see-everything"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "20:50",
+     "titel": "La bola negra",
+     "url": "https://www.burgkino.at/movie/la-bola-negra"
+    }
+   ],
+   "quelle": "https://www.burgkino.at/",
+   "format": "html-time"
   },
   "f-har": {
    "status": "fehler",
