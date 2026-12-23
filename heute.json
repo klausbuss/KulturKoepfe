@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-23",
- "stand": "2026-12-23T02:23+01:00",
+ "stand": "2026-12-23T02:47+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -722,12 +722,12 @@
    "status": "fehler",
    "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
+    "https://www.metropoliskino.de/ -> ConnectionError",
     "https://www.metropoliskino.de/spielplan -> 404",
     "https://www.metropoliskino.de/de/spielplan -> 404",
     "https://www.metropoliskino.de/programm -> 404",
     "https://www.metropoliskino.de/de/programm -> 404",
-    "https://www.metropoliskino.de/de/kalender -> 404",
-    "https://www.metropoliskino.de/termine -> 404"
+    "https://www.metropoliskino.de/de/kalender -> 404"
    ]
   },
   "hh-bmv": {
@@ -2061,10 +2061,10 @@
      "titel": "The Seruya Archive. Studies of the Wafuranki",
      "von": "2026-11-13",
      "bis": "2027-02-14",
-     "url": "https://www.weltkulturenmuseum.de/de/ausstellungen/The-Seruya-Archive"
+     "url": "https://www.weltkulturenmuseum.de/en/exhibitions/The-Seruya-Archive_en"
     }
    ],
-   "quelle": "https://www.weltkulturenmuseum.de/de/ausstellungen/",
+   "quelle": "https://www.weltkulturenmuseum.de/en/exhibitions/",
    "format": "html-zeitraum"
   },
   "f-mak": {
