@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-25",
- "stand": "2026-12-25T02:20+01:00",
+ "stand": "2026-12-25T02:51+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -439,7 +439,7 @@
     {
      "zeit": "18:00",
      "titel": "Merlin oder das wüste Land",
-     "url": "https://www.burgtheater.at/index.php/veranstaltungen/merlin-oder-das-wueste-land/2026-12-25"
+     "url": "https://www.burgtheater.at/veranstaltungen/merlin-oder-das-wueste-land/2026-12-25"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
@@ -520,6 +520,7 @@
    "status": "fehler",
    "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
+    "https://www.musikverein.at/spielplan -> ConnectionError",
     "https://www.musikverein.at/programm -> 404",
     "https://www.musikverein.at/de/programm -> 404",
     "https://www.musikverein.at/kalender -> 404",
