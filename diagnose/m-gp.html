@@ -567,7 +567,7 @@
                                 <div class="d-flex input-daterange justify-content-between">
                                     <div class="dateRangeFromContainer position-relative w-40">
                                         <label class="visually-hidden" for="dateRangeForm">von</label>
-                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-25" aria-label="Von">
+                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-26" aria-label="Von">
                                     </div>
                                     <label for="dateRangeUntil" class="input-group-addon p-2 my-1">&nbsp;bis&nbsp;</label>
                                     <div class="w-40">
@@ -617,7 +617,6 @@
                                                             <option value="1076">Gärtnerplatz Open Air 2027</option>
                                                             <option value="1075">Gestatten, Euer Otti</option>
                                                             <option value="1103">Hangover-Konzert</option>
-                                                            <option value="410">Hänsel und Gretel</option>
                                                             <option value="430">Im weißen Rössl</option>
                                                             <option value="836">Kammerkonzert</option>
                                                             <option value="902">Kunst trifft Kunst</option>
@@ -848,7 +847,7 @@ if (Cookies.get('filterProduktion')) {
     }
 }
 
-var filter = filter("#spielplan", false, "2026-12-25", "2027-07-29");
+var filter = filter("#spielplan", false, "2026-12-26", "2027-07-29");
 
 function spielplanNachladen(letzterTermin = 0) {
     if (!stopSpielplanLoading) {
