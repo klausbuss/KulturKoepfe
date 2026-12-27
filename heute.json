@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-27",
- "stand": "2026-12-27T01:46+01:00",
+ "stand": "2026-12-27T02:07+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -81,7 +81,7 @@
    "vorstellungen": [
     {
      "titel": "Sturm auf Berlin",
-     "url": "https://www.berliner-ensemble.de/index.php/inszenierung/sturm-auf-berlin"
+     "url": "https://www.berliner-ensemble.de/inszenierung/sturm-auf-berlin"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -315,6 +315,11 @@
    "vorstellungen": [
     {
      "zeit": "14:00",
+     "titel": "Der Nussknacker",
+     "ort": "Staatsoper, Großes Haus"
+    },
+    {
+     "zeit": "19:00",
      "titel": "Der Nussknacker",
      "ort": "Staatsoper, Großes Haus"
     }
