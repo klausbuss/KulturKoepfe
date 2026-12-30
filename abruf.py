@@ -938,6 +938,40 @@ def ausstellungen_abrufen(hid, eintrag):
     return {"status": "fehler", "grund": grund, "versuche": fehler[:6]}
 
 
+WPW_HAEUSER = ("Barkenhoff", "Große Kunstschau", "Haus im Schluh", "Worpsweder Kunsthalle")
+WPW_DATUM = re.compile(r"(\d{1,2})\.\s*(\d{1,2})\.\s*(20\d\d)")
+
+
+def worpswede_abrufen():
+    """Eine gemeinsame Seite für vier Häuser: jede Ausstellung mit dem Namen ihres Museums."""
+    url = "https://www.worpswede-museen.de/aktuelle-ausstellungen"
+    r = laden(url)
+    soup = BeautifulSoup(r.text, "html.parser")
+    liste, orte, titel, zeit = [], [], None, None
+    for e in soup.find_all(["h3", "h4", "p"]):
+        text = " ".join(e.get_text(" ").split())
+        if e.name == "h4" and text in WPW_HAEUSER:
+            if titel or zeit:            # voriger Block war unvollständig
+                orte, titel, zeit = [], None, None
+            orte.append(text)
+        elif orte and e.name == "h3":
+            titel = text
+        elif orte and not zeit and len(text) < 60 and WPW_DATUM.search(text):
+            zeit = text
+        if orte and titel and zeit:
+            tage = [dt.date(int(j), int(m), int(t)) for t, m, j in WPW_DATUM.findall(zeit)]
+            von, bis = tage[0], tage[1] if len(tage) > 1 else None
+            if von <= HEUTE and (bis is None or bis >= HEUTE):
+                a = {"titel": " und ".join(orte) + ": " + titel, "von": von.isoformat(), "url": url}
+                if bis:
+                    a["bis"] = bis.isoformat()
+                liste.append(a)
+            orte, titel, zeit = [], None, None
+    if not liste:
+        return {"status": "fehler", "grund": "geladen, aber keine Ausstellungsdaten erkannt", "versuche": [url]}
+    return {"status": "ok", "ausstellungen": liste, "quelle": r.url, "format": "worpswede"}
+
+
 # ---------- pro Haus ----------
 
 def speichere_diagnose(hid, seite):
@@ -1028,11 +1062,11 @@ def main():
         if eintrag is None:
             continue
         try:
-            res = ausstellungen_abrufen(hid, eintrag)
+            res = worpswede_abrufen() if hid == "hb-wpw" else ausstellungen_abrufen(hid, eintrag)
         except Exception as e:  # ein Museum darf nie den ganzen Lauf stoppen
             res = {"status": "fehler", "grund": f"{type(e).__name__}: {e}"}
         ergebnis["haeuser"][hid] = res
-        info = (", ".join(a["titel"] + " (bis " + a["bis"] + ")" for a in res.get("ausstellungen", []))
+        info = (", ".join(a["titel"] + " (bis " + a.get("bis", "offen") + ")" for a in res.get("ausstellungen", []))
                 or res.get("grund", "keine laufende Ausstellung"))
         if res["status"] == "fehler":
             info += "  |  " + "; ".join(res.get("versuche", [])[:3])

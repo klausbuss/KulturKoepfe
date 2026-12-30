@@ -2177,6 +2177,30 @@
    ],
    "quelle": "https://www.mfk-frankfurt.de/ausstellungen/",
    "format": "html-zeitraum"
+  },
+  "hb-wpw": {
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "Barkenhoff und Große Kunstschau: Paula Modersohn-Becker Kunstpreis 2026",
+     "von": "2026-11-21",
+     "url": "https://www.worpswede-museen.de/aktuelle-ausstellungen",
+     "bis": "2027-02-28"
+    },
+    {
+     "titel": "Haus im Schluh: Heinrich und Martha Vogeler – Kunst, Liebe, Leben",
+     "von": "2026-11-22",
+     "url": "https://www.worpswede-museen.de/aktuelle-ausstellungen"
+    },
+    {
+     "titel": "Worpsweder Kunsthalle: TERRA INCOGNITA – Unterwegs zwischen Wirklichkeit und Imagination",
+     "von": "2026-11-15",
+     "url": "https://www.worpswede-museen.de/aktuelle-ausstellungen",
+     "bis": "2027-03-07"
+    }
+   ],
+   "quelle": "https://www.worpswede-museen.de/aktuelle-ausstellungen",
+   "format": "worpswede"
   }
  }
 }

@@ -738,7 +738,7 @@ function heuteBlockDaten(id){
     if(h.status!=="ok") return "";
     return `<div class="heute"><h4>Aktuelle Ausstellungen</h4><ul>` + h.ausstellungen.map(a=>`
       <li><b>${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.titel)}</a>` : esc(a.titel)}</b>
-      <span>bis ${datumKurz(a.bis)}</span></li>`).join("") + `</ul></div>`;
+      <span>${a.bis ? "bis "+datumKurz(a.bis) : "laufende Sammlungsschau"}</span></li>`).join("") + `</ul></div>`;
   }
   const kopf = VORTAG ? "Gestern lief" : "Heute läuft";
   const hinweis = VORTAG ? `<li><span>Stand von gestern – die Aktualisierung für heute folgt.</span></li>` : "";
