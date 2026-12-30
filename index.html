@@ -25,7 +25,7 @@
   h2{padding:22px 18px 10px;font-stretch:70%;font-weight:900;font-size:32px;line-height:1.05}
   .gross{display:block;width:calc(100% - 36px);margin:0 18px 12px;padding:26px 20px;text-align:left;font:inherit;font-stretch:62%;font-weight:900;font-size:48px;line-height:1;color:#fff;background:#000;border:0;cursor:pointer}
   .gross small{display:block;font-stretch:100%;font-weight:400;font-size:15px;margin-top:8px;opacity:.85}
-  .gross.u6{background:var(--u6)} .gross.u9{background:var(--u9)} .gross.u3{background:var(--u3)} .gross.u8{background:var(--u8)}
+  .gross.u2{background:var(--u2)} .gross.u6{background:var(--u6)} .gross.u9{background:var(--u9)} .gross.u3{background:var(--u3)} .gross.u8{background:var(--u8)}
   .gross.dezent{background:none;color:#000;font-stretch:70%;font-size:26px;padding:4px 0 14px;border-bottom:1px solid var(--linie)}
   .gross.dezent.oben{margin-top:18px}
   .gross.dezent small{color:var(--grau);opacity:1;font-size:14px;margin-top:4px}
@@ -92,8 +92,8 @@
   </details>
 </div>
 <script>
-const SPARTEN = {"Theater":"var(--u6)","Festival":"var(--u2)","Oper":"var(--u3)","Tanz":"var(--u7)","Konzert":"var(--u5)","Museum":"var(--u8)","Kino":"var(--u9)"};
-const BEREICHE = {theater:"Theater", musik:"Musik", museen:"Museen", kino:"Kinos"};
+const SPARTEN = {"Theater":"var(--u6)","Festival":"var(--u2)","Oper":"var(--u3)","Tanz":"var(--u7)","Konzert":"var(--u5)","Museum":"var(--u8)","Kino":"var(--u9)","Magazin":"var(--u2)"};
+const BEREICHE = {theater:"Theater", musik:"Musik", museen:"Museen", kino:"Kinos", kultur:"Kulturinstitutionen"};
 const HAEUSER = [
   {stadt:"berlin",id:"so",bereich:"musik",name:"Staatsoper Unter den Linden",sparte:"Oper",bezirk:"Mitte",c:[13.3955,52.5165],web:"staatsoper-berlin.de"},
   {stadt:"berlin",id:"do",bereich:"musik",name:"Deutsche Oper Berlin",sparte:"Oper",bezirk:"Charlottenburg-Wilmersdorf",c:[13.3087,52.5121],web:"deutscheoperberlin.de"},
@@ -249,6 +249,7 @@ const HAEUSER = [
   ,{stadt:"bremen",id:"hb-gon",bereich:"kino",name:"Gondel",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Schwachhausen",c:[8.846,53.0865],web:"bremerfilmkunsttheater.de"}
   ,{stadt:"bremen",id:"hb-cio",bereich:"kino",name:"Cinema im Ostertor",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Östliche Vorstadt",c:[8.821,53.0725],web:"bremerfilmkunsttheater.de"}
   ,{stadt:"bremen",id:"hb-c46",bereich:"kino",name:"City 46",zusatz:"Kommunalkino",sparte:"Kino",bezirk:"Findorff",c:[8.807,53.086],web:"city46.de"}
+  ,{stadt:"bremen",id:"hb-mix",bereich:"kultur",name:"Mix",zusatz:"Programmzeitschrift, geschlossen seit 2025",sparte:"Magazin",bezirk:"Bremen",c:null,web:""}
 ];
 const haus = id => HAEUSER.find(h=>h.id===id);
 const intendanz = [
@@ -437,6 +438,8 @@ const intendanz = [
   ["hb-cio","Manfred Brocki","Leiter","Leitet die Bremer Filmkunsttheater mit Schauburg, Atlantis, Gondel und Cinema im Ostertor."],
   ["hb-c46","Holger Tepe","Geschäftsleitung","Seit 2019 beim Kommunalkino, zuständig für Strategie und Programm."],
   ["hb-c46","Johanna Melinkat","Geschäftsleitung","Teilt sich die Geschäftsleitung mit Holger Tepe, unter anderem zuständig für Finanzen."]
+  ,["hb-mix","Torsten Höner","Geschäftsführer","Verleger und Geschäftsführer des Mix, das Ende 2025 eingestellt wurde.","-"],
+  ["hb-mix","Stefan Groetzsch","Sales Responsible","Sales Responsible beim Mix.","-"]
 ].map(([h,name,rolle,bio,foto,credit,fotoseite])=>({haus:h,name,rolle,bio,foto,credit,fotoseite}));
 
 // Personen, für die ein Foto im deutschen Wikipedia-Artikel gesucht wird.
@@ -769,11 +772,12 @@ function render(){
       <button class="gross" data-set='{"bereich":"theater"}'>Theater<small>${anzahl("theater")} öffentliche Bühnen</small></button>
       <button class="gross u3" data-set='{"bereich":"musik"}'>Musik<small>${anzahl("musik")} Opern, Konzerthäuser und Orchester</small></button>
       <button class="gross u8" data-set='{"bereich":"museen"}'>Museen<small>${anzahl("museen")} Museen und Ausstellungshäuser</small></button>
-      <button class="gross u9" data-set='{"bereich":"kino"}'>Kino<small>${anzahl("kino")} Programmkinos und Filmmuseen</small></button>`;
+      <button class="gross u9" data-set='{"bereich":"kino"}'>Kino<small>${anzahl("kino")} Programmkinos und Filmmuseen</small></button>` +
+      (anzahl("kultur") ? `<button class="gross u2" data-set='{"bereich":"kultur"}'>Kulturinstitutionen<small>Programmzeitschriften</small></button>` : "");
   } else if(!state.haus){
     v = `
-      <button class="gross dezent oben" data-set='{"haus":"alle"}'><span aria-hidden="true">→ </span>Übersicht<small>${leute().length} ${["museen","kino"].includes(state.bereich) ? "Köpfe" : "Leitungspersonen"}</small></button>
-      <h2>${{theater:"Die Theater:", musik:"Die Häuser:", museen:"Die Museen:", kino:"Die Kinos:"}[state.bereich]}</h2>` + HAEUSER.filter(h=>imOrt(h) && h.bereich===state.bereich).sort(nachRang).map(h=>`
+      <button class="gross dezent oben" data-set='{"haus":"alle"}'><span aria-hidden="true">→ </span>Übersicht<small>${leute().length} ${["museen","kino","kultur"].includes(state.bereich) ? "Köpfe" : "Leitungspersonen"}</small></button>
+      <h2>${{theater:"Die Theater:", musik:"Die Häuser:", museen:"Die Museen:", kino:"Die Kinos:", kultur:"Die Institutionen:"}[state.bereich]}</h2>` + HAEUSER.filter(h=>imOrt(h) && h.bereich===state.bereich).sort(nachRang).map(h=>`
       <button class="zeile" data-set='{"haus":"${h.id}"}'>
         <span class="bar" style="background:${SPARTEN[h.sparte]}"></span>
         <span><b>${h.name}</b><small>${h.zusatz ? h.zusatz + ", " : ""}${h.bezirk}</small>${heuteKurz(h.id)}</span>
@@ -790,8 +794,8 @@ function render(){
     const h = haus(state.haus);
     const team = intendanz.filter(p=>p.haus===h.id);
     v = `<h2>${h.name}</h2>` + heuteBlock(h.id) + `
-      <a class="link" href="https://${h.web}" target="_blank" rel="noopener">${h.bereich==="museen" ? "Ausstellungen" : "Spielplan"} auf ${h.web.split("/")[0]}</a>
-      <h3>${["museen","kino"].includes(h.bereich) ? "Köpfe" : "Leitung"}</h3>` + team.map(p=>`
+      ${h.web ? `<a class="link" href="https://${h.web}" target="_blank" rel="noopener">${h.bereich==="museen" ? "Ausstellungen" : "Spielplan"} auf ${h.web.split("/")[0]}</a>` : ""}
+      <h3>${["museen","kino","kultur"].includes(h.bereich) ? "Köpfe" : "Leitung"}</h3>` + team.map(p=>`
         <div class="kopf" data-name="${p.name}">
           <div class="portrait" style="background:${SPARTEN[h.sparte]}" aria-hidden="true">${initialen(p.name)}</div>
           <div class="text"><b>${p.name}</b><div class="rolle">${p.rolle}</div><p>${p.bio}</p></div>
