@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-30",
- "stand": "2026-12-30T03:14+01:00",
+ "stand": "2026-12-30T08:46+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -121,14 +121,14 @@
   },
   "sh": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.schaubuehne.de/de/spielplan/ -> ConnectTimeout",
-    "https://www.schaubuehne.de/spielplan -> ConnectTimeout",
-    "https://www.schaubuehne.de/de/spielplan -> ConnectTimeout",
-    "https://www.schaubuehne.de/programm -> ConnectTimeout",
-    "https://www.schaubuehne.de/de/programm -> ConnectTimeout",
-    "https://www.schaubuehne.de/kalender -> ConnectTimeout"
+    "https://www.schaubuehne.de/de/spielplan/ -> 404",
+    "https://www.schaubuehne.de/spielplan -> 404",
+    "https://www.schaubuehne.de/de/spielplan -> 404",
+    "https://www.schaubuehne.de/programm -> 404",
+    "https://www.schaubuehne.de/de/programm -> 404",
+    "https://www.schaubuehne.de/kalender -> 404"
    ]
   },
   "hau": {
@@ -198,14 +198,14 @@
   },
   "ph": {
    "status": "fehler",
-   "grund": "keine Seite erreichbar",
+   "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.berliner-philharmoniker.de/konzerte/kalender/ -> 403",
     "https://www.berliner-philharmoniker.de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/programm -> 403",
     "https://www.berliner-philharmoniker.de/de/programm -> 403",
-    "https://www.berliner-philharmoniker.de/kalender -> 403"
+    "https://www.berliner-philharmoniker.de/kalender -> 403",
+    "https://www.berliner-philharmoniker.de/de/kalender -> 403"
    ]
   },
   "kh": {
@@ -362,9 +362,14 @@
      "zeit": "19:30",
      "titel": "Catarina oder Von der Schönheit, Faschisten zu töten",
      "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/catarina-oder-von-der-schoenheit-faschisten-zu-toeten"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Die Räuber – Erstes internationales Schlachthoftheater",
+     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-erstes-internationales-schlachthoftheater"
     }
    ],
-   "quelle": "https://www.muenchner-volkstheater.de/",
+   "quelle": "https://www.muenchner-volkstheater.de/programm/spielplan",
    "format": "html-datum"
   },
   "m-bso": {
@@ -380,16 +385,16 @@
    ]
   },
   "m-gp": {
-   "status": "fehler",
-   "grund": "keine Seite erreichbar",
-   "versuche": [
-    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
-    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "19:30",
+     "titel": "News",
+     "url": "https://www.gaertnerplatztheater.de/de/start/index.html#belowHeader"
+    }
+   ],
+   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
+   "format": "html-datum"
   },
   "m-mph": {
    "status": "ok",
@@ -421,7 +426,7 @@
     {
      "zeit": "18:00",
      "titel": "Wir sind noch einmal davongekommen",
-     "url": "https://www.burgtheater.at/veranstaltungen/wir-sind-noch-einmal-davongekommen/2026-12-30"
+     "url": "https://www.burgtheater.at/index.php/veranstaltungen/wir-sind-noch-einmal-davongekommen/2026-12-30"
     },
     {
      "zeit": "19:30",
@@ -516,7 +521,6 @@
    "status": "fehler",
    "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.musikverein.at/spielplan -> ConnectionError",
     "https://www.musikverein.at/programm -> 404",
     "https://www.musikverein.at/de/programm -> 404",
     "https://www.musikverein.at/kalender -> 404",
@@ -934,16 +938,41 @@
    "format": "html-time"
   },
   "w-bk": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.burgkino.at/spielplan -> 404",
-    "https://www.burgkino.at/de/spielplan -> 404",
-    "https://www.burgkino.at/programm -> 404",
-    "https://www.burgkino.at/de/programm -> 404",
-    "https://www.burgkino.at/kalender -> 404",
-    "https://www.burgkino.at/de/kalender -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "14:30",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "15:30",
+     "titel": "Minotaur",
+     "url": "https://www.burgkino.at/movie/minotaur"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "You Can See Everything",
+     "url": "https://www.burgkino.at/movie/you-can-see-everything"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Dune: Part Three",
+     "url": "https://www.burgkino.at/movie/dune-part-three"
+    },
+    {
+     "zeit": "20:50",
+     "titel": "You Can See Everything",
+     "url": "https://www.burgkino.at/movie/you-can-see-everything"
+    }
+   ],
+   "quelle": "https://www.burgkino.at/",
+   "format": "html-time"
   },
   "f-har": {
    "status": "fehler",
@@ -1031,6 +1060,490 @@
     "https://www.orfeos.de/programm -> SSLError",
     "https://www.orfeos.de/de/programm -> SSLError",
     "https://www.orfeos.de/kalender -> SSLError"
+   ]
+  },
+  "hb-th": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.theaterbremen.de/spielplan -> 404",
+    "https://www.theaterbremen.de/de/spielplan -> 404",
+    "https://www.theaterbremen.de/programm -> 404",
+    "https://www.theaterbremen.de/de/programm -> 404",
+    "https://www.theaterbremen.de/de/kalender -> 404",
+    "https://www.theaterbremen.de/termine -> 404"
+   ]
+  },
+  "hb-bsc": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "19:00",
+     "titel": "Constellations",
+     "url": "https://www.shakespeare-company.com/tickets/?id=13155"
+    }
+   ],
+   "quelle": "https://www.shakespeare-company.com/spielplan/",
+   "format": "html-datum"
+  },
+  "hb-sw": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.schwankhalle.de/spielplan -> 404",
+    "https://www.schwankhalle.de/de/spielplan -> 404",
+    "https://www.schwankhalle.de/kalender -> 404",
+    "https://www.schwankhalle.de/de/kalender -> 404",
+    "https://www.schwankhalle.de/termine -> 404",
+    "https://www.schwankhalle.de/konzerte -> 404"
+   ]
+  },
+  "hb-phil": {
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.bremerphilharmoniker.de/spielplan -> SSLError",
+    "https://www.bremerphilharmoniker.de/de/spielplan -> SSLError",
+    "https://www.bremerphilharmoniker.de/programm -> SSLError",
+    "https://www.bremerphilharmoniker.de/de/programm -> SSLError",
+    "https://www.bremerphilharmoniker.de/kalender -> SSLError",
+    "https://www.bremerphilharmoniker.de/de/kalender -> SSLError"
+   ]
+  },
+  "hb-dkam": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.kammerphilharmonie.com/spielplan -> 404",
+    "https://www.kammerphilharmonie.com/de/spielplan -> 404",
+    "https://www.kammerphilharmonie.com/programm -> 404",
+    "https://www.kammerphilharmonie.com/de/programm -> 404",
+    "https://www.kammerphilharmonie.com/kalender -> 404",
+    "https://www.kammerphilharmonie.com/de/kalender -> 404"
+   ]
+  },
+  "hb-gl": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "20:00",
+     "titel": "Philharmonie der Solisten »Vivaldi – Die vier Jahreszeiten«",
+     "ort": "Großer Saal, Germany",
+     "url": "https://www.glocke.de/event/philharmonie-der-solisten-vivaldi-die-vier-jahreszeiten-9/"
+    }
+   ],
+   "quelle": "https://www.glocke.de",
+   "format": "ical"
+  },
+  "hb-mf": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.musikfest-bremen.de/spielplan -> 404",
+    "https://www.musikfest-bremen.de/de/spielplan -> 404",
+    "https://www.musikfest-bremen.de/kalender -> 404",
+    "https://www.musikfest-bremen.de/de/kalender -> 404",
+    "https://www.musikfest-bremen.de/termine -> 404"
+   ]
+  },
+  "hb-sch": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:45",
+     "titel": "Vaterland",
+     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+    },
+    {
+     "zeit": "12:00",
+     "titel": "No Good Men",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+    },
+    {
+     "zeit": "12:30",
+     "titel": "Der Festländer",
+     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+    },
+    {
+     "zeit": "13:45",
+     "titel": "You Can See Everything (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
+    },
+    {
+     "zeit": "15:30",
+     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
+    },
+    {
+     "zeit": "15:45",
+     "titel": "Wild Horse Nine",
+     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+    },
+    {
+     "zeit": "17:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "Follies - Die Lust mit der Liebe (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
+    },
+    {
+     "zeit": "17:30",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "The Miracle Club (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+    },
+    {
+     "zeit": "18:15",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "La bola negra (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Nur geträumt (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Zwischen den Welten",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+    }
+   ],
+   "quelle": "https://bremerfilmkunsttheater.de/programm",
+   "format": "json-ld"
+  },
+  "hb-atl": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:45",
+     "titel": "Vaterland",
+     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+    },
+    {
+     "zeit": "12:00",
+     "titel": "No Good Men",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+    },
+    {
+     "zeit": "12:30",
+     "titel": "Der Festländer",
+     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+    },
+    {
+     "zeit": "13:45",
+     "titel": "You Can See Everything (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
+    },
+    {
+     "zeit": "15:30",
+     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
+    },
+    {
+     "zeit": "15:45",
+     "titel": "Wild Horse Nine",
+     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+    },
+    {
+     "zeit": "17:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "Follies - Die Lust mit der Liebe (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
+    },
+    {
+     "zeit": "17:30",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "The Miracle Club (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+    },
+    {
+     "zeit": "18:15",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "La bola negra (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Nur geträumt (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Zwischen den Welten",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+    }
+   ],
+   "quelle": "https://bremerfilmkunsttheater.de/programm",
+   "format": "json-ld"
+  },
+  "hb-gon": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:45",
+     "titel": "Vaterland",
+     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+    },
+    {
+     "zeit": "12:00",
+     "titel": "No Good Men",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+    },
+    {
+     "zeit": "12:30",
+     "titel": "Der Festländer",
+     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+    },
+    {
+     "zeit": "13:45",
+     "titel": "You Can See Everything (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
+    },
+    {
+     "zeit": "15:30",
+     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
+    },
+    {
+     "zeit": "15:45",
+     "titel": "Wild Horse Nine",
+     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+    },
+    {
+     "zeit": "17:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "Follies - Die Lust mit der Liebe (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
+    },
+    {
+     "zeit": "17:30",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "The Miracle Club (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+    },
+    {
+     "zeit": "18:15",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "La bola negra (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Nur geträumt (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Zwischen den Welten",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+    }
+   ],
+   "quelle": "https://bremerfilmkunsttheater.de/programm",
+   "format": "json-ld"
+  },
+  "hb-cio": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "11:45",
+     "titel": "Vaterland",
+     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+    },
+    {
+     "zeit": "12:00",
+     "titel": "No Good Men",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+    },
+    {
+     "zeit": "12:30",
+     "titel": "Der Festländer",
+     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+    },
+    {
+     "zeit": "13:45",
+     "titel": "You Can See Everything (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
+    },
+    {
+     "zeit": "15:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
+    },
+    {
+     "zeit": "15:30",
+     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
+     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
+    },
+    {
+     "zeit": "15:45",
+     "titel": "Wild Horse Nine",
+     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+    },
+    {
+     "zeit": "17:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+    },
+    {
+     "zeit": "17:15",
+     "titel": "Follies - Die Lust mit der Liebe (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
+    },
+    {
+     "zeit": "17:30",
+     "titel": "Lieblingsmenschen",
+     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "The Miracle Club (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+    },
+    {
+     "zeit": "18:15",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+    },
+    {
+     "zeit": "19:30",
+     "titel": "La bola negra (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Kochschule Schwarz",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Dune: Part Three",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Nur geträumt (OmU)",
+     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Zwischen den Welten",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+    }
+   ],
+   "quelle": "https://bremerfilmkunsttheater.de/programm",
+   "format": "json-ld"
+  },
+  "hb-c46": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.city46.de/spielplan -> 404",
+    "https://www.city46.de/de/spielplan -> 404",
+    "https://www.city46.de/de/programm -> 404",
+    "https://www.city46.de/kalender -> 404",
+    "https://www.city46.de/de/kalender -> 404",
+    "https://www.city46.de/termine -> 404"
    ]
   },
   "b-nm": {
@@ -1685,8 +2198,7 @@
     "https://antike-am-koenigsplatz.mwn.de/ -> ConnectionError",
     "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> 404",
     "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> ConnectionError",
-    "https://www.antike-am-koenigsplatz.mwn.de/en/exhibitions -> ConnectionError",
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 404",
     "https://www.antike-am-koenigsplatz.mwn.de/programm -> 404"
    ]
   },
@@ -2178,6 +2690,86 @@
    "quelle": "https://www.mfk-frankfurt.de/ausstellungen/",
    "format": "html-zeitraum"
   },
+  "hb-kh": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Ausstellungsdaten erkannt",
+   "versuche": [
+    "https://www.kunsthalle-bremen.de/ausstellungen/aktuell -> 404",
+    "https://www.kunsthalle-bremen.de/exhibitions -> 404",
+    "https://www.kunsthalle-bremen.de/programm -> 404"
+   ]
+  },
+  "hb-um": {
+   "status": "keine",
+   "ausstellungen": [],
+   "quelle": "https://www.uebersee-museum.de/ausstellung/der-blaue-kontinent/",
+   "format": "html-zeitraum"
+  },
+  "hb-fm": {
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "playmobil. stadtgeschichte(n)",
+     "bis": "2027-12-30",
+     "url": "https://www.focke-museum.de/was-ist-los/playmobil/"
+    }
+   ],
+   "quelle": "https://www.focke-museum.de/",
+   "format": "html-zeitraum"
+  },
+  "hb-wb": {
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "Better Together! Aase & Poul Gernes",
+     "von": "2026-11-14",
+     "bis": "2027-03-28",
+     "url": "https://weserburg.de/ausstellung/better-together-aase-poul-gernes/"
+    },
+    {
+     "titel": "Edition S Press. Gedichte, die man hören muss",
+     "von": "2026-09-12",
+     "bis": "2027-08-29",
+     "url": "https://weserburg.de/ausstellung/edition-s-press/"
+    }
+   ],
+   "quelle": "https://weserburg.de/ausstellungen/aktuell/",
+   "format": "html-zeitraum"
+  },
+  "hb-pmb": {
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "150 / 100 Paula Modersohn-Becker Museum 2026 / 2027",
+     "von": "2026-02-08",
+     "bis": "2027-02-21",
+     "url": "https://www.museen-boettcherstrasse.de/ausstellungen/150-100/"
+    },
+    {
+     "titel": "Paula Modersohn-Becker: Short Stories",
+     "von": "2026-11-14",
+     "bis": "2027-02-21",
+     "url": "https://www.museen-boettcherstrasse.de/ausstellungen/paula-modersohn-becker-und-die-alten-worpsweder-landschaften/"
+    },
+    {
+     "titel": "AURA. Paula Modersohn-Becker. Die Bildnisse",
+     "von": "2026-11-14",
+     "bis": "2027-02-21",
+     "url": "https://www.museen-boettcherstrasse.de/ausstellungen/aura-paula-modersohn-becker-die-bildnisseung/"
+    }
+   ],
+   "quelle": "https://www.museen-boettcherstrasse.de/ausstellungen",
+   "format": "html-zeitraum"
+  },
+  "hb-gmh": {
+   "status": "fehler",
+   "grund": "geladen, aber keine Ausstellungsdaten erkannt",
+   "versuche": [
+    "https://www.marcks.de/exhibitions -> 404",
+    "https://www.marcks.de/en/exhibitions -> 404",
+    "https://www.marcks.de/programm -> 404"
+   ]
+  },
   "hb-wpw": {
    "status": "ok",
    "ausstellungen": [
@@ -2188,12 +2780,12 @@
      "bis": "2027-02-28"
     },
     {
-     "titel": "Haus im Schluh: Heinrich und Martha Vogeler – Kunst, Liebe, Leben",
+     "titel": "Haus im Schluh: Heinrich und Martha Vogeler",
      "von": "2026-11-22",
      "url": "https://www.worpswede-museen.de/aktuelle-ausstellungen"
     },
     {
-     "titel": "Worpsweder Kunsthalle: TERRA INCOGNITA – Unterwegs zwischen Wirklichkeit und Imagination",
+     "titel": "Worpsweder Kunsthalle: TERRA INCOGNITA - Unterwegs zwischen Wirklichkeit und Imagination",
      "von": "2026-11-15",
      "url": "https://www.worpswede-museen.de/aktuelle-ausstellungen",
      "bis": "2027-03-07"

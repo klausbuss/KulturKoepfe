@@ -567,7 +567,7 @@
                                 <div class="d-flex input-daterange justify-content-between">
                                     <div class="dateRangeFromContainer position-relative w-40">
                                         <label class="visually-hidden" for="dateRangeForm">von</label>
-                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-27" aria-label="Von">
+                                        <input type="date" class="form-control my-1 alternateGlyphs" id="dateRangeFrom" value="2026-12-30" aria-label="Von">
                                     </div>
                                     <label for="dateRangeUntil" class="input-group-addon p-2 my-1">&nbsp;bis&nbsp;</label>
                                     <div class="w-40">
@@ -607,7 +607,6 @@
                                                             <option value="774">Die Fledermaus</option>
                                                             <option value="1067">Die Landstreicher</option>
                                                             <option value="440">Die lustige Witwe</option>
-                                                            <option value="1069">Die Reise nach Reims</option>
                                                             <option value="900">Die Zauberflöte</option>
                                                             <option value="420">Drei Männer im Schnee</option>
                                                             <option value="1065">Far West</option>
@@ -847,7 +846,7 @@ if (Cookies.get('filterProduktion')) {
     }
 }
 
-var filter = filter("#spielplan", false, "2026-12-27", "2027-07-29");
+var filter = filter("#spielplan", false, "2026-12-30", "2027-07-29");
 
 function spielplanNachladen(letzterTermin = 0) {
     if (!stopSpielplanLoading) {

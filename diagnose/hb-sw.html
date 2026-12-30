@@ -1,0 +1,1429 @@
+<!-- https://schwankhalle.de/de/programm/kalender -->
+<!DOCTYPE html>
+<html data-template="events_listed" lang="de" >
+
+<head>
+	<meta charset="UTF-8">
+	<title>Kalender · Schwankhalle</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Kommende Veranstaltungen." />
+	<link rel="canonical" href="https://schwankhalle.de/de/programm/kalender">
+	<link rel="icon" type="image/svg+xml" href="https://schwankhalle.de/de/programm/kalender/favicon.svg">
+	<link href="https://schwankhalle.de/assets/css/style.css?v=1766413286" rel="stylesheet">	<link rel="preload" href="https://schwankhalle.de/assets/fonts/HALTimezone-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://schwankhalle.de/assets/fonts/HALTimezone-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://schwankhalle.de/assets/fonts/SoftieSchwankhalle-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://schwankhalle.de/assets/fonts/Softie_v1.3-regular.woff2" as="font" type="font/woff2" crossorigin>
+	  <meta property="og:image" content="https://schwankhalle.de/media/site/eb11c2b0a3-1766413610/web-meta.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta property="og:title" content="Schwankhalle · Kalender" />
+
+<meta property="og:description" content="Kommende Veranstaltungen." />
+	
+	<script>
+		(function() {
+
+			// Color handling
+			const pageColor = "#ffffff";
+			const siteColors = [
+    "#ff6f36",
+    "#fff87a",
+    "#40e397",
+    "#ff82e0",
+    "#9a74f2",
+    "#59e9ff"
+];
+			const color = pageColor || siteColors[Math.floor(Math.random() * siteColors.length)];
+			document.documentElement.style.setProperty('--background-color', color);
+
+			// Font variant handling
+			const siteFontVariants = [
+    {
+        "id": "0",
+        "name": "Typo Set 1",
+        "stylistic_set": "ss08"
+    },
+    {
+        "id": "1",
+        "name": "Typo Set 2",
+        "stylistic_set": "ss09"
+    },
+    {
+        "id": "2",
+        "name": "Typo Set 3",
+        "stylistic_set": "ss10"
+    },
+    {
+        "id": "3",
+        "name": "Einfache Schrift",
+        "stylistic_set": ""
+    }
+];
+			const pageFontVariant = "";
+			const pageFontVariantInSite = siteFontVariants.find(
+				variant => variant.name.toLowerCase().replace(/\s+/g, '-') === pageFontVariant
+			)
+			const siteFontVariantsWithStylisticSets = siteFontVariants.filter(
+				variant => variant.stylistic_set && variant.stylistic_set !== ""
+			);
+			let fontVariant = null;
+
+			// There is a page font variant
+			if (pageFontVariant) {
+				// Find the matching font variant
+				const matchingVariant = siteFontVariants.find(
+					variant => variant.name.toLowerCase().replace(/\s+/g, '-') === pageFontVariant
+				);
+				fontVariant = matchingVariant ? matchingVariant.stylistic_set : siteFontVariants[Math.floor(Math.random() * siteFontVariants.length)].stylistic_set;
+			}
+			// There's none: randomized font variant saved in session storage
+			else {
+				fontVariant = sessionStorage.getItem('fontVariant');
+				if (!fontVariant) {
+					fontVariant = siteFontVariantsWithStylisticSets[Math.floor(Math.random() * siteFontVariantsWithStylisticSets.length)].stylistic_set;
+				}
+				sessionStorage.setItem('fontVariant', fontVariant);
+			}
+			document.documentElement.style.setProperty('font-feature-settings', `"${fontVariant}"`);
+
+			document.documentElement.classList.add('js');
+
+		})();
+	</script>
+
+	<style>
+		:root {
+			--background-color: #ffffff;
+			font-feature-settings: normal;
+		}
+
+		:root.simple-font {
+			font-feature-settings: normal !important;
+		}
+	</style>
+</head>
+
+<body>
+<a class="skip" id="skip-link" href="#content">Zum Hauptinhalt springen</a>
+
+<header class="header px" id="header">
+  <div class="header-columns grid">
+    <div class="header-columns__column header-columns__column--logo">
+      <a class="logo" lang="de" href="https://schwankhalle.de/de" aria-label="Schwankhalle">
+  <span class="logo__part logo__part--sch">Sch</span>
+  <span class="logo__part logo__part--wa">wa</span>
+  <span class="logo__part logo__part--nk">nk</span>
+  <span class="logo__part logo__part--hal">hal</span>
+  <span class="logo__part logo__part--le">le</span>
+</a>    </div>
+    <div class="header-columns__column header-columns__column--menu-toggle">
+      <button class="overlay-toggle a11y-toggle" aria-label="Barrierefreiheit" aria-expanded="false" aria-controls="a11y">
+        <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M17 34H63" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M40 6C58.7477 6 74 21.2523 74 40C74 58.7477 58.7477 74 40 74C21.2523 74 6 58.7477 6 40C6 21.2523 21.2523 6 40 6ZM40 0C17.9086 0 0 17.9086 0 40C0 62.0914 17.9086 80 40 80C62.0914 80 80 62.0914 80 40C80 17.9086 62.0914 0 40 0Z" fill="currentColor"/>
+<path d="M40 27.0053C44.4183 27.0053 48 23.4236 48 19.0053C48 14.587 44.4183 11.0053 40 11.0053C35.5817 11.0053 32 14.587 32 19.0053C32 23.4236 35.5817 27.0053 40 27.0053Z" fill="currentColor"/>
+<path d="M40 37.1896L51.5033 66.6216" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M39.9999 37.1896L28.4966 66.6216" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M40 34.3307V40.0485" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+      </button>
+      <button class="overlay-toggle menu-toggle" aria-label="Menü" aria-expanded="false" aria-controls="menu">
+        <svg aria-hidden="true" width="60" height="44" viewBox="0 0 60 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="60" height="6" fill="currentColor"/>
+<rect y="19" width="60" height="6" fill="currentColor"/>
+<rect y="38" width="60" height="6" fill="currentColor"/>
+</svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<dialog class="overlay overlay--a11y a11y-overlay" id="a11y">
+
+  <div class="overlay__top">
+    <h2 class="h3">Barrierefreiheit</h2>
+    <button class="overlay__close" aria-label="Schließen">
+      <svg aria-hidden="true" width="60" height="46" viewBox="0 0 60 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M53.3346 42.0919L10.9082 -0.334473L6.66556 3.90817L49.092 46.3346L53.3346 42.0919Z" fill="currentColor"/>
+<path d="M6.66637 42.0919L49.0928 -0.334473L53.3354 3.90817L10.909 46.3346L6.66637 42.0919Z" fill="currentColor"/>
+</svg>
+    </button>
+  </div>
+
+  <div class="overlay__content a11y-links">
+
+    <div class="a11y-links__column a11y-links__column--modes">
+
+      <button class="a11y-mode a11y-mode--simple-font" data-a11y-mode="simple-font" aria-pressed="false" aria-label="Einfache Schrift">
+        <span class="a11y-mode__icon">
+          <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M43.175 55.7491H22.3659L16.4197 68.7018H11.6416L30.3281 27.8257H35.2658L54.0051 68.7018H49.1213L43.175 55.7491ZM41.2109 51.5017L32.7699 33.0806L24.3299 51.5017H41.2109Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/>
+<path d="M56.8919 54.4743C56.8919 46.1929 63.2092 39.8757 71.1184 39.8757C75.4187 39.8757 78.8162 41.7869 81.0456 44.8134V40.9909H85.2401V68.7018H81.0456V64.4015C78.7104 67.4808 75.1004 69.3392 70.7473 69.3392C62.7313 69.3392 56.8919 62.7028 56.8919 54.4743ZM70.7474 65.3572C76.6397 65.3572 81.0457 60.7387 81.0457 54.7935C81.0457 48.7945 77.0117 43.8578 71.1185 43.8578C65.2253 43.8578 61.1384 48.5292 61.1384 54.4743C61.1384 60.3676 64.908 65.3572 70.7474 65.3572Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-miterlimit="10"/>
+</svg>
+        </span>
+        <span class="a11y-mode__label">
+          Einfache Schrift        </span>
+        <span class="a11y-mode__toggle">
+          <svg aria-hidden="true" width="150" height="100" viewBox="0 0 150 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="17" y="17" width="114" height="66" rx="33" fill="currentColor"/>
+<path class="dot" d="M76 50C76 64.3594 64.3594 76 50 76C35.6406 76 24 64.3594 24 50C24 35.6406 35.6406 24 50 24C64.3594 24 76 35.6406 76 50Z" fill="var(--color)"/>
+<path class="cross" fill-rule="evenodd" clip-rule="evenodd" d="M50.0001 47.1716L59.1925 37.9792L62.0209 40.8077L52.8285 50.0001L62.0209 59.1925L59.1925 62.0209L50.0001 52.8285L40.8077 62.0209L37.9792 59.1925L47.1716 50.0001L37.9793 40.8077L40.8077 37.9792L50.0001 47.1716Z" fill="currentColor"/>
+<path class="check" fill-rule="evenodd" clip-rule="evenodd" d="M94.8503 60.2289L112.48 42.5994L109.651 39.771L94.8423 54.5801L86.3489 46.0867L83.5205 48.9152L94.8342 60.2289L94.8422 60.2209L94.8503 60.2289Z" fill="currentColor"/>
+</svg>
+        </span>
+      </button>
+
+      <button class="a11y-mode a11y-mode--high-contrast" data-a11y-mode="high-contrast" aria-pressed="false" aria-label="Kontrastreiche Ansicht">
+        <span class="a11y-mode__icon">
+          <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 23C64.8878 23 77 35.1122 77 50C77 64.8878 64.8878 77 50 77C35.1122 77 23 64.8878 23 50C23 35.1122 35.1122 23 50 23ZM50 17C31.7746 17 17 31.7747 17 50C17 68.2253 31.7746 83 50 83C68.2254 83 83 68.2253 83 50C83 31.7747 68.2254 17 50 17Z" fill="currentColor"/>
+<path d="M50 83C31.7746 83 17 68.2254 17 50C17 31.7746 31.7746 17 50 17" fill="currentColor"/>
+</svg>
+        </span>
+        <span class="a11y-mode__label">
+          Kontrastreiche Ansicht        </span>
+        <span class="a11y-mode__toggle">
+          <svg aria-hidden="true" width="150" height="100" viewBox="0 0 150 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="17" y="17" width="114" height="66" rx="33" fill="currentColor"/>
+<path class="dot" d="M76 50C76 64.3594 64.3594 76 50 76C35.6406 76 24 64.3594 24 50C24 35.6406 35.6406 24 50 24C64.3594 24 76 35.6406 76 50Z" fill="var(--color)"/>
+<path class="cross" fill-rule="evenodd" clip-rule="evenodd" d="M50.0001 47.1716L59.1925 37.9792L62.0209 40.8077L52.8285 50.0001L62.0209 59.1925L59.1925 62.0209L50.0001 52.8285L40.8077 62.0209L37.9792 59.1925L47.1716 50.0001L37.9793 40.8077L40.8077 37.9792L50.0001 47.1716Z" fill="currentColor"/>
+<path class="check" fill-rule="evenodd" clip-rule="evenodd" d="M94.8503 60.2289L112.48 42.5994L109.651 39.771L94.8423 54.5801L86.3489 46.0867L83.5205 48.9152L94.8342 60.2289L94.8422 60.2209L94.8503 60.2289Z" fill="currentColor"/>
+</svg>
+        </span>
+      </button>
+
+      <button class="a11y-mode a11y-mode--low-stimulus" data-a11y-mode="low-stimulus" aria-pressed="false" aria-label="Reizarme Darstellung">
+        <span class="a11y-mode__icon">
+          <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M83 27H17V73H83V27Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+  <path d="M39 61L61 39" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+  <path d="M61 61L39 39" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </span>
+        <span class="a11y-mode__label">
+          Reizarme Darstellung        </span>
+        <span class="a11y-mode__toggle">
+          <svg aria-hidden="true" width="150" height="100" viewBox="0 0 150 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="17" y="17" width="114" height="66" rx="33" fill="currentColor"/>
+<path class="dot" d="M76 50C76 64.3594 64.3594 76 50 76C35.6406 76 24 64.3594 24 50C24 35.6406 35.6406 24 50 24C64.3594 24 76 35.6406 76 50Z" fill="var(--color)"/>
+<path class="cross" fill-rule="evenodd" clip-rule="evenodd" d="M50.0001 47.1716L59.1925 37.9792L62.0209 40.8077L52.8285 50.0001L62.0209 59.1925L59.1925 62.0209L50.0001 52.8285L40.8077 62.0209L37.9792 59.1925L47.1716 50.0001L37.9793 40.8077L40.8077 37.9792L50.0001 47.1716Z" fill="currentColor"/>
+<path class="check" fill-rule="evenodd" clip-rule="evenodd" d="M94.8503 60.2289L112.48 42.5994L109.651 39.771L94.8423 54.5801L86.3489 46.0867L83.5205 48.9152L94.8342 60.2289L94.8422 60.2209L94.8503 60.2289Z" fill="currentColor"/>
+</svg>
+        </span>
+      </button>
+
+    </div>
+
+
+    
+    <nav class="a11y-links__column a11y-links__column--links" aria-label="Barrierefreiheit Einstellungen">
+
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/service/barrierefreiheit">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M27 44H73" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M50 37.0054C54.4183 37.0054 58 33.4236 58 29.0054C58 24.5871 54.4183 21.0054 50 21.0054C45.5817 21.0054 42 24.5871 42 29.0054C42 33.4236 45.5817 37.0054 50 37.0054Z" fill="currentColor"/>
+<path d="M50 47.1897L61.5033 76.6217" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 47.1897L38.4967 76.6217" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 44.3308V50.0486" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              Barrierefreiheit vor Ort            </span>
+          </a>
+        
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/leichte-sprache-meta">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 30C55.5228 30 60 25.5228 60 20C60 14.4772 55.5228 10 50 10C44.4772 10 40 14.4772 40 20C40 25.5228 44.4772 30 50 30Z" fill="currentColor"/>
+<path d="M50 90V51M50 52C50 42.6112 42.3888 35 33 35H17V76L33 76C42.3888 76 50 83.6112 50 93C50 83.6112 57.6112 76 67 76L83 76V35H67C57.6112 35 50 42.6112 50 52Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              Infos in Leichter Sprache            </span>
+          </a>
+        
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/dgs-schwankhalle">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M48.8887 57.5975L79.8844 53.5168" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M49.3215 64.9731H80.5847" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M48.8709 72.2986L79.8666 76.3793" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M47.3848 79.4937L77.5827 87.5852" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M44.6725 79.5909C37.1027 82.7264 28.4243 79.1317 25.2888 71.5619C22.1533 63.9921 25.748 55.3137 33.3178 52.1782M33.2348 52.1729L62.1182 40.209" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M38.6762 34.0884L63.479 15.0566" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M42.739 40.2595L69.8137 24.6279" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M25.2204 57.982C18.7201 52.9941 17.494 43.6812 22.4819 37.1808L41.5137 12.3779" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              Informationen in DGS            </span>
+          </a>
+        
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/familien-freundlich">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M40 47C44.4183 47 48 43.4183 48 39C48 34.5817 44.4183 31 40 31C35.5817 31 32 34.5817 32 39C32 43.4183 35.5817 47 40 47Z" fill="currentColor"/>
+<path d="M60 47C64.4183 47 68 43.4183 68 39C68 34.5817 64.4183 31 60 31C55.5817 31 52 34.5817 52 39C52 43.4183 55.5817 47 60 47Z" fill="currentColor"/>
+<path d="M70 50C70 61.0457 61.0457 70 50 70C38.9543 70 30 61.0457 30 50" stroke="currentColor" stroke-width="6"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              familien*freundliche Angebote            </span>
+          </a>
+        
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/erklaerung-zur-barrierefreiheit">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M50 42.0054C54.4183 42.0054 58 38.4236 58 34.0054C58 29.5871 54.4183 26.0054 50 26.0054C45.5817 26.0054 42 29.5871 42 34.0054C42 38.4236 45.5817 42.0054 50 42.0054Z" fill="currentColor"/>
+<path d="M50 74.7083V46.7083" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              Erklärung zur Barrierefreiheit dieser Internetseite            </span>
+          </a>
+        
+      
+                  <a class="a11y-link" href="https://schwankhalle.de/de/bedienung">
+                          <div class="a11y-link__icon">
+                <svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M50 42.0054C54.4183 42.0054 58 38.4236 58 34.0054C58 29.5871 54.4183 26.0054 50 26.0054C45.5817 26.0054 42 29.5871 42 34.0054C42 38.4236 45.5817 42.0054 50 42.0054Z" fill="currentColor"/>
+<path d="M50 74.7083V46.7083" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+              </div>
+                        <span class="a11y-link__title">
+              Hinweise zur Bedienung dieser Internetseite            </span>
+          </a>
+        
+      
+    </nav>
+
+  </div>
+
+  <div class="overlay__bottom">
+
+    <a class="home-link round-link" href="https://schwankhalle.de/de" aria-label="Zur Startseite Schwankhalle">
+      <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M40 15.7573L58 33.7573V57H22V33.7573L40 15.7573ZM28 36.2426V51H52V36.2426L40 24.2426L28 36.2426Z" fill="currentColor"/>
+<path d="M40 6C58.7477 6 74 21.2523 74 40C74 58.7477 58.7477 74 40 74C21.2523 74 6 58.7477 6 40C6 21.2523 21.2523 6 40 6ZM40 0C17.9086 0 0 17.9086 0 40C0 62.0914 17.9086 80 40 80C62.0914 80 80 62.0914 80 40C80 17.9086 62.0914 0 40 0Z" fill="currentColor"/>
+</svg>
+    </a>
+
+        <a class="language-link round-link" href="https://schwankhalle.de/en/program/kalender" aria-label="English version" hreflang="en">
+      <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 0C17.91 0 0 17.91 0 40C0 62.09 17.91 80 40 80C62.09 80 80 62.09 80 40C80 17.91 62.09 0 40 0ZM40 74C21.25 74 6 58.75 6 40C6 21.25 21.25 6 40 6C58.75 6 74 21.25 74 40C74 58.75 58.75 74 40 74Z" fill="currentColor"/>
+<path d="M23.96 41.56H34.23V36.73H23.96V32.04H36.05V27.27H18.98V52.76H36.17V47.87H23.96V41.56Z" fill="currentColor"/>
+<path d="M56.06 43.28L46.25 27.27H41.29V52.76H46.27V36.86L56.02 52.76H61.02V27.24H56.04L56.06 43.28Z" fill="currentColor"/>
+</svg>
+    </a>
+
+  </div>
+
+</dialog><dialog class="overlay overlay--menu menu-overlay" id="menu">
+
+  <div class="overlay__top">
+    <h2 class="h3">Menü</h2>
+    <button class="overlay__close" aria-label="Schließen">
+      <svg aria-hidden="true" width="60" height="46" viewBox="0 0 60 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M53.3346 42.0919L10.9082 -0.334473L6.66556 3.90817L49.092 46.3346L53.3346 42.0919Z" fill="currentColor"/>
+<path d="M6.66637 42.0919L49.0928 -0.334473L53.3354 3.90817L10.909 46.3346L6.66637 42.0919Z" fill="currentColor"/>
+</svg>
+    </button>
+  </div>
+
+  <nav class="overlay__content grid" aria-label="Hauptnavigation">
+
+    
+      <div class="menu-overlay__item menu-overlay__item--open">
+
+        <h3>Programm</h3>
+
+        
+                      <div class="submenu">
+                              <a class="submenu__item submenu__item--open" href="https://schwankhalle.de/de/programm/kalender">
+                  Kalender                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/programm/archiv">
+                  Veranstaltungsarchiv                </a>
+                          </div>
+          
+        
+      </div>
+
+    
+      <div class="menu-overlay__item ">
+
+        <h3>Service</h3>
+
+        
+                      <div class="submenu">
+                              <a class="submenu__item " href="https://schwankhalle.de/de/service/tickets-reservierung">
+                  Tickets & Reservierung                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/service/kontakt-anfahrt">
+                  Kontakt & Anfahrt                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/service/gastronomie">
+                  Gastronomie                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/service/barrierefreiheit">
+                  Barrierefreiheit                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/service/presse">
+                  Presse                </a>
+                          </div>
+          
+        
+      </div>
+
+    
+      <div class="menu-overlay__item ">
+
+        <h3>Haus</h3>
+
+        
+                      <div class="submenu">
+                              <a class="submenu__item " href="https://schwankhalle.de/de/haus/profil">
+                  Profil                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/haus/team">
+                  Team                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/haus/raeumlichkeiten">
+                  Räumlichkeiten                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/haus/infos-fuer-kuenstler-innen">
+                  Infos für Künstler*innen                </a>
+                              <a class="submenu__item " href="https://schwankhalle.de/de/haus/steptext">
+                  steptext                </a>
+                          </div>
+          
+        
+      </div>
+
+    
+  </nav>
+
+  <div class="overlay__bottom">
+
+    <a class="home-link round-link" href="https://schwankhalle.de/de" aria-label="Zur Startseite Schwankhalle">
+      <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M40 15.7573L58 33.7573V57H22V33.7573L40 15.7573ZM28 36.2426V51H52V36.2426L40 24.2426L28 36.2426Z" fill="currentColor"/>
+<path d="M40 6C58.7477 6 74 21.2523 74 40C74 58.7477 58.7477 74 40 74C21.2523 74 6 58.7477 6 40C6 21.2523 21.2523 6 40 6ZM40 0C17.9086 0 0 17.9086 0 40C0 62.0914 17.9086 80 40 80C62.0914 80 80 62.0914 80 40C80 17.9086 62.0914 0 40 0Z" fill="currentColor"/>
+</svg>
+    </a>
+
+        <a class="language-link round-link" href="https://schwankhalle.de/en/program/kalender" aria-label="English version" hreflang="en">
+      <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 0C17.91 0 0 17.91 0 40C0 62.09 17.91 80 40 80C62.09 80 80 62.09 80 40C80 17.91 62.09 0 40 0ZM40 74C21.25 74 6 58.75 6 40C6 21.25 21.25 6 40 6C58.75 6 74 21.25 74 40C74 58.75 58.75 74 40 74Z" fill="currentColor"/>
+<path d="M23.96 41.56H34.23V36.73H23.96V32.04H36.05V27.27H18.98V52.76H36.17V47.87H23.96V41.56Z" fill="currentColor"/>
+<path d="M56.06 43.28L46.25 27.27H41.29V52.76H46.27V36.86L56.02 52.76H61.02V27.24H56.04L56.06 43.28Z" fill="currentColor"/>
+</svg>
+    </a>
+
+  </div>
+
+</dialog>
+<main id="content">
+
+  <h1 class="sr-only">Kalender</h1>
+
+  <div class="block events-search">
+    <div class="events-search__input-wrap" aria-hidden="true">
+      <input class="events-search__input" type="text" placeholder="Kalender durchsuchen">
+    </div>
+    <button class="events-search__button" aria-label="Kalender durchsuchen" aria-expanded="false">
+      <svg aria-hidden="true" class="events-search__icon events-search__icon--search" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="65.1223" y1="62.8792" x2="86.1223" y2="83.8792" stroke="#191919" stroke-width="6"/>
+<mask id="path-2-inside-1_727_4014" fill="white">
+<path d="M75.0009 43.0004C75.0009 59.5692 61.5692 73.0009 45.0004 73.0009C28.4317 73.0009 15 59.5692 15 43.0004C15 26.4317 28.4317 13 45.0004 13C61.5692 13 75.0009 26.4317 75.0009 43.0004Z"/>
+</mask>
+<path d="M68.3342 43.0004C68.3342 55.8873 57.8873 66.3342 45.0004 66.3342V79.6675C65.2511 79.6675 81.6675 63.2511 81.6675 43.0004H68.3342ZM45.0004 66.3342C32.1136 66.3342 21.6667 55.8873 21.6667 43.0004H8.33333C8.33333 63.2511 24.7498 79.6675 45.0004 79.6675V66.3342ZM21.6667 43.0004C21.6667 30.1136 32.1136 19.6667 45.0004 19.6667V6.33333C24.7498 6.33333 8.33333 22.7498 8.33333 43.0004H21.6667ZM45.0004 19.6667C57.8873 19.6667 68.3342 30.1136 68.3342 43.0004H81.6675C81.6675 22.7498 65.2511 6.33333 45.0004 6.33333V19.6667Z" fill="#191919" mask="url(#path-2-inside-1_727_4014)"/>
+</svg>
+      <svg aria-hidden="true" class="events-search__icon events-search__icon--close" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M19 17L80 78" stroke="#191919" stroke-width="6"/>
+<path d="M80 17L19 78" stroke="#191919" stroke-width="6"/>
+</svg>
+    </button>
+  </div>
+
+  <div class="block events-block grid p">
+
+    <div class="events-block__no-results">
+      Keine Veranstaltungen gefunden    </div>
+
+    <div class="events-block__event-links events-links">
+            
+<div class="month">
+  <div class="month__title">
+          November      </div>
+  <div class="month__events">
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/schwankcore" aria-label="1.11.2026, , Schwankcore">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__text">
+      Dienstags 19:00    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							Schwankcore					</span>
+
+					<span class="subtitle">
+				Zusammen singen in der Schwankhalle			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Jeden Dienstag trifft sich der »Schwankcore« zum Singen in der Schwankhalle. Geleitet wird der Chor von Mara Hebel.			</div>
+
+</div>
+</div>
+</div>
+
+<div class="month">
+  <div class="month__title">
+          Januar      </div>
+  <div class="month__events">
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/abendbrot-6" aria-label="14.1.2027, 18:00—21:00, Abendbrot">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        14.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Do      </div>
+      <div class="date__time">
+        18:00—21:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							Abendbrot					</span>
+
+					<span class="subtitle">
+				Platz nehmen, Gemeinsam essen			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Bei Wind und Wetter ziehen wir ins Warme und essen gemeinsam im Foyer der Schwankhalle.			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/steptext-theater-11-zauberer-von-oz" aria-label="16.1.2027, 18:00, Theater 11:, &raquo;Der Zauberer von Oz&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        16.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        18:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Familienfreundlich">
+          <svg role="img" aria-label="Familienfreundlich" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M40 47C44.4183 47 48 43.4183 48 39C48 34.5817 44.4183 31 40 31C35.5817 31 32 34.5817 32 39C32 43.4183 35.5817 47 40 47Z" fill="currentColor"/>
+<path d="M60 47C64.4183 47 68 43.4183 68 39C68 34.5817 64.4183 31 60 31C55.5817 31 52 34.5817 52 39C52 43.4183 55.5817 47 60 47Z" fill="currentColor"/>
+<path d="M70 50C70 61.0457 61.0457 70 50 70C38.9543 70 30 61.0457 30 50" stroke="currentColor" stroke-width="6"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				Theater 11:			</span>
+		
+		<span class="title">
+							»Der Zauberer von Oz«					</span>
+
+					<span class="subtitle">
+				Tanztheater, Junges Publikum			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/studio11bremen-der-zauberer-von-oz-0/" aria-label="Tickets kaufen, 16.1.2027, 18:00, Theater 11:, &raquo;Der Zauberer von Oz&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Fastlane, die neue Produktion von Of Curious Nature			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/steptext-theater-11-zauberer-von-oz" aria-label="17.1.2027, 13:00, Theater 11:, &raquo;Der Zauberer von Oz&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        17.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        So      </div>
+      <div class="date__time">
+        13:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Familienfreundlich">
+          <svg role="img" aria-label="Familienfreundlich" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 16C68.7477 16 84 31.2523 84 50C84 68.7477 68.7477 84 50 84C31.2523 84 16 68.7477 16 50C16 31.2523 31.2523 16 50 16ZM50 10C27.9086 10 10 27.9086 10 50C10 72.0914 27.9086 90 50 90C72.0914 90 90 72.0914 90 50C90 27.9086 72.0914 10 50 10Z" fill="currentColor"/>
+<path d="M40 47C44.4183 47 48 43.4183 48 39C48 34.5817 44.4183 31 40 31C35.5817 31 32 34.5817 32 39C32 43.4183 35.5817 47 40 47Z" fill="currentColor"/>
+<path d="M60 47C64.4183 47 68 43.4183 68 39C68 34.5817 64.4183 31 60 31C55.5817 31 52 34.5817 52 39C52 43.4183 55.5817 47 60 47Z" fill="currentColor"/>
+<path d="M70 50C70 61.0457 61.0457 70 50 70C38.9543 70 30 61.0457 30 50" stroke="currentColor" stroke-width="6"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				Theater 11:			</span>
+		
+		<span class="title">
+							»Der Zauberer von Oz«					</span>
+
+					<span class="subtitle">
+				Tanztheater, Junges Publikum			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/studio11bremen-der-zauberer-von-oz-1/" aria-label="Tickets kaufen, 17.1.2027, 13:00, Theater 11:, &raquo;Der Zauberer von Oz&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Fastlane, die neue Produktion von Of Curious Nature			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/sweetbitter-songs" aria-label="22.1.2027, 20:00, jacob &amp; companions, &raquo;Sweetbitter Songs&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        22.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Fr      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Audiodeskription">
+          <svg role="img" aria-label="Audiodeskription" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.212 50.2652C20.8243 63.242 34.3012 72.1358 49.8641 72.1358C65.6394 72.1358 79.2765 63.001 85.7879 49.7349C79.1757 36.7581 65.6987 27.8643 50.1357 27.8643C34.3606 27.8643 20.7235 36.9991 14.212 50.2652Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 62C56.6274 62 62 56.6274 62 50C62 43.3726 56.6274 38 50 38C43.3726 38 38 43.3726 38 50C38 56.6274 43.3726 62 50 62Z" fill="currentColor"/>
+<path d="M15 85L85 15" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				jacob & companions			</span>
+		
+		<span class="title">
+							»Sweetbitter Songs«					</span>
+
+					<span class="subtitle">
+				Konzertperformance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/jacob-companions-sweetbitter-songs-0/" aria-label="Tickets kaufen, 22.1.2027, 20:00, jacob &amp; companions, &raquo;Sweetbitter Songs&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/sweetbitter-songs" aria-label="23.1.2027, 20:00, jacob &amp; companions, &raquo;Sweetbitter Songs&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        23.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Audiodeskription">
+          <svg role="img" aria-label="Audiodeskription" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.212 50.2652C20.8243 63.242 34.3012 72.1358 49.8641 72.1358C65.6394 72.1358 79.2765 63.001 85.7879 49.7349C79.1757 36.7581 65.6987 27.8643 50.1357 27.8643C34.3606 27.8643 20.7235 36.9991 14.212 50.2652Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 62C56.6274 62 62 56.6274 62 50C62 43.3726 56.6274 38 50 38C43.3726 38 38 43.3726 38 50C38 56.6274 43.3726 62 50 62Z" fill="currentColor"/>
+<path d="M15 85L85 15" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				jacob & companions			</span>
+		
+		<span class="title">
+							»Sweetbitter Songs«					</span>
+
+					<span class="subtitle">
+				Konzertperformance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/jacob-companions-sweetbitter-songs-1/" aria-label="Tickets kaufen, 23.1.2027, 20:00, jacob &amp; companions, &raquo;Sweetbitter Songs&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+
+  <div class="event-link grid event-link--highlight " style="--background-color: #ff82e0" >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/kollektiv-5chwe5ter" aria-label="29.1.2027, 20:00, KOLLEKTIV 5CHWE5tER, &raquo;28669 Ed. 2*&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        29.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Fr      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				KOLLEKTIV 5CHWE5tER			</span>
+		
+		<span class="title">
+							»28669 Ed. 2*«					</span>
+
+					<span class="subtitle">
+				Lecture Performance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/kollektiv-5chwe5ter-28669-ed-2-0/" aria-label="Tickets kaufen, 29.1.2027, 20:00, KOLLEKTIV 5CHWE5tER, &raquo;28669 Ed. 2*&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Wir sind Hannah und Frauke. Wir sind Lesben. Keine Gold Star oder Lipstick Lesbians, sondern Lesbe als Identität.			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/programmvorschau-2027" aria-label="30.1.2027, 15:00—17:00, &raquo;Teaser und T&ouml;rtchen&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        30.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        15:00—17:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							»Teaser und Törtchen«					</span>
+
+					<span class="subtitle">
+				Programmvorschau mit Kaffee & Kuchen			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Wir verraten euch, was wir 2027 vorhaben: Bei Kaffee und Kuchen erzählen wir von Gastspielen aus nah und fern, von Shows für Kids und Teens, von Bremer Koproduktionen und besonderen Formaten.			</div>
+
+</div>
+
+  <div class="event-link grid event-link--highlight " style="--background-color: #ff82e0" >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/kollektiv-5chwe5ter" aria-label="30.1.2027, 18:00, KOLLEKTIV 5CHWE5tER, &raquo;28669 Ed. 2*&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        30.1.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        18:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				KOLLEKTIV 5CHWE5tER			</span>
+		
+		<span class="title">
+							»28669 Ed. 2*«					</span>
+
+					<span class="subtitle">
+				Lecture Performance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/kollektiv-5chwe5ter-28669-ed-2-1/" aria-label="Tickets kaufen, 30.1.2027, 18:00, KOLLEKTIV 5CHWE5tER, &raquo;28669 Ed. 2*&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Wir sind Hannah und Frauke. Wir sind Lesben. Keine Gold Star oder Lipstick Lesbians, sondern Lesbe als Identität.			</div>
+
+</div>
+</div>
+</div>
+
+<div class="month">
+  <div class="month__title">
+          Februar      </div>
+  <div class="month__events">
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/karaoke-sibb" aria-label="11.2.2027, 19:00—23:00, &raquo;KO? OK!&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        11.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Do      </div>
+      <div class="date__time">
+        19:00—23:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							»KO? OK!«					</span>
+
+					<span class="subtitle">
+				Feierabend-Karaoke mit Sibb			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Bar auf, Mikro frei: Wir öffnen das Foyer der Schwankhalle für eine Karaoke-Nacht.			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/take-care-and-stay-safe" aria-label="12.2.2027, 20:00, markus&amp;markustheaterkollektiv, &raquo;Take Care &amp; Stay Safe&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        12.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Fr      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				markus&markustheaterkollektiv			</span>
+		
+		<span class="title">
+							»Take Care & Stay Safe«					</span>
+
+					<span class="subtitle">
+				Performance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/markusmarkustheaterkollektiv-take-care-stay-safe-0/" aria-label="Tickets kaufen, 12.2.2027, 20:00, markus&amp;markustheaterkollektiv, &raquo;Take Care &amp; Stay Safe&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Maureen und Markus führen seit Jahren eine Brieffreundschaft. Während Maureen eine lebenslange Haftstrafe im Gefängnis verbüßt, ist Markus Teil des *markus&markustheaterkollektivs*.			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/take-care-and-stay-safe" aria-label="13.2.2027, 20:00, markus&amp;markustheaterkollektiv, &raquo;Take Care &amp; Stay Safe&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        13.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				markus&markustheaterkollektiv			</span>
+		
+		<span class="title">
+							»Take Care & Stay Safe«					</span>
+
+					<span class="subtitle">
+				Performance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/markusmarkustheaterkollektiv-take-care-stay-safe-1/" aria-label="Tickets kaufen, 13.2.2027, 20:00, markus&amp;markustheaterkollektiv, &raquo;Take Care &amp; Stay Safe&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+		Maureen und Markus führen seit Jahren eine Brieffreundschaft. Während Maureen eine lebenslange Haftstrafe im Gefängnis verbüßt, ist Markus Teil des *markus&markustheaterkollektivs*.			</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/abendbrot-7" aria-label="18.2.2027, 18:00—21:00, Abendbrot">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        18.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Do      </div>
+      <div class="date__time">
+        18:00—21:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							Abendbrot					</span>
+
+					<span class="subtitle">
+				Platz nehmen, Gemeinsam essen			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+
+  <div class="event-link grid event-link--highlight " style="--background-color: #40e397" >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/rasha-nahas" aria-label="19.2.2027, 20:00, Rasha Nahas">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        19.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Fr      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+  
+  
+</div>
+	<div class="event-link__title">
+
+		
+		<span class="title">
+							Rasha Nahas					</span>
+
+					<span class="subtitle">
+				Konzert			</span>
+		
+	</div>
+
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/stripping-bolero" aria-label="26.2.2027, 20:00, Rykena/J&uuml;ngst, &raquo;STRIPPING BOLERO&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        26.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Fr      </div>
+      <div class="date__time">
+        20:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Audiodeskription">
+          <svg role="img" aria-label="Audiodeskription" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.212 50.2652C20.8243 63.242 34.3012 72.1358 49.8641 72.1358C65.6394 72.1358 79.2765 63.001 85.7879 49.7349C79.1757 36.7581 65.6987 27.8643 50.1357 27.8643C34.3606 27.8643 20.7235 36.9991 14.212 50.2652Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 62C56.6274 62 62 56.6274 62 50C62 43.3726 56.6274 38 50 38C43.3726 38 38 43.3726 38 50C38 56.6274 43.3726 62 50 62Z" fill="currentColor"/>
+<path d="M15 85L85 15" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+              <div class="a11y-features__item a11y-feature" title="Gebärdensprache">
+          <svg role="img" aria-label="Geb&auml;rdensprache" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M48.8887 57.5975L79.8844 53.5168" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M49.3215 64.9731H80.5847" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M48.8709 72.2986L79.8666 76.3793" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M47.3848 79.4937L77.5827 87.5852" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M44.6725 79.5909C37.1027 82.7264 28.4243 79.1317 25.2888 71.5619C22.1533 63.9921 25.748 55.3137 33.3178 52.1782M33.2348 52.1729L62.1182 40.209" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M38.6762 34.0884L63.479 15.0566" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M42.739 40.2595L69.8137 24.6279" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M25.2204 57.982C18.7201 52.9941 17.494 43.6812 22.4819 37.1808L41.5137 12.3779" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				Rykena/Jüngst			</span>
+		
+		<span class="title">
+							»STRIPPING BOLERO«					</span>
+
+					<span class="subtitle">
+				Tanzperformance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/rykenajungst-stripping-bolero-9/" aria-label="Tickets kaufen, 26.2.2027, 20:00, Rykena/J&uuml;ngst, &raquo;STRIPPING BOLERO&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+
+  <div class="event-link grid  "  >
+
+	<a class="event-link__link" href="https://schwankhalle.de/de/veranstaltungen/stripping-bolero" aria-label="27.2.2027, 19:00, Rykena/J&uuml;ngst, &raquo;STRIPPING BOLERO&laquo;">
+
+	</a>
+
+	<div class="date">
+
+  
+    <div class="date__top">
+      <div class="date__date">
+        27.2.      </div>
+    </div>
+
+    <div class="date__bottom">
+      <div class="date__weekday">
+        Sa      </div>
+      <div class="date__time">
+        19:00      </div>
+    </div>
+
+  
+      <div class="date__a11y a11y-features">
+              <div class="a11y-features__item a11y-feature" title="Audiodeskription">
+          <svg role="img" aria-label="Audiodeskription" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14.212 50.2652C20.8243 63.242 34.3012 72.1358 49.8641 72.1358C65.6394 72.1358 79.2765 63.001 85.7879 49.7349C79.1757 36.7581 65.6987 27.8643 50.1357 27.8643C34.3606 27.8643 20.7235 36.9991 14.212 50.2652Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M50 62C56.6274 62 62 56.6274 62 50C62 43.3726 56.6274 38 50 38C43.3726 38 38 43.3726 38 50C38 56.6274 43.3726 62 50 62Z" fill="currentColor"/>
+<path d="M15 85L85 15" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+              <div class="a11y-features__item a11y-feature" title="Gebärdensprache">
+          <svg role="img" aria-label="Geb&auml;rdensprache" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M48.8887 57.5975L79.8844 53.5168" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M49.3215 64.9731H80.5847" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M48.8709 72.2986L79.8666 76.3793" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M47.3848 79.4937L77.5827 87.5852" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M44.6725 79.5909C37.1027 82.7264 28.4243 79.1317 25.2888 71.5619C22.1533 63.9921 25.748 55.3137 33.3178 52.1782M33.2348 52.1729L62.1182 40.209" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M38.6762 34.0884L63.479 15.0566" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M42.739 40.2595L69.8137 24.6279" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M25.2204 57.982C18.7201 52.9941 17.494 43.6812 22.4819 37.1808L41.5137 12.3779" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+</svg>
+        </div>
+          </div>
+  
+  
+</div>
+	<div class="event-link__title">
+
+					<span class="artist">
+				Rykena/Jüngst			</span>
+		
+		<span class="title">
+							»STRIPPING BOLERO«					</span>
+
+					<span class="subtitle">
+				Tanzperformance			</span>
+		
+	</div>
+
+			<div class="event-link__ticket">
+			<a class="ticket-link " href="https://rausgegangen.de/events/rykenajungst-stripping-bolero-10/" aria-label="Tickets kaufen, 27.2.2027, 19:00, Rykena/J&uuml;ngst, &raquo;STRIPPING BOLERO&laquo;" title="Tickets kaufen">
+				<svg aria-hidden="true" width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M85 31H15V69H85V31Z" stroke="currentColor" stroke-width="6" stroke-miterlimit="10"/>
+<path d="M73 44C75.2091 44 77 42.2091 77 40C77 37.7909 75.2091 36 73 36C70.7909 36 69 37.7909 69 40C69 42.2091 70.7909 44 73 44Z" fill="currentColor"/>
+<path d="M73 64C75.2091 64 77 62.2091 77 60C77 57.7909 75.2091 56 73 56C70.7909 56 69 57.7909 69 60C69 62.2091 70.7909 64 73 64Z" fill="currentColor"/>
+<path d="M73 54C75.2091 54 77 52.2091 77 50C77 47.7909 75.2091 46 73 46C70.7909 46 69 47.7909 69 50C69 52.2091 70.7909 54 73 54Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	
+	<div class="event-link__hidden-text" aria-hidden="true">
+					</div>
+
+</div>
+</div>
+</div>
+    </div>
+
+  </div>
+
+        <div class="block text-block p" style="min-height: 5.5rem">
+      <div class="text-wrap">
+        <a href="https://schwankhalle.de/de/programm/archiv">Veranstaltungsarchiv</a>
+      </div>
+    </div>
+  
+</main>
+
+<footer class="footer p">
+	<div class="grid footer-columns footer-columns--top">
+		<div class="footer-columns__column footer-columns__column--contact text-wrap">
+			<h2 class="h3">Kontakt</h2>
+			<p>Schwankhalle<br />
+Buntentorsteinweg 112/116<br />
+28201 Bremen<br />
+Telefon  0421&#160;520&#160;80&#160;710<br />
+Tickets  0421&#160;520&#160;80&#160;70<br />
+<a href="mailto:&#x6d;&#97;&#x69;&#108;&#x40;&#115;&#99;&#104;&#x77;&#97;&#110;&#x6b;&#x68;&#97;&#108;&#x6c;&#101;&#46;&#100;&#x65;">&#x6d;&#x61;&#105;&#108;&#x40;&#x73;&#99;&#104;&#119;&#97;&#110;&#x6b;&#x68;&#x61;&#x6c;&#108;&#x65;&#x2e;&#100;&#x65;</a></p>		</div>
+		<div class="footer-columns__column footer-columns__column--newsletter text-wrap">
+			<h2 class="h3">Newsletter</h2>
+			<form action="https://schwankhalle.de/de/newsletter-subscribe" class="newsletterli-form" method="POST">
+				<div class="newsletterli-form__fields">
+					<label class="newsletterli-form__field" for="newsletter-email">
+						<input type="email" placeholder="" name="email" id="newsletter-email" required>
+						<span class="newsletterli-form__label">E-Mail Adresse</span>
+					</label>
+					<button type="submit">Newsletter abonnieren</button>
+				</div>
+				<div class="newsletterli-form__success text-wrap">
+					<p>Vielen Dank! Bitte überprüfen Sie Ihren Posteingang, um ihre Anmeldung zu bestätigen.</p>
+				</div>
+			</form>
+		</div>
+		<div class="footer-columns__column footer-columns__column--totop">
+			<a href="#skip-link" class="to-top-button icon-circle" aria-label="Nach oben scrollen">
+				<svg aria-hidden="true" width="50" height="59" viewBox="0 0 50 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27.1213 2.87868L25 0.75736L22.8787 2.87868L0.87868 24.8787L5.12132 29.1213L22 12.2426L22 59H28L28 12.2426L44.8787 29.1213L49.1213 24.8787L27.1213 2.87868Z" fill="currentColor"/>
+</svg>
+			</a>
+		</div>
+	</div>
+	<div class="grid footer-columns footer-columns--bottom">
+		<div class="footer-columns__column footer-columns__column--copyright text-wrap">
+			<p>© 2026 Schwankhalle</p>
+		</div>
+		<div class="footer-columns__column footer-columns__column--social">
+			<div class="social-links">
+									<a class="round-link" href="https://www.instagram.com/schwankhalle" aria-label="Instagram">
+						<svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 0C17.91 0 0 17.91 0 40C0 62.09 17.91 80 40 80C62.09 80 80 62.09 80 40C80 17.91 62.09 0 40 0ZM28.04 52.73H23.47V27.17H28.04V52.73ZM58.08 52.73H53.54V49.53C51.4 51.8 48.65 53.1 45.8 53.1C38.84 53.1 33.58 47.48 33.58 40.03C33.58 32.58 38.7 26.71 45.49 26.71C49.74 26.71 53.59 28.95 55.8 32.71L56.3 33.55L52.51 35.89L52 34.98C50.65 32.58 48.28 31.21 45.5 31.21C41.19 31.21 38.19 34.83 38.19 40.02C38.19 45.21 41.39 48.59 45.81 48.59C49.33 48.59 52.02 46.21 52.9 42.43H43.22V37.98H58.09V52.73H58.08Z" fill="currentColor"/>
+</svg>
+					</a>
+									<a class="round-link" href="https://www.facebook.com/schwankhalle" aria-label="Facebook">
+						<svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M54.93 34.3101C54.93 32.6301 53.52 31.55 51.35 31.55H46.57V37.07H51.35C53.56 37.07 54.93 36.0101 54.93 34.3101Z" fill="currentColor"/>
+<path d="M52.46 41.54L46.56 41.49V48.25H52.47C55.04 48.25 56.7 46.92 56.7 44.85C56.7 42.78 55.04 41.56 52.46 41.54Z" fill="currentColor"/>
+<path d="M40 0C17.91 0 0 17.91 0 40C0 62.09 17.91 80 40 80C62.09 80 80 62.09 80 40C80 17.91 62.09 0 40 0ZM37.54 31.64H25.13V37.43H35.64V41.81H25.13V52.72H20.59V27.19H37.54V31.64ZM52.53 52.73H42.02V27.2H51.49C55.97 27.2 59.21 30.19 59.21 34.31C59.21 36.06 58.58 37.56 57.32 38.76C59.75 40.17 61.07 42.28 61.07 44.83C61.07 49.41 57.47 52.74 52.52 52.74L52.53 52.73Z" fill="currentColor"/>
+</svg>
+					</a>
+							</div>
+		</div>
+		<div class="footer-columns__column footer-columns__column--meta">
+			<nav class="meta" aria-label="Rechtliche Navigation">
+										<a class="meta__item " href="https://schwankhalle.de/de/impressum">
+							Impressum						</a>
+										<a class="meta__item " href="https://schwankhalle.de/de/datenschutz">
+							Datenschutz						</a>
+							</nav>
+		</div>
+	</div>
+</footer>
+<script defer src="https://schwankhalle.de/assets/js/main.min.js?v=1766413286"></script>
+<script async src="https://a.backofen.link/js/pa-qGSmiQUJ2Kw8qF7Jg21zF.js"></script>
+<script>
+	window.plausible = window.plausible || function() {
+		(plausible.q = plausible.q || []).push(arguments)
+	}, plausible.init = plausible.init || function(i) {
+		plausible.o = i || {}
+	};
+	plausible.init()
+</script>
+
+</body>
+
+</html>

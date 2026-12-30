@@ -1,0 +1,836 @@
+<!-- https://www.museen-boettcherstrasse.de/ausstellungen -->
+<!doctype html>
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="de-DE"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="de-DE"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="de-DE"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="de-DE"> <!--<![endif]-->
+<head>
+  <base href="https://www.museen-boettcherstrasse.de/"><!--[if lte IE 6]></base><![endif]-->
+  <meta charset="utf-8">
+  <title>Ausstellungen &raquo; Museen Böttcherstraße</title>
+  <meta name="description" content="">
+  <meta name="viewport" content="width=device-width">
+  <script>document.cookie='resolution='+Math.max(screen.width,screen.height)+("devicePixelRatio" in window ? ","+devicePixelRatio : ",1")+'; path=/';</script>
+  <script type="text/javascript" src="//wurfl.io/wurfl.js"></script>
+  <script src="/themes/pmbm/javascript/libs/modernizr-2.6.2.min.js"></script>
+	<link rel="apple-touch-icon-precomposed" href="/apple-touch-icon-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="72x72" href="/apple-touch-icon-72x72-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="114x114" href="/apple-touch-icon-114x114-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="120x120" href="/apple-touch-icon-120x120-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="144x144" href="/apple-touch-icon-144x144-precomposed.png">
+	<link rel="apple-touch-icon-precomposed" sizes="152x152" href="/apple-touch-icon-152x152-precomposed.png">
+
+
+  
+
+
+<style>
+  .fa-instagram:hover,.fa-instagram:focus{
+    color: #000;
+  }
+  .fa-instagram:visited{
+    color: #707377;
+  }
+  .IndexHolder header.teaser.columns{
+    margin-left:0 !important
+  }
+  .klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app span.cm-app-title{font-size:16px;} .klaro h1{position:inherit}
+    .shariff-button .fa{color: white;}
+</style>
+
+<script>
+  function youtubeVideos(consent,app){
+    var consentcheck = app.name + consent;
+
+    if(consentcheck == "youtubefalse"){
+        $(".elastic-video iframe").each(function() {
+
+          var parentBlock =   $(this).parent();
+          parentBlock.addClass('blocked');
+          var ytt = parentBlock.find('.youtubetext');
+          if(ytt.length == 1){
+
+            parentBlock.prepend("<p class='blocked--info'><a class='pref' href='#' onclick='allowYouTube(); return false;'>"+ytt.text()+"</a></p>");
+
+          } else {
+            parentBlock.prepend("<p class='blocked--info'><strong>"+youtube_textblocked+"</strong><br><a class='pref' href='#' onclick='allowYouTube(); return false;'>"+youtube_textunblock+"</a></p>");
+
+          }
+
+
+          var yti = $(this).parent().find('.youtubeimage');
+          if(yti.length == 1){
+            yti.attr('src',yti.data('src'));
+          }
+
+
+        });
+    } else {
+      $(".elastic-video iframe").each(function() {
+        var parentBlock =   $(this).parent();
+        $('.youtubetext').hide();
+      });
+    }
+  }
+
+  function gtourShow(consent,app){
+    var consentcheck = app.name + consent;
+
+
+    if(consentcheck == "gtourfalse"){
+        $(".gtourframe").each(function() {
+         var parentBlock =   $(this).parent();
+
+          parentBlock.addClass('blocked');
+          var gtt = parentBlock.find('.gtourtext');
+          if(gtt.length == 1){
+
+            parentBlock.prepend("<p class='blocked--info garts-blocked'><a class='pref' href='#' onclick='allowGArts(); return false;'>"+gtt.text()+"</a></p>");
+
+          } else {
+            parentBlock.prepend("<p class='blocked--info garts-blocked'><strong>"+gtour_textblocked+"</strong><br><a class='pref' href='#' onclick='allowGArts(); return false;'>"+gtour_textunblock+"</a></p>");
+
+          }
+          var gti = $(this).parent().find('.gtourimage');
+          if(gti.length == 1){
+            gti.attr('src',gti.data('src'));
+          }
+
+        });
+    } else {
+        $(".gtourframe").parent().removeClass('blocked');
+        $('.garts-blocked').remove();
+    }
+  }
+
+</script>
+<script>function allowYouTube(){
+  klaro.getManager().saveAndApplyConsents();
+  klaro.getManager().updateConsent('youtube',true);
+  klaro.getManager().saveAndApplyConsents();
+ $('.elastic-video.blocked .blocked--info').hide();
+
+}
+function allowGArts(){
+    klaro.getManager().saveAndApplyConsents();
+    klaro.getManager().updateConsent('gtour',true);
+    klaro.getManager().saveAndApplyConsents();
+
+}
+</script>
+<style>
+.elastic-video.blocked{
+  position:relative; background: #555
+}
+  .elastic-video.blocked p,.gtourcontainer p{  position: absolute;
+    top: 50%;  /* position the top  edge of the element at the middle of the parent */
+    left: 50%; /* position the left edge of the element at the middle of the parent */
+
+    transform: translate(-50%, -50%);
+    color:white;z-index: 2;background: rgba(0,0,0,.75);
+    padding:10px;
+ }.elastic-video.blocked a,.gtourcontainer.blocked a{color:white !important; cursor: pointer;}
+ .elastic-video.blocked img,.gtourcontainer.blocked img{display:block;position:absolute;top:0;left:0;z-index:1;width:100%;}
+ .gtourcontainer.blocked{background:white;position:relative;}
+
+</style>
+
+
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/javascript/libs/slick.js/slick/slick.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/css/gumby.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/css/socicon.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/css/video.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/css/header-nav.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/javascript/libs/menufication/menufication.min.css?m=1616412720" />
+<link rel="stylesheet" type="text/css" href="/themes/pmbm/css/all.css?m=1616412720" />
+<script>
+    var html = document.querySelector("html");
+    var klaroLanguage = html.getAttribute('lang');
+
+    var privacypage = {
+        
+            'de-DE': 'https://www.museen-boettcherstrasse.de/information/impressum-und-datenschutz/',
+            
+        
+    };
+
+
+    var klaroConfig = {
+        'privacyPolicy': privacypage[klaroLanguage],
+        'acceptAll': true,
+        'hideDeclineAll': false,
+        'translations': {
+        
+            de:{
+            'consentNotice': {
+                'description': 'Auf unserer Webseite kommen verschiedene Cookies zum Einsatz. Einige von ihnen sind notwendig, während andere uns helfen, diese Website zu verbessern. Ihnen steht jederzeit ein Widerrufsrecht zu.',
+            },
+            'acceptAll': 'Alle akzeptieren',
+                    'decline': 'Nur technisch notwendige',
+                    'acceptSelected': 'speichern',
+
+            
+            'purposes': {
+                'notwendig': 'Notwendig','marketing': 'Marketing','extern': 'Extern',
+            },
+            
+
+            
+                
+                    'klaro-consent-manager':{
+                    'description': 'Speichert die Einstellungen der Besucher, die in dieser Box ausgewählt wurden.'
+                },
+                
+                    'analytics':{
+                    'description': 'Cookie von Google für Website-Analysen. Erzeugt statistische Daten darüber, wie der Besucher die Website nutzt.'
+                },
+                
+                    'resolution':{
+                    'description': 'Speicher die Browser Auflösung, ist für den Betrieb der Webseite technisch notwendig'
+                },
+                
+                    'youtube':{
+                    'description': 'Wird verwendet, um YouTube-Inhalte anzuzeigen.'
+                },
+                
+                    'gtour':{
+                    'description': 'Wird zum Entsperren von Google Arts und Culture-Inhalten verwendet.'
+                },
+                
+                    'banner':{
+                    'description': 'Speichert ob der Hinweis Banner auf der Startseite gesehen wurde.'
+                },
+                
+            
+
+        },
+            
+        },
+        
+
+
+        
+        'apps': [
+
+            
+                
+                    
+                        
+                            {
+                                'name': 'klaro-consent-manager',
+                            'required': true,
+                            'default': true,
+                                'purposes': ['notwendig'],
+                                'title': 'klaro',
+                                'cookies': 'klaro'
+                            },
+                        
+                    
+                        
+                            {
+                                'name': 'resolution',
+                            'required': true,
+                            'default': true,
+                                'purposes': ['notwendig'],
+                                'title': 'Resolution',
+                                'cookies': 'Resolution'
+                            },
+                        
+                    
+                        
+                            {
+                                'name': 'banner',
+                            'required': true,
+                            'default': true,
+                                'purposes': ['notwendig'],
+                                'title': 'pmbm_pu',
+                                'cookies': 'pmbm_pu'
+                            }
+                        
+                    
+                    ,
+                
+
+            
+                
+                    
+                        
+                            {
+                                'name': 'analytics',
+                            'required': false,
+                            'default': false,
+                                'purposes': ['marketing'],
+                                'title': 'Google Analytics',
+                                'cookies': 'Google Analytics'
+                            }
+                        
+                    
+                    ,
+                
+
+            
+                
+                    
+                        
+                            {
+                                'name': 'youtube',
+                            'required': false,
+                            'default': false,
+                                'purposes': ['extern'],
+                                'title': 'YouTube',
+                                'cookies': 'YouTube',
+                                'callback': function(consent, app) {youtubeVideos(consent,app);}
+                            },
+                        
+                    
+                        
+                            {
+                                'name': 'gtour',
+                            'required': false,
+                            'default': false,
+                                'purposes': ['extern'],
+                                'title': 'Google Arts and Culture',
+                                'cookies': 'Google Arts and Culture',
+                                'callback': function(consent, app) {gtourShow(consent,app);}
+                            }
+                        
+                    
+                    
+                
+
+            
+        ]
+        
+    };
+
+    
+        
+        
+    
+        
+        
+    
+        
+        
+    
+        
+        var youtube_textblocked = 'YouTube Cookies werden geblocked';
+        
+        
+        var youtube_textunblock = 'YouTube Cookies zulassen und Video ansehen.';
+        
+    
+        
+        var gtour_textblocked = 'Ihre Cookie Einstellungen blockieren Google Arts';
+        
+        
+        var gtour_textunblock = 'Cookies von Google Arts &amp; Culture zulassen.';
+        
+    
+        
+        
+    
+
+</script>
+<script data-src="https://www.googletagmanager.com/gtag/js?id=UA-43704363-1" data-name="analytics" type="text/plain" data-type="text/javascript"></script>
+<script data-name="analytics" type="text/plain" data-type="text/javascript">
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-43704363-1',{ 'anonymize_ip': true });
+</script>
+<style>.blocked--abs {
+  margin: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-repeat: no-repeat;
+  z-index: 999;
+}
+.blocked--flex {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.klaro .button, .klaro a {
+  cursor: pointer;
+}
+
+.cn-ok {
+  display: flex;
+}
+
+/*# sourceMappingURL=kw-klaro.css.map */
+ .klaro .cookie-modal,.klaro .cookie-notice{font-size:14px}.klaro .cookie-modal .switch,.klaro .cookie-notice .switch{position:relative;display:inline-block;width:50px;height:30px}.klaro .cookie-modal .cm-app-input:checked+.cm-app-label .slider,.klaro .cookie-notice .cm-app-input:checked+.cm-app-label .slider{background-color:#0885BA}.klaro .cookie-modal .cm-app-input.required:checked+.cm-app-label .slider,.klaro .cookie-notice .cm-app-input.required:checked+.cm-app-label .slider{opacity:0.8;background-color:#006A4E;cursor:not-allowed}.klaro .cookie-modal .slider,.klaro .cookie-notice .slider{box-shadow:0 4px 6px 0 rgba(0,0,0,0.2),5px 5px 10px 0 rgba(0,0,0,0.19)}.klaro .cookie-modal .cm-app-input,.klaro .cookie-notice .cm-app-input{position:absolute;top:0;left:0;opacity:0;width:50px;height:30px}.klaro .cookie-modal .cm-app-label .slider,.klaro .cookie-notice .cm-app-label .slider{position:absolute;cursor:pointer;top:0;left:0;right:0;bottom:0;background-color:#ccc;-webkit-transition:.4s;transition:.4s;width:50px;display:inline-block}.klaro .cookie-modal .cm-app-label .slider:before,.klaro .cookie-notice .cm-app-label .slider:before{position:absolute;content:"";height:20px;width:20px;left:5px;bottom:5px;background-color:white;-webkit-transition:.4s;transition:.4s}.klaro .cookie-modal .cm-app-label .slider.round,.klaro .cookie-notice .cm-app-label .slider.round{border-radius:30px}.klaro .cookie-modal .cm-app-label .slider.round:before,.klaro .cookie-notice .cm-app-label .slider.round:before{border-radius:50%}.klaro .cookie-modal .cm-app-label input:focus+.slider,.klaro .cookie-notice .cm-app-label input:focus+.slider{box-shadow:0 0 1px #0885BA}.klaro .cookie-modal .cm-app-label input:checked+.slider:before,.klaro .cookie-notice .cm-app-label input:checked+.slider:before{-webkit-transform:translateX(20px);-ms-transform:translateX(20px);transform:translateX(20px)}.klaro .cookie-modal .cm-app-input:focus+.cm-app-label .slider,.klaro .cookie-notice .cm-app-input:focus+.cm-app-label .slider{box-shadow:0 4px 6px 0 rgba(125,125,125,0.2),5px 5px 10px 0 rgba(125,125,125,0.19)}.klaro .cookie-modal .cm-app-input:checked+.cm-app-label .slider:before,.klaro .cookie-notice .cm-app-input:checked+.cm-app-label .slider:before{-webkit-transform:translateX(20px);-ms-transform:translateX(20px);transform:translateX(20px)}.klaro .cookie-modal .slider,.klaro .cookie-notice .slider{box-shadow:0 4px 6px 0 rgba(0,0,0,0.2),5px 5px 10px 0 rgba(0,0,0,0.19)}.klaro .cookie-modal a,.klaro .cookie-notice a{color:#00AA3E;text-decoration:none}.klaro .cookie-modal p,.klaro .cookie-modal strong,.klaro .cookie-modal h1,.klaro .cookie-modal h2,.klaro .cookie-modal ul,.klaro .cookie-modal li,.klaro .cookie-notice p,.klaro .cookie-notice strong,.klaro .cookie-notice h1,.klaro .cookie-notice h2,.klaro .cookie-notice ul,.klaro .cookie-notice li{font-family:inherit;color:#eee}.klaro .cookie-modal p,.klaro .cookie-modal h1,.klaro .cookie-modal h2,.klaro .cookie-modal ul,.klaro .cookie-modal li,.klaro .cookie-notice p,.klaro .cookie-notice h1,.klaro .cookie-notice h2,.klaro .cookie-notice ul,.klaro .cookie-notice li{display:block;text-align:left;margin:0;padding:0;margin-top:0.7em}.klaro .cookie-modal .cm-link,.klaro .cookie-notice .cm-link{padding-left:4px;vertical-align:middle}.klaro .cookie-modal .cm-btn,.klaro .cookie-notice .cm-btn{background:#555;color:#eee;border-radius:6px;padding:6px 10px;margin-right:0.5em;border:0}.klaro .cookie-modal .cm-btn:disabled,.klaro .cookie-notice .cm-btn:disabled{opacity:0.5}.klaro .cookie-modal .cm-btn.cm-btn-sm,.klaro .cookie-notice .cm-btn.cm-btn-sm{padding:0.4em;font-size:1em}.klaro .cookie-modal .cm-btn.cm-btn-close,.klaro .cookie-notice .cm-btn.cm-btn-close{background:#eee;color:#000}.klaro .cookie-modal .cm-btn.cm-btn-success,.klaro .cookie-notice .cm-btn.cm-btn-success{background:#00AA3E}.klaro .cookie-modal .cm-btn.cm-btn-info,.klaro .cookie-notice .cm-btn.cm-btn-info{background:#0885BA}.klaro .cookie-modal .cm-btn.cm-btn-right,.klaro .cookie-notice .cm-btn.cm-btn-right{float:right;margin-left:0.5em;margin-right:0}.klaro .cookie-modal{width:100%;height:100%;position:fixed;overflow:hidden;left:0;top:0;z-index:1000}.klaro .cookie-modal .cm-bg{background:rgba(0,0,0,0.5);height:100%;width:100%;position:fixed;top:0;left:0}.klaro .cookie-modal .cm-modal{z-index:1001;box-shadow:0 4px 6px 0 rgba(0,0,0,0.2),5px 5px 10px 0 rgba(0,0,0,0.19);width:100%;max-height:98%;top:50%;transform:translateY(-50%);position:fixed;overflow:auto;background:#333;color:#eee}@media (min-width: 1024px){.klaro .cookie-modal .cm-modal{border-radius:4px;position:relative;margin:0 auto;max-width:640px;height:auto;width:auto}}.klaro .cookie-modal .cm-modal .hide{border:none;background:none;position:absolute;top:20px;right:20px;z-index:1}.klaro .cookie-modal .cm-modal .hide svg{stroke:#eee}.klaro .cookie-modal .cm-modal .cm-footer{padding:1em;border-top:1px solid #555}.klaro .cookie-modal .cm-modal .cm-footer-buttons::before,.klaro .cookie-modal .cm-modal .cm-footer-buttons::after{content:" ";display:table}.klaro .cookie-modal .cm-modal .cm-footer-buttons::after{clear:both}.klaro .cookie-modal .cm-modal .cm-footer .cm-powered-by{font-size:0.8em;padding-top:4px;text-align:center}.klaro .cookie-modal .cm-modal .cm-footer .cm-powered-by a{color:#999}.klaro .cookie-modal .cm-modal .cm-header{padding:1em;padding-right:24px;border-bottom:1px solid #555}.klaro .cookie-modal .cm-modal .cm-header h1{margin:0;font-size:2em;display:block}.klaro .cookie-modal .cm-modal .cm-header h1.title{padding-right:20px}.klaro .cookie-modal .cm-modal .cm-body{padding:1em}.klaro .cookie-modal .cm-modal .cm-body ul{display:block}.klaro .cookie-modal .cm-modal .cm-body span{display:inline-block;width:auto}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps{padding:0;margin:0}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app{position:relative;line-height:20px;vertical-align:middle;padding-left:60px;min-height:40px}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app:first-child{margin-top:0}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app .switch{position:absolute;left:0}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app p{margin-top:0}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app p.purposes{font-size:0.8em;color:#999}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app.cm-toggle-all{border-top:1px solid #555;padding-top:1em}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app span.cm-app-title{font-weight:600}.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app span.cm-opt-out,.klaro .cookie-modal .cm-modal .cm-body ul.cm-apps li.cm-app span.cm-required{padding-left:0.2em;font-size:0.8em;color:#999}.klaro .cookie-notice{background:#333;z-index:999;position:fixed;width:100%;bottom:0;right:0}@media (min-width: 990px){.klaro .cookie-notice{box-shadow:0 4px 6px 0 rgba(0,0,0,0.2),5px 5px 10px 0 rgba(0,0,0,0.19);border-radius:4px;position:fixed;bottom:20px;right:20px;max-width:300px}}@media (max-width: 989px){.klaro .cookie-notice{border:none;border-radius:0}}.klaro .cookie-notice .cn-body{margin-bottom:0;margin-right:0;bottom:0;padding:1em;padding-top:0}.klaro .cookie-notice .cn-body p{margin-bottom:0.5em}.klaro .cookie-notice .cn-body p.cn-changes{text-decoration:underline}.klaro .cookie-notice .cn-body .cn-learn-more{display:inline-block}.klaro .cookie-notice .cn-body p.cn-ok{padding-top:0.5em;margin:0}.klaro .cookie-notice-hidden{display:none !important}
+
+.cookie-change,.pref{cursor:pointer}.cn-ok button{margin:10px 0;}.klaro .cookie-modal .cm-btn.cm-btn-success, .klaro .cookie-notice .cm-btn.cm-btn-success{background:#8dbbd2}.klaro .cookie-notice{z-index:9999;}.klaro .cookie-modal a, .klaro .cookie-notice a{color:#fff;text-decoration: underline}.cn-ok button, .cn-ok a {display:block; width:100%}.klaro .cookie-modal{z-index:9999}  </style>
+<style>/* oswald-700 - latin */
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/themes/pmbm/fonts/oswald-v35-latin-700.eot'); /* IE9 Compat Modes */
+  src: local(''),
+       url('/themes/pmbm/fonts/oswald-v35-latin-700.eot?#iefix') format('embedded-opentype'), /* IE6-IE8 */
+       url('/themes/pmbm/fonts/oswald-v35-latin-700.woff2') format('woff2'), /* Super Modern Browsers */
+       url('/themes/pmbm/fonts/oswald-v35-latin-700.woff') format('woff'), /* Modern Browsers */
+       url('/themes/pmbm/fonts/oswald-v35-latin-700.ttf') format('truetype'), /* Safari, Android, iOS */
+       url('/themes/pmbm/fonts/oswald-v35-latin-700.svg#Oswald') format('svg'); /* Legacy iOS */
+}</style>
+<script src="/themes/pmbm/javascript/libs/jquery-1.10.1.min.js"></script><script src="/themes/pmbm/javascript/libs/menufication/jquery.menufication.min.js"></script>
+<script>(function($) {
+        $(document).ready(function() {
+            $('#mainnav').menufication({
+              hideDefaultMenu: true,
+              addHomeLink: false,
+              theme: 'light',
+              direction: 'right',
+              triggerWidth: 767,
+              logoLink: 'http://www.museen-boettcherstrasse.de',
+              menuLogo : '/themes/pmbm/assets/logo-paula-modersohn-becker-museum-responsive.png',
+              headerLogo : '/themes/pmbm/assets/logo-paula-modersohn-becker-museum-responsive.png',
+              allowedTags: 'DIV, NAV, UL, LI, A, P, H1, H2, H3, H4, SPAN, BUTTON, FORM, INPUT, I,IMG'
+            });
+        });
+    })(jQuery);</script>
+</head>
+<body class="ausstellungen ExhibitionHolder  "  id="topOfPage">
+
+
+
+
+<div class="wrapper">
+	<header class="pgHeader">
+    <div class="top-info clearfix show-desktop">
+
+
+
+  <ul class="menu">
+    
+    <li class="show-desktop"><a href="/information/newsletter/" style="position:relative;top:2px;">Newsletter</a></li>
+    <li class="show-desktop"> <a href="/information/oeffnungszeiten-und-eintrittspreise/"  style="position:relative;top:2px;">Öffnungszeiten</a></li>
+
+    <li  class="show-desktop" style="position:relative;top:-2px;">
+
+        
+        <a href="/home/SearchForm?Search=&action=search" target="" style="padding:10px 10px 10px 0;font-size: 22px;"><i class="fa fa-search" aria-hidden="true"></i></a>
+    </li>
+
+
+    
+      
+    
+      
+    
+      
+      <li class="show-desktop">
+      
+        <a href="https://www.facebook.com/museen.boettcherstrasse" target="_blank" style="font-size:22px;"><i class="fab fa-facebook-square" style="font-size:22px;"></i></a>
+      
+
+
+      </li>
+    
+    
+      
+      <li class="show-desktop">
+      
+        <a href="https://www.instagram.com/paula.modersohn.becker.museum/" target="_blank" style="font-size:22px;"><i class="fab fa-instagram" style="font-size:22px;"></i></a>
+      
+
+
+      </li>
+    
+    
+
+
+</ul>
+
+</div>
+
+		
+<h1><a href="https://www.museen-boettcherstrasse.de/" class="brand" rel="home"><img class="over960" src="/themes/pmbm/assets/logo-paula-modersohn-becker-museum.jpg"  alt="Museen Böttcherstraße"><img alt="Museen Böttcherstraße" class="under960" src="/themes/pmbm/assets/logo-paula-modersohn-becker-museum-landscape.jpg" ></a></h1>
+
+<nav class="row navbar" id="nav1">
+  <!-- Toggle for mobile navigation, targeting the <ul> -->
+
+  <ul class="twelve columns" id="mainnav">
+    
+			<li class="link first navPage" ><a href="/museen/" title="Museen" class="navPage"><span class="kl">[</span>Museen</a>
+			
+				
+					   <ul class="sub-menu">
+							
+								
+
+										<li class="link"><a href="/museen/museen-boettcherstrasse/" title="Museen Böttcherstraße">Museen Böttcherstraße</a>
+
+								
+
+										<li class="link"><a href="/museen/paula-modersohn-becker-museum/" title="Paula Modersohn-Becker Museum">Paula Modersohn-Becker Museum</a>
+
+								
+
+										<li class="link"><a href="/museen/ludwig-roselius-museum/" title="Ludwig Roselius Museum">Ludwig Roselius Museum</a>
+
+								
+
+										<li class="link"><a href="/museen/partner-und-foerderer/" title="Partner und Förderer">Partner und Förderer</a>
+
+								
+							
+
+						</ul>
+
+
+				
+			
+
+			</li>
+	
+			<li class="current  navExhibitionHolder" ><a href="/ausstellungen/" title="Ausstellungen" class="navExhibitionHolder"><span class="kl">[</span>Ausstellungen</a>
+			
+				
+					   <ul class="sub-menu">
+							
+								<li class="current"><a href="/ausstellungen/" title="Vorschau">Aktuell</a></li>
+								<li class="current"><a href="/ausstellungen/vorschau" title="Vorschau">Vorschau</a></li>
+								<li class="current"><a href="/ausstellungen/archiv" title="Archiv">Archiv</a></li>
+                 <li class="link"><a href="/kunst-erleben/digitales/online-ausstellung-die-zeichnerin-paula-modersohn-becker/" title="Online-Ausstellung: Die Zeichnerin Paula Modersohn-Becker">Online-Ausstellung: Die Zeichnerin Paula Modersohn-Becker</a></li>
+							
+
+						</ul>
+
+
+				
+			
+
+			</li>
+	
+			<li class="link  navPage" ><a href="/kunst-erleben/" title="Kunst erleben" class="navPage"><span class="kl">[</span>Kunst erleben</a>
+			
+				
+					   <ul class="sub-menu">
+							
+								
+
+										<li class="link"><a href="/kunst-erleben/fuehrungen-und-veranstaltungen/" title="Führungen und Veranstaltungen">Führungen und Veranstaltungen</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/digitales/" title="Digitales">Digitales</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/erwachsene/" title="Erwachsene">Erwachsene</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/kinder-und-jugendliche/" title="Kinder und Jugendliche">Kinder und Jugendliche</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/vermietung/" title="Vermietung">Vermietung</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/inklusive-angebote/" title="Inklusive Angebote">Inklusive Angebote</a>
+
+								
+
+										<li class="link"><a href="/kunst-erleben/audioguide-2/" title="Audioguide">Audioguide</a>
+
+								
+							
+
+						</ul>
+
+
+				
+			
+
+			</li>
+	
+			<li class="link  navRedirectorPage" ><a href="/museen/paula-modersohn-becker-museum/freundeskreis/" title="Freundeskreis des Paula Modersohn-Becker Museums" class="navRedirectorPage"><span class="kl">[</span>Freundeskreis</a>
+			
+				
+			
+
+			</li>
+	
+			<li class="link  navPage" ><a href="/shop/" title="Shop" class="navPage"><span class="kl">[</span>Shop</a>
+			
+				
+					   <ul class="sub-menu">
+							
+								
+
+										<li class="link"><a href="/shop/publikationen/" title="Publikationen">Publikationen</a>
+
+								
+
+										<li class="link"><a href="/shop/editionen/" title="Editionen">Editionen</a>
+
+								
+							
+
+						</ul>
+
+
+				
+			
+
+			</li>
+	
+			<li class="link last navPage" ><a href="/information/" title="Information" class="navPage"><span class="kl">[</span>Information</a>
+			
+				
+					   <ul class="sub-menu">
+							
+								
+
+										<li class="link"><a href="/information/kontakt/" title="Kontakt">Kontakt</a>
+
+								
+
+										<li class="link"><a href="/information/oeffnungszeiten-und-eintrittspreise/" title="Öffnungszeiten und Eintrittspreise">Öffnungszeiten und Eintrittspreise</a>
+
+								
+
+										<li class="link"><a href="/information/anfahrt/" title="Anfahrt">Anfahrt</a>
+
+								
+
+										<li class="link"><a href="/information/news/" title="News">News</a>
+
+								
+
+										<li class="link"><a href="https://www.bb4ua.de" title="Bremer Bündnis für die Ukraine">Bremer Bündnis für die Ukraine</a>
+
+								
+
+										<li class="link"><a href="/information/newsletter/" title="Newsletter">Newsletter</a>
+
+								
+
+										<li class="link"><a href="/information/presse/" title="Presse">Presse</a>
+
+								
+
+										<li class="link"><a href="/information/bildanfragen/" title="Bildanfragen">Bildanfragen</a>
+
+								
+
+										<li class="link"><a href="/information/team/" title="Team">Team</a>
+
+								
+
+										<li class="link"><a href="/information/stellenausschreibungen/" title="Stellenausschreibungen">Stellenausschreibungen</a>
+
+								
+							
+
+						</ul>
+
+
+				
+			
+
+			</li>
+	
+
+  
+
+    <li class="show-mobile ">
+      <span></span>
+    
+
+    <a href="/english/" class="sdf">EN</a>
+
+
+    </li>
+  
+
+    <li class="show-mobile ">
+      
+    
+
+    <a href="/francais/" class="sdf">FR</a>
+
+
+    </li>
+  
+
+    <li class="show-mobile ">
+      
+    
+
+
+
+  
+    <a href="https://www.facebook.com/museen.boettcherstrasse" target="_blank"><img src="/themes/pmbm/images/fb.png" alt="facebook"></a>
+  
+
+
+    </li>
+  
+
+    <li class="show-mobile ">
+      
+    
+
+
+
+  
+    <a href="https://www.instagram.com/paula.modersohn.becker.museum/" target="_blank"><img src="/themes/pmbm/images/insta.png" alt="instagram"></a>
+  
+
+
+    </li>
+  
+
+  </ul>
+</nav>
+
+
+	</header>
+
+	<section class="pgSection">
+	 	
+<header class="teaser twelve columns" style="margin-left:0">
+	
+		
+			<img src="/assets/MainImage/_resampled/CroppedFocusedImageWyI5NjAiLCI0NjEiLCJ5Iiw5MF0/Besucher-im-Paula-Modersohn-Becker-Museum-web.jpg">
+		
+	
+</header>
+
+<ul class="gridNav">
+	
+		
+			<li class="previewGrid first ">
+				
+					<a href="/ausstellungen/150-100/">
+						
+						<img src="/assets/Ausstellungen/PMBM-100-150/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ4IiwwXQ/PMBM-100-150-gelb.jpg" alt="PMBM 100 150 gelb">
+						
+
+						<h2>150 / 100 Paula Modersohn-Becker Museum 2026 / 2027</h2>
+						<h3></h3>
+						<p>8.2.2026 – 21.2.2027</p>
+					</a>
+				
+			</li>
+		
+			<li class="previewGrid  ">
+				
+					<a href="/ausstellungen/die-blauen-reiterinnen/">
+						
+						<img src="/assets/Ausstellungen/Blaue-Reiterinnen/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ4Iiw3XQ/02-Muenter-Jawlensky-und-Werefkin.jpg" alt="02 Muenter Jawlensky und Werefkin">
+						
+
+						<h2>Die Blauen Reiterinnen</h2>
+						<h3></h3>
+						<p>13.3.2027 – 29.8.2027</p>
+					</a>
+				
+			</li>
+		
+			<li class="previewGrid  ">
+				
+					<a href="/ausstellungen/paula-modersohn-becker-und-die-alten-worpsweder-landschaften/">
+						
+						<img src="/assets/Ausstellungen/Short-Stories-2026-2027/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ4IiwwXQ/Header-Website.jpg" alt="Header Website">
+						
+
+						<h2>Paula Modersohn-Becker: Short Stories </h2>
+						<h3></h3>
+						<p>14.11.2026 – 21.2.2027</p>
+					</a>
+				
+			</li>
+		
+			<li class="previewGrid first ">
+				
+					<a href="/ausstellungen/aura-paula-modersohn-becker-die-bildnisseung/">
+						
+						<img src="/assets/Ausstellungen/Aura/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ5IiwwXQ/Paula-Modersohn-Becker-Alte-Armenhaeuslerin-im-Garten-mit-Glaskugel-und-Mohnblumen-1907-Oel-auf-Leinwand-Museen-Boettcherstrasse-Paula-Modersohn-Becker-Musuem-Bremen.jpg" alt="Paula Modersohn Becker Alte Armenhaeuslerin im Garten mit Glaskugel und Mohnblumen 1907 Oel auf Leinwand Museen Boettcherstrasse Paula Modersohn Becker Musuem Bremen">
+						
+
+						<h2>AURA. Paula Modersohn-Becker. Die Bildnisse</h2>
+						<h3></h3>
+						<p>14.11.2026 – 21.2.2027</p>
+					</a>
+				
+			</li>
+		
+			<li class="previewGrid  ">
+				
+					<a href="ausstellungen/archiv">
+					
+							
+								<img src="/assets/Presse/BecomingPaula/300dpi/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ4IiwxOV0/PaulaModersohn-Becker-KinderMitLaternenVorHaus-Kunsthandel-Werner-300dpi.jpg" alt="PaulaModersohn Becker KinderMitLaternenVorHaus Kunsthandel Werner 300dpi">
+							
+					
+					<h2>Archiv</h2>
+					</a>
+				
+			</li>
+		
+	
+	 
+		
+		<li class="previewGrid  ">
+			<a href="/kunst-erleben/digitales/online-ausstellung-die-zeichnerin-paula-modersohn-becker/">
+			
+					
+						<img src="/assets/Presse/Die-Zeichnerin-Paula-Modersohn-Becker/_resampled/CroppedFocusedImageWyI2NDAiLCI0ODAiLCJ4IiwxMjdd/Screenshot-Startbild-Online-Ausstellung.PNG" alt="Screenshot Startbild Online Ausstellung">
+					
+			
+			<h2>Online-Ausstellung: Die Zeichnerin Paula Modersohn-Becker</h2>
+			</a>
+		</li>
+		
+	
+</ul>
+
+	</section>
+
+	<footer class="twelve colgrid">
+    <div class="four columns  ">
+        <p><strong>Museen Böttcherstraße Stiftungs GmbH</strong><br>Paula Modersohn-Becker Museum<br>Ludwig Roselius Museum<br>Sammlung Bernhard Hoetger</p><p><a href="/english/">English</a><br><a href="/francais/">Français</a></p><p><a class="scrollTo" href="/ausstellungen#topOfPage" data-rel="topOfPage">nach oben</a></p>
+
+
+
+
+    </div>
+    <div class="four columns  ">
+        <p>Böttcherstraße 6, 28195 Bremen<br>T +49 (0)421 33882-22<br>F +49 (0)421 33882-33<br><a href="mailto:info@museen-boettcherstrasse.de">info@museen-boettcherstrasse.de</a></p><p><strong>Öffnungszeiten</strong><br>dienstags bis sonntags, 11–18 Uhr<br>montags geschlossen<br><a href="/information/oeffnungszeiten-und-eintrittspreise/">Zu den Öffnungszeiten</a><br><br></p>
+    </div>
+    <div class="four columns  ">
+        
+
+
+
+
+        <p><a href="home/SearchForm?Search=&amp;action=search">Suche</a><a href="/information/anfahrt/"><br>Anfahrt</a><br><a href="/information/impressum-und-datenschutz/">Impressum/Datenschutz</a><br><a href="/information/sitemap/">Sitemap</a></p>
+        <p><a class="cookie-change" style="">Cookie Einstellungen</a></p>
+    </div>
+    
+</footer>
+
+
+</div>
+
+
+
+
+<script type="text/javascript" src="/kw-cookie-consent/client/js/libs/klaro-kw/klaro-ie.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/libs/slick.js/slick/slick.min.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/libs/gumby.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/libs/colorbox/jquery.colorbox-min.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/libs/jquery.easing.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/libs/jquery.transit.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/js.js?m=1616412720"></script><script type="text/javascript" src="/themes/pmbm/javascript/script.js?m=1616412720"></script></body>
+</html>
