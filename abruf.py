@@ -26,7 +26,7 @@ from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
 
-TZ = ZoneInfo("Europe/Berlin")          # gilt auch für Hamburg, München, Wien, Frankfurt
+TZ = ZoneInfo("Europe/Berlin")          # gilt auch für Hamburg, München, Wien, Frankfurt, Bremen
 # Zieldatum: ab 22 Uhr deutscher Zeit holt der Lauf schon den Folgetag, damit die Daten morgens
 # fertig sind, egal wann GitHub den geplanten Lauf wirklich startet. Per Umgebungsvariable
 # ZIELDATUM=JJJJ-MM-TT lässt sich das überschreiben.
@@ -131,6 +131,19 @@ HAEUSER = {
     "f-ffh":  ("filmforum-hoechst.com", ["https://www.filmforum-hoechst.com/"]),
     "f-msk":  ("malsehnkino.de", ["https://www.malsehnkino.de/"]),
     "f-orf":  ("orfeos.de", ["https://www.orfeos.de/"]),
+    # Bremen
+    "hb-th": ("theaterbremen.de", []),
+    "hb-bsc": ("shakespeare-company.com", []),
+    "hb-sw": ("schwankhalle.de", []),
+    "hb-phil": ("bremerphilharmoniker.de", []),
+    "hb-dkam": ("kammerphilharmonie.com", ["https://www.kammerphilharmonie.com/erleben/konzertkalender/"]),
+    "hb-gl": ("glocke.de", []),
+    "hb-mf": ("musikfest-bremen.de", []),
+    "hb-sch": ("bremerfilmkunsttheater.de", ["https://bremerfilmkunsttheater.de/programm"]),
+    "hb-atl": ("bremerfilmkunsttheater.de", ["https://bremerfilmkunsttheater.de/programm"]),
+    "hb-gon": ("bremerfilmkunsttheater.de", ["https://bremerfilmkunsttheater.de/programm"]),
+    "hb-cio": ("bremerfilmkunsttheater.de", ["https://bremerfilmkunsttheater.de/programm"]),
+    "hb-c46": ("city46.de", ["https://www.city46.de/"]),
 }
 
 # Museen: id: (Website, [gezielte Ausstellungsadressen]), None = nicht abrufen
@@ -201,6 +214,13 @@ MUSEEN = {
     "f-dam": ("dam-online.de", ["https://dam-online.de/ausstellungen/"]),
     "f-dff": ("dff.film", ["https://www.dff.film/ausstellungen/"]),
     "f-mfk": ("mfk-frankfurt.de", ["https://www.mfk-frankfurt.de/ausstellungen/"]),
+    # Bremen
+    "hb-kh": ("kunsthalle-bremen.de", []),
+    "hb-um": ("uebersee-museum.de", []),
+    "hb-fm": ("focke-museum.de", []),
+    "hb-wb": ("weserburg.de", []),
+    "hb-pmb": ("museen-boettcherstrasse.de", []),
+    "hb-gmh": ("marcks.de", []),
 }
 
 # Seiten, die mehrere Häuser zeigen: nur Ausstellungen dieser Orte bzw. Adressen behalten

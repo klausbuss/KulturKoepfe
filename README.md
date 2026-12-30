@@ -1,2 +1,2 @@
 # KulturKoepfe
-Institutionen der Kulturszene in Berlin, Hamburg, München, Wien und Frankfurt auf einen Blick
+Institutionen der Kulturszene in Berlin, Hamburg, München, Wien, Frankfurt und Bremen auf einen Blick

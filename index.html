@@ -80,7 +80,7 @@
 <div class="app">
   <header><h1><span>Kultur</span><span>Köpfe</span></h1>
     <div class="stadtwahl" id="stadt" role="group" aria-label="Stadt">
-      <button data-stadt="berlin" aria-pressed="true">Berlin</button><button data-stadt="hamburg" aria-pressed="false">Hamburg</button><button data-stadt="muenchen" aria-pressed="false">München</button><button data-stadt="wien" aria-pressed="false">Wien</button><button data-stadt="frankfurt" aria-pressed="false">Frankfurt</button>
+      <button data-stadt="berlin" aria-pressed="true">Berlin</button><button data-stadt="hamburg" aria-pressed="false">Hamburg</button><button data-stadt="muenchen" aria-pressed="false">München</button><button data-stadt="wien" aria-pressed="false">Wien</button><button data-stadt="frankfurt" aria-pressed="false">Frankfurt</button><button data-stadt="bremen" aria-pressed="false">Bremen</button>
     </div>
     <p class="sub" id="sub"></p></header>
   <nav class="pfad" id="pfad" aria-label="Pfad"></nav>
@@ -231,6 +231,24 @@ const HAEUSER = [
   ,{stadt:"frankfurt",id:"f-cin",bereich:"kino",name:"Cinéma",zusatz:"Arthouse Kinos Frankfurt, Roßmarkt, seit 1956",sparte:"Kino",bezirk:"Innenstadt",c:[8.679,50.111],web:"arthouse-kinos.de"}
   ,{stadt:"frankfurt",id:"f-dff",bereich:"kino",name:"Kino des DFF",zusatz:"im DFF – Deutsches Filminstitut & Filmmuseum, Museumsufer",sparte:"Kino",bezirk:"Sachsenhausen",c:[8.675,50.1055],web:"dff.film/kino"}
   ,{stadt:"frankfurt",id:"f-ffh",bereich:"kino",name:"Filmforum Höchst",zusatz:"kommunales Stadtteilkino im ehemaligen Neuen Theater",sparte:"Kino",bezirk:"Höchst",c:[8.545,50.102],web:"filmforum-hoechst.com",hinweis:"Das Filmforum Höchst nennt öffentlich keine Leitung. Ich ergänze sie, sobald sie sich belegen lässt."}
+  ,{stadt:"bremen",id:"hb-th",bereich:"theater",name:"Theater Bremen",zusatz:"Theater am Goetheplatz, vier Sparten",sparte:"Theater",bezirk:"Mitte",c:[8.8165,53.0728],web:"theaterbremen.de"}
+  ,{stadt:"bremen",id:"hb-bsc",bereich:"theater",name:"bremer shakespeare company",zusatz:"Theater am Leibnizplatz",sparte:"Theater",bezirk:"Neustadt",c:[8.804,53.068],web:"shakespeare-company.com"}
+  ,{stadt:"bremen",id:"hb-sw",bereich:"theater",name:"Schwankhalle",zusatz:"freie darstellende Künste",sparte:"Theater",bezirk:"Neustadt",c:[8.805,53.065],web:"schwankhalle.de"}
+  ,{stadt:"bremen",id:"hb-phil",bereich:"musik",name:"Bremer Philharmoniker",zusatz:"Orchester der Freien Hansestadt Bremen",sparte:"Konzert",bezirk:"Mitte",c:null,web:"bremerphilharmoniker.de"}
+  ,{stadt:"bremen",id:"hb-dkam",bereich:"musik",name:"Deutsche Kammerphilharmonie Bremen",sparte:"Konzert",bezirk:"Vahr",c:null,web:"kammerphilharmonie.com"}
+  ,{stadt:"bremen",id:"hb-gl",bereich:"musik",name:"Die Glocke",zusatz:"Bremer Konzerthaus",sparte:"Konzert",bezirk:"Mitte",c:[8.8092,53.0752],web:"glocke.de"}
+  ,{stadt:"bremen",id:"hb-mf",bereich:"musik",name:"Musikfest Bremen",sparte:"Festival",bezirk:"Mitte",c:null,web:"musikfest-bremen.de"}
+  ,{stadt:"bremen",id:"hb-kh",bereich:"museen",name:"Kunsthalle Bremen",sparte:"Museum",bezirk:"Mitte",c:[8.8137,53.0727],web:"kunsthalle-bremen.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-um",bereich:"museen",name:"Übersee-Museum",sparte:"Museum",bezirk:"Mitte",c:[8.8108,53.0833],web:"uebersee-museum.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-fm",bereich:"museen",name:"Focke-Museum",zusatz:"Landesmuseum, Haupthaus wegen Umbau geschlossen",sparte:"Museum",bezirk:"Schwachhausen",c:[8.868,53.092],web:"focke-museum.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-wb",bereich:"museen",name:"Weserburg",zusatz:"Museum für moderne Kunst",sparte:"Museum",bezirk:"Neustadt",c:[8.7985,53.0743],web:"weserburg.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-pmb",bereich:"museen",name:"Paula Modersohn-Becker Museum",zusatz:"Museen Böttcherstraße",sparte:"Museum",bezirk:"Mitte",c:[8.8055,53.0748],web:"museen-boettcherstrasse.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-gmh",bereich:"museen",name:"Gerhard-Marcks-Haus",zusatz:"Bildhauermuseum",sparte:"Museum",bezirk:"Mitte",c:[8.814,53.0730],web:"marcks.de",zu:[1]}
+  ,{stadt:"bremen",id:"hb-sch",bereich:"kino",name:"Schauburg",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Östliche Vorstadt",c:[8.826,53.0715],web:"bremerfilmkunsttheater.de"}
+  ,{stadt:"bremen",id:"hb-atl",bereich:"kino",name:"Atlantis",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Mitte",c:[8.806,53.0755],web:"bremerfilmkunsttheater.de"}
+  ,{stadt:"bremen",id:"hb-gon",bereich:"kino",name:"Gondel",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Schwachhausen",c:[8.846,53.0865],web:"bremerfilmkunsttheater.de"}
+  ,{stadt:"bremen",id:"hb-cio",bereich:"kino",name:"Cinema im Ostertor",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Östliche Vorstadt",c:[8.821,53.0725],web:"bremerfilmkunsttheater.de"}
+  ,{stadt:"bremen",id:"hb-c46",bereich:"kino",name:"City 46",zusatz:"Kommunalkino",sparte:"Kino",bezirk:"Findorff",c:[8.807,53.086],web:"city46.de"}
 ];
 const haus = id => HAEUSER.find(h=>h.id===id);
 const intendanz = [
@@ -390,7 +408,35 @@ const intendanz = [
   ["f-eld","Christopher Bausch","Betreiber","Betreibt die Arthouse Kinos Frankfurt mit Harmonie, Eldorado und Cinéma."],
   ["f-cin","Christopher Bausch","Betreiber","Betreibt die Arthouse Kinos Frankfurt mit Harmonie, Eldorado und Cinéma."],
   ["f-dff","Christine Kopf","Künstlerische Direktorin","Leitet das DFF künstlerisch; war zuvor kommissarische Direktorin und Leiterin der Filmvermittlung."],
-  ["f-dff","Tobias Römer","Vorstand und Verwaltungsdirektor","Bildet gemeinsam mit Christine Kopf die Doppelspitze des DFF."]
+  ["f-dff","Tobias Römer","Vorstand und Verwaltungsdirektor","Bildet gemeinsam mit Christine Kopf die Doppelspitze des DFF."],
+  ["hb-th","Stefan Bläske","Leitung Schauspiel","Gehört zum Leitungsteam, das das Haus nach dem Tod von Michael Börgerding bis Sommer 2027 führt. Ab 2027/28 wird Armin Petras Intendant."],
+  ["hb-th","Frederike Krüger","Leitung Musiktheater","Leitende Dramaturgin im Musiktheater, seit 2025 im Leitungsteam."],
+  ["hb-th","Marco Štorman","Leitender Regisseur Musiktheater","Seit 2026/27 leitender Regisseur im Musiktheater."],
+  ["hb-th","Alexandra Morales","Co-Leitung Tanz","Leitet mit Gregor Runge die Tanzsparte Unusual Symptoms."],
+  ["hb-th","Gregor Runge","Co-Leitung Tanz","Leitet mit Alexandra Morales die Tanzsparte Unusual Symptoms."],
+  ["hb-th","Rebecca Hohmann","Leitung Junges Theater","Leitet das Junge Theater Bremen."],
+  ["hb-th","Swantje Markus","Kaufmännische Geschäftsführerin","Kaufmännische Geschäftsführerin des Theater Bremen."],
+  ["hb-bsc","Hellena Harttung","Geschäftsführerin","Seit April 2025 Geschäftsführerin, zuvor zehn Jahre Ortsamtsleiterin in Mitte/Östliche Vorstadt."],
+  ["hb-sw","Katrin Hylla","Künstlerische Leitung","Künstlerische Leiterin der Schwankhalle."],
+  ["hb-sw","Jeyan Kültür","Geschäftsführung","Seit August 2026 in der Geschäftsführung, zuvor Produktionsleitung."],
+  ["hb-sw","Janna Schmidt","Geschäftsführung","Seit August 2026 in der Geschäftsführung, zuvor Leiterin der Presse- und Öffentlichkeitsarbeit."],
+  ["hb-phil","Marko Letonja","Generalmusikdirektor","Seit 2018/19 Generalmusikdirektor, 2026/27 ist seine letzte Saison."],
+  ["hb-dkam","Paavo Järvi","Künstlerischer Leiter","Seit 2004 Künstlerischer Leiter des Orchesters."],
+  ["hb-gl","Jörg Ehntholt","Geschäftsführer","Geschäftsführer der Glocke seit 2005."],
+  ["hb-mf","Thomas Albert","Intendant","Intendant des Musikfests Bremen."],
+  ["hb-kh","Christoph Grunenberg","Direktor","Direktor der Kunsthalle Bremen."],
+  ["hb-um","Wiebke Ahrndt","Direktorin","Seit 2002 Direktorin, bis 2026 Präsidentin des Deutschen Museumsbunds."],
+  ["hb-um","Gabriele Müller","Geschäftsführerin","Geschäftsführerin des Übersee-Museums."],
+  ["hb-fm","Anna Greve","Direktorin","Seit November 2020 Direktorin des Focke-Museums."],
+  ["hb-wb","Janneke de Vries","Direktorin","Seit Oktober 2018 Direktorin der Weserburg."],
+  ["hb-pmb","Frank Schmidt","Direktor","Direktor der Museen Böttcherstraße."],
+  ["hb-gmh","Arie Hartog","Direktor","Direktor des Gerhard-Marcks-Hauses."],
+  ["hb-sch","Manfred Brocki","Leiter","Leitet die Bremer Filmkunsttheater mit Schauburg, Atlantis, Gondel und Cinema im Ostertor."],
+  ["hb-atl","Manfred Brocki","Leiter","Leitet die Bremer Filmkunsttheater mit Schauburg, Atlantis, Gondel und Cinema im Ostertor."],
+  ["hb-gon","Manfred Brocki","Leiter","Leitet die Bremer Filmkunsttheater mit Schauburg, Atlantis, Gondel und Cinema im Ostertor."],
+  ["hb-cio","Manfred Brocki","Leiter","Leitet die Bremer Filmkunsttheater mit Schauburg, Atlantis, Gondel und Cinema im Ostertor."],
+  ["hb-c46","Holger Tepe","Geschäftsleitung","Seit 2019 beim Kommunalkino, zuständig für Strategie und Programm."],
+  ["hb-c46","Johanna Melinkat","Geschäftsleitung","Teilt sich die Geschäftsleitung mit Holger Tepe, unter anderem zuständig für Finanzen."]
 ].map(([h,name,rolle,bio,foto,credit,fotoseite])=>({haus:h,name,rolle,bio,foto,credit,fotoseite}));
 
 // Personen, für die ein Foto im deutschen Wikipedia-Artikel gesucht wird.
@@ -700,7 +746,7 @@ holeJson("heute.json").then(async d=>{
   if(d.datum===heuteISO() || d.datum===gestern){ VORTAG = d.datum!==heuteISO(); HEUTE = d.haeuser; render(); }
 });
 
-const STAEDTE = {berlin:"Berlins", hamburg:"Hamburgs", muenchen:"Münchens", wien:"Wiens", frankfurt:"Frankfurts"};
+const STAEDTE = {berlin:"Berlins", hamburg:"Hamburgs", muenchen:"Münchens", wien:"Wiens", frankfurt:"Frankfurts", bremen:"Bremens"};
 const imOrt = h => h.stadt===state.stadt;
 // Diese Häuser stehen in ihrer Liste ganz oben (Reihenfolge = Rang), alle anderen behalten ihre Reihenfolge
 const NACH_OBEN = ["ko","b-hkw","b-exil","b-fut","b-mfn","b-gb","bf"];
