@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-30",
- "stand": "2026-12-30T02:52+01:00",
+ "stand": "2026-12-30T03:14+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -121,14 +121,14 @@
   },
   "sh": {
    "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
-    "https://www.schaubuehne.de/de/spielplan/ -> 404",
-    "https://www.schaubuehne.de/spielplan -> 404",
-    "https://www.schaubuehne.de/de/spielplan -> 404",
-    "https://www.schaubuehne.de/programm -> 404",
-    "https://www.schaubuehne.de/de/programm -> 404",
-    "https://www.schaubuehne.de/kalender -> 404"
+    "https://www.schaubuehne.de/de/spielplan/ -> ConnectTimeout",
+    "https://www.schaubuehne.de/spielplan -> ConnectTimeout",
+    "https://www.schaubuehne.de/de/spielplan -> ConnectTimeout",
+    "https://www.schaubuehne.de/programm -> ConnectTimeout",
+    "https://www.schaubuehne.de/de/programm -> ConnectTimeout",
+    "https://www.schaubuehne.de/kalender -> ConnectTimeout"
    ]
   },
   "hau": {
@@ -421,7 +421,7 @@
     {
      "zeit": "18:00",
      "titel": "Wir sind noch einmal davongekommen",
-     "url": "https://www.burgtheater.at/index.php/veranstaltungen/wir-sind-noch-einmal-davongekommen/2026-12-30"
+     "url": "https://www.burgtheater.at/veranstaltungen/wir-sind-noch-einmal-davongekommen/2026-12-30"
     },
     {
      "zeit": "19:30",
@@ -1685,7 +1685,8 @@
     "https://antike-am-koenigsplatz.mwn.de/ -> ConnectionError",
     "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> 404",
     "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 404",
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> ConnectionError",
+    "https://www.antike-am-koenigsplatz.mwn.de/en/exhibitions -> ConnectionError",
     "https://www.antike-am-koenigsplatz.mwn.de/programm -> 404"
    ]
   },
