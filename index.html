@@ -250,6 +250,10 @@ const HAEUSER = [
   ,{stadt:"bremen",id:"hb-cio",bereich:"kino",name:"Cinema im Ostertor",zusatz:"Bremer Filmkunsttheater",sparte:"Kino",bezirk:"Östliche Vorstadt",c:[8.821,53.0725],web:"bremerfilmkunsttheater.de"}
   ,{stadt:"bremen",id:"hb-c46",bereich:"kino",name:"City 46",zusatz:"Kommunalkino",sparte:"Kino",bezirk:"Findorff",c:[8.807,53.086],web:"city46.de"}
   ,{stadt:"bremen",id:"hb-mix",bereich:"kultur",name:"Mix",zusatz:"Programmzeitschrift, geschlossen seit 2025",sparte:"Magazin",bezirk:"Bremen",c:null,web:""}
+  ,{stadt:"bremen",id:"hb-wgk",bereich:"museen",name:"Große Kunstschau",zusatz:"Worpsweder Museumsverbund",sparte:"Museum",bezirk:"Worpswede",c:[8.9283,53.2227],web:"worpswede-museen.de"}
+  ,{stadt:"bremen",id:"hb-wbh",bereich:"museen",name:"Barkenhoff",zusatz:"Heinrich-Vogeler-Museum",sparte:"Museum",bezirk:"Worpswede",c:[8.9208,53.2263],web:"worpswede-museen.de"}
+  ,{stadt:"bremen",id:"hb-whs",bereich:"museen",name:"Haus im Schluh",zusatz:"Heinrich-Vogeler-Sammlung",sparte:"Museum",bezirk:"Worpswede",c:[8.9175,53.2245],web:"worpswede-museen.de"}
+  ,{stadt:"bremen",id:"hb-wkh",bereich:"museen",name:"Worpsweder Kunsthalle",zusatz:"Worpsweder Museumsverbund",sparte:"Museum",bezirk:"Worpswede",c:[8.9262,53.2232],web:"worpswede-museen.de"}
 ];
 const haus = id => HAEUSER.find(h=>h.id===id);
 const intendanz = [
@@ -439,7 +443,14 @@ const intendanz = [
   ["hb-c46","Holger Tepe","Geschäftsleitung","Seit 2019 beim Kommunalkino, zuständig für Strategie und Programm."],
   ["hb-c46","Johanna Melinkat","Geschäftsleitung","Teilt sich die Geschäftsleitung mit Holger Tepe, unter anderem zuständig für Finanzen."]
   ,["hb-mix","Torsten Höner","Geschäftsführer","Verleger und Geschäftsführer des Mix, das Ende 2025 eingestellt wurde.","-"],
-  ["hb-mix","Stefan Groetzsch","Freier Handelsvertreter","Warb als externer, freier Handelsvertreter Anzeigenkunden für das Mix.","fotos/stefan-groetzsch.jpg","Klaus J. Buß"]
+  ["hb-mix","Stefan Groetzsch","Freier Handelsvertreter","Warb als externer, freier Handelsvertreter Anzeigenkunden für das Mix.","fotos/stefan-groetzsch.jpg","Klaus J. Buß"],
+  ["hb-wgk","Stefan Borchardt","Künstlerische Leitung","Seit 2026 künstlerischer Leiter der Großen Kunstschau."],
+  ["hb-wgk","Katrin Schwerdtfeger","Geschäftsführerin","Geschäftsführerin und Vorstand der Großen Kunstschau, zugleich Verwaltungsleiterin am Barkenhoff."],
+  ["hb-wbh","Beate C. Arnold","Wissenschaftliche Leiterin","Wissenschaftliche Leiterin und Vorstand des Barkenhoffs."],
+  ["hb-wbh","Katrin Schwerdtfeger","Verwaltungsleiterin","Verwaltungsleiterin und Vorstand des Barkenhoffs."],
+  ["hb-whs","Berit Müller","Künstlerische Leitung","Leitet das Haus im Schluh; Urenkelin von Martha und Heinrich Vogeler."],
+  ["hb-wkh","Cornelia Hagenah","Künstlerische Leitung","Künstlerische Leiterin der Worpsweder Kunsthalle."],
+  ["hb-wkh","Christoph Bayer","Geschäftsführung","Geschäftsführer und Vorstand der Worpsweder Kunsthalle."]
 ].map(([h,name,rolle,bio,foto,credit,fotoseite])=>({haus:h,name,rolle,bio,foto,credit,fotoseite}));
 
 // Personen, für die ein Foto im deutschen Wikipedia-Artikel gesucht wird.
