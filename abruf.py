@@ -221,6 +221,7 @@ MUSEEN = {
     "hb-wb": ("weserburg.de", []),
     "hb-pmb": ("museen-boettcherstrasse.de", []),
     "hb-gmh": ("marcks.de", []),
+    "hb-wpw": ("worpswede-museen.de", ["https://www.worpswede-museen.de/"]),
 }
 
 # Seiten, die mehrere Häuser zeigen: nur Ausstellungen dieser Orte bzw. Adressen behalten
