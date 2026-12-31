@@ -1,6 +1,6 @@
 {
  "datum": "2026-12-31",
- "stand": "2026-12-31T02:42+01:00",
+ "stand": "2026-12-31T03:07+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -78,7 +78,7 @@
     {
      "zeit": "19:00",
      "titel": "CURSED – a preinvented world.",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/fraeulein-else/20261231-1900/"
+     "url": "https://www.volksbuehne-berlin.de/produktionen/cursed-a-preinvented-world/20261231-1900/"
     },
     {
      "zeit": "19:00",
@@ -181,12 +181,12 @@
    "status": "fehler",
    "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
+    "https://www.berliner-philharmoniker.de/konzerte/kalender/ -> 403",
     "https://www.berliner-philharmoniker.de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/programm -> 403",
     "https://www.berliner-philharmoniker.de/de/programm -> 403",
-    "https://www.berliner-philharmoniker.de/kalender -> 403",
-    "https://www.berliner-philharmoniker.de/de/kalender -> 403"
+    "https://www.berliner-philharmoniker.de/kalender -> 403"
    ]
   },
   "kh": {
@@ -2351,7 +2351,7 @@
   "w-wmw": {
    "status": "keine",
    "ausstellungen": [],
-   "quelle": "https://www.weltmuseumwien.at/ausstellungen",
+   "quelle": "https://www.weltmuseumwien.at/en/exhibitions",
    "format": "html-zeitraum"
   },
   "f-st": {
