@@ -1,17 +1,17 @@
 {
- "datum": "2026-12-30",
- "stand": "2026-12-30T08:46+01:00",
+ "datum": "2026-12-31",
+ "stand": "2026-12-31T02:42+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "00:00",
-     "titel": "Vor-Führung",
-     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/vor-fuehrung.22834/?spielzeit=2026-2027#event-179797"
+     "zeit": "17:00",
+     "titel": "Konzert zum Jahreswechsel",
+     "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/konzert-zum-jahreswechsel.27775/#event-154713"
     }
    ],
-   "quelle": "https://www.staatsoper-berlin.de/de/",
+   "quelle": "https://www.staatsoper-berlin.de/de/spielplan/",
    "format": "html-time"
   },
   "do": {
@@ -30,9 +30,9 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Bretter, die die Welt be­deuten",
-     "url": "https://www.komische-oper-berlin.de/spielplan/kalender/bretter-die-die-welt-bedeuten/1388/"
+     "zeit": "18:00",
+     "titel": "Or­pheus in der Un­ter­welt",
+     "url": "https://www.komische-oper-berlin.de/spielplan/kalender/orpheus-in-der-unterwelt/1308/"
     }
    ],
    "quelle": "https://www.komische-oper-berlin.de/spielplan/",
@@ -49,18 +49,13 @@
    "vorstellungen": [
     {
      "zeit": "19:00",
-     "titel": "Deutscher Herbst",
-     "url": "https://www.deutschestheater.de/programm/produktionen/deutscher-herbst"
+     "titel": "Das Dinner",
+     "url": "https://www.deutschestheater.de/programm/produktionen/das-dinner"
     },
     {
-     "zeit": "20:00",
+     "zeit": "19:30",
      "titel": "Der Gesang des Pottwals",
      "url": "https://www.deutschestheater.de/programm/produktionen/der-gesang-des-pottwals"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "fünf minuten stille",
-     "url": "https://www.deutschestheater.de/programm/produktionen/debuet-in-der-box-fuenf-minuten-stille"
     }
    ],
    "quelle": "https://www.deutschestheater.de/programm/spielplan",
@@ -70,8 +65,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Die Dreigroschenoper",
-     "url": "https://www.berliner-ensemble.de/inszenierung/die-dreigroschenoper"
+     "titel": "Biedermann und die Brandstifter",
+     "url": "https://www.berliner-ensemble.de/inszenierung/biedermann-und-die-brandstifter"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -81,41 +76,27 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "16:30",
+     "zeit": "19:00",
      "titel": "CURSED – a preinvented world.",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/cursed-a-preinvented-world/20261230-1900/"
+     "url": "https://www.volksbuehne-berlin.de/produktionen/fraeulein-else/20261231-1900/"
     },
     {
-     "zeit": "20:00",
-     "titel": "Poetry Slam Best of 26",
-     "url": "https://www.volksbuehne-berlin.de/produktionen/best-of-poetry-slam/20261230-2000/"
+     "zeit": "19:00",
+     "titel": "Große Bühne Fräulein Else Frei nach Arthur Schnitzler Leonie Böhm, Julia Riedler mit engl. ÜT",
+     "url": "https://www.volksbuehne-berlin.de/produktionen/fraeulein-else/20261231-1900/"
+    },
+    {
+     "zeit": "23:00",
+     "titel": "CURSED New Year: A Psychic Liberation",
+     "url": "https://www.volksbuehne-berlin.de/produktionen/cursed-new-year-a-psychic-liberation/20261231-2300/"
     }
    ],
    "quelle": "https://www.volksbuehne-berlin.de/",
    "format": "html-time"
   },
   "mg": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "13:00",
-     "titel": "UNSPEAKABLE Sittenausstellung",
-     "ort": "Kronprinzenpalais",
-     "url": "https://www.gorki.de/de/unspeakable-sittenausstellung"
-    },
-    {
-     "zeit": "13:00",
-     "titel": "Vielleicht gibt es einen Zauberbann, der mich in Mexiko festhält",
-     "ort": "Galerie",
-     "url": "https://www.gorki.de/de/vielleicht-gibt-es-einen-zauberbann-der-mich-in-mexiko-festhaelt"
-    },
-    {
-     "zeit": "19:30",
-     "titel": "Das Hörrohr",
-     "ort": "Bühne",
-     "url": "https://www.gorki.de/de/das-hoerrohr"
-    }
-   ],
+   "status": "keine",
+   "vorstellungen": [],
    "quelle": "https://www.gorki.de/de/spielplan",
    "format": "json-ld"
   },
@@ -149,12 +130,12 @@
     {
      "zeit": "15:30",
      "titel": "BLINDED by DELIGHT",
-     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7275"
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7041"
     },
     {
      "zeit": "15:30",
      "titel": "The Future Was GLAMOUROUS",
-     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7847"
+     "url": "https://fsp-webshop.comfortticket.de/de/veranstaltung/8a5109a1-dce3-41f0-947e-be3f942ef133/7848"
     }
    ],
    "quelle": "https://www.palast.berlin/",
@@ -165,8 +146,8 @@
    "vorstellungen": [
     {
      "zeit": "16:00",
-     "titel": "Pinocchio(6+)",
-     "url": "https://www.parkaue.de/spielplan/spielplan/pinocchio/1871/"
+     "titel": "Der satan­archäo­lü­gen­ialko­höllische Wunschpunsch(7+)",
+     "url": "https://www.parkaue.de/spielplan/spielplan/der-wunschpunsch/1870/"
     }
    ],
    "quelle": "https://www.parkaue.de/spielplan/",
@@ -178,7 +159,7 @@
     {
      "zeit": "16:00",
      "titel": "Die Millibillies - Ein fabelhaftes Konzert",
-     "url": "https://www.grips-theater.de/de/spielplan/die-millibillies-ein-fabelhaftes-konzert/3278"
+     "url": "https://www.grips-theater.de/de/spielplan/die-millibillies-ein-fabelhaftes-konzert/3279"
     }
    ],
    "quelle": "https://www.grips-theater.de/de/spielplan",
@@ -212,12 +193,17 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "Synergia Piano Trio",
-     "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-delyana-lazarova/13326"
+     "zeit": "15:30",
+     "titel": "Konzert zum Jahreswechsel",
+     "url": "https://www.konzerthaus.de/de/programm/rundfunk-sinfonieorchester-berlin-delyana-lazarova/13327"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "Konzert zum Jahreswechsel",
+     "url": "https://www.konzerthaus.de/de/programm/konzert-zum-jahreswechsel/12550"
     }
    ],
-   "quelle": "https://www.konzerthaus.de/de/programm/30-12-2026",
+   "quelle": "https://www.konzerthaus.de/de/programm/31-12-2026",
    "format": "html-time"
   },
   "pbs": {
@@ -236,16 +222,22 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:55",
-     "titel": "SCHALLBRÜCKEN – mit Sternenhimmel- projektion",
-     "ort": "Zeiss-Großplanetarium Berlin",
-     "url": "https://www.roc-berlin.de/konzerte/schallbruecken-mit-sternenhimmelprojektion/concert/229164/"
+     "zeit": "16:00",
+     "titel": "Silvester- und Neujahr mit Circus-Theater Roncalli",
+     "ort": "Tempodrom",
+     "url": "https://www.roc-berlin.de/konzerte/silvester-und-neujahr-mit-circus-theater-roncalli/concert/227185/"
     },
     {
-     "zeit": "21:00",
+     "zeit": "16:30",
      "titel": "Silvesterkonzert",
      "ort": "Konzerthaus Berlin",
-     "url": "https://www.roc-berlin.de/konzerte/silvesterkonzert-4/concert/227181/"
+     "url": "https://www.roc-berlin.de/konzerte/silvesterkonzert-4/concert/227187/"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Silvester- und Neujahr mit Circus-Theater Roncalli",
+     "ort": "Tempodrom",
+     "url": "https://www.roc-berlin.de/konzerte/silvester-und-neujahr-mit-circus-theater-roncalli/concert/227191/"
     }
    ],
    "quelle": "https://www.roc-berlin.de/kalender/",
@@ -255,9 +247,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "18:00",
-     "titel": "Das Bildnis des Dorian Gray",
-     "url": "https://schauspielhaus.de/stuecke/das-bildnis-des-dorian-gray"
+     "zeit": "16:00",
+     "titel": "A Perfect Sky",
+     "url": "https://schauspielhaus.de/stuecke/perfect-sky"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "A Perfect Sky",
+     "url": "https://schauspielhaus.de/stuecke/perfect-sky"
     }
    ],
    "quelle": "https://schauspielhaus.de/spielplan",
@@ -267,8 +264,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "The Embassy",
-     "url": "https://www.thalia-theater.de/de/stuecke/the-embassy/269"
+     "titel": "Thalia Vista Social Club",
+     "url": "https://www.thalia-theater.de/de/stuecke/thalia-vista-social-club/184"
     }
    ],
    "quelle": "https://www.thalia-theater.de/de/termine",
@@ -283,7 +280,7 @@
      "url": "https://kampnagel.de/produktionen/kandthecity-signa-ich-lüge-um-zu-weinen"
     },
     {
-     "zeit": "18:30",
+     "zeit": "19:30",
      "titel": "STOMP: Die internationale Theatersensation kehrt zurück!",
      "url": "https://kampnagel.de/produktionen/stomp-2"
     }
@@ -295,8 +292,13 @@
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "11:00",
+     "titel": "Silvester­\\;konzert",
+     "ort": "Elbphilharmonie, Großer Saal"
+    },
+    {
      "zeit": "19:00",
-     "titel": "La bohème",
+     "titel": "Il barbiere di Siviglia",
      "ort": "Staatsoper, Großes Haus"
     }
    ],
@@ -307,9 +309,34 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
+     "zeit": "10:15",
+     "titel": "Stefan Bonev / Klavierabend",
+     "url": "https://www.elbphilharmonie.de/de/programm/stefan-bonev-klavierabend/29298"
+    },
+    {
+     "zeit": "11:00",
+     "titel": "Philharmonisches Staatsorchester Hamburg / Omer Meir Wellber",
+     "url": "https://www.elbphilharmonie.de/de/programm/philharmonisches-staatsorchester-hamburg-omer-meir-wellber/27808"
+    },
+    {
+     "zeit": "16:00",
+     "titel": "Symphoniker Hamburg / Alexander Briger",
+     "url": "https://www.elbphilharmonie.de/de/programm/symphoniker-hamburg-alexander-briger/28074"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "NDR Elbphilharmonie Orchester / Josef Špaček / Petr Popelka",
+     "url": "https://www.elbphilharmonie.de/de/programm/ndr-elbphilharmonie-orchester-josef-spacek-petr-popelka/28387"
+    },
+    {
+     "zeit": "18:00",
      "titel": "Neue Philharmonie Hamburg",
-     "url": "https://www.elbphilharmonie.de/de/programm/neue-philharmonie-hamburg/29102"
+     "url": "https://www.elbphilharmonie.de/de/programm/neue-philharmonie-hamburg/29101"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "KlassikPhilharmonie Hamburg",
+     "url": "https://www.elbphilharmonie.de/de/programm/klassikphilharmonie-hamburg/27749"
     }
    ],
    "quelle": "https://www.elbphilharmonie.de/de/programm/",
@@ -332,13 +359,13 @@
    "vorstellungen": [
     {
      "zeit": "19:00",
-     "titel": "Faust I",
-     "url": "https://www.residenztheater.de/stuecke/detail/faust"
+     "titel": "Die Dreigroschenoper",
+     "url": "https://www.residenztheater.de/stuecke/detail/die-dreigroschenoper"
     },
     {
-     "zeit": "20:00",
-     "titel": "Ein sanfter Tod",
-     "url": "https://www.residenztheater.de/stuecke/detail/ein-sanfter-tod"
+     "zeit": "19:00",
+     "titel": "Reigen. Variationen",
+     "url": "https://www.residenztheater.de/stuecke/detail/reigen-variationen"
     }
    ],
    "quelle": "https://www.residenztheater.de/spielplan",
@@ -348,8 +375,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Mephisto"
+     "zeit": "16:00",
+     "titel": "Meister und Margarita"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Love me tender"
     }
    ],
    "quelle": "https://www.muenchner-kammerspiele.de/de/programm/",
@@ -359,17 +390,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "Catarina oder Von der Schönheit, Faschisten zu töten",
-     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/catarina-oder-von-der-schoenheit-faschisten-zu-toeten"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Die Räuber – Erstes internationales Schlachthoftheater",
-     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/die-raeuber-erstes-internationales-schlachthoftheater"
+     "zeit": "18:00",
+     "titel": "DIE GEIERWALLY",
+     "url": "https://www.muenchner-volkstheater.de/programm/schauspiel/die-geierwally"
     }
    ],
-   "quelle": "https://www.muenchner-volkstheater.de/programm/spielplan",
+   "quelle": "https://www.muenchner-volkstheater.de/",
    "format": "html-datum"
   },
   "m-bso": {
@@ -385,23 +411,23 @@
    ]
   },
   "m-gp": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "19:30",
-     "titel": "News",
-     "url": "https://www.gaertnerplatztheater.de/de/start/index.html#belowHeader"
-    }
-   ],
-   "quelle": "https://www.gaertnerplatztheater.de/de/start/index.html",
-   "format": "html-datum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://www.gaertnerplatztheater.de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/spielplan -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/programm -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/kalender -> ConnectTimeout",
+    "https://www.gaertnerplatztheater.de/de/kalender -> ConnectTimeout"
+   ]
   },
   "m-mph": {
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:30",
-     "titel": "Maxime Pascal",
+     "zeit": "17:00",
+     "titel": "Silvesterkonzert",
      "url": "https://www.mphil.de/ueber-uns/musikerinnen-und-musiker/details/maxime-pascal"
     }
    ],
@@ -425,28 +451,29 @@
    "vorstellungen": [
     {
      "zeit": "18:00",
-     "titel": "Wir sind noch einmal davongekommen",
-     "url": "https://www.burgtheater.at/index.php/veranstaltungen/wir-sind-noch-einmal-davongekommen/2026-12-30"
+     "titel": "Ungeduld des Herzens",
+     "url": "https://www.burgtheater.at/veranstaltungen/ungeduld-des-herzens/2026-12-31"
     },
     {
-     "zeit": "19:30",
-     "titel": "Der irrende Planet",
-     "url": "https://www.burgtheater.at/veranstaltungen/der-irrende-planet/2026-12-30"
+     "zeit": "18:00",
+     "titel": "Hotel Savoy",
+     "url": "https://www.burgtheater.at/veranstaltungen/hotel-savoy/2026-12-31"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
    "format": "html-time"
   },
   "w-vt": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.volkstheater.at/programm -> 404",
-    "https://www.volkstheater.at/de/programm -> 404",
-    "https://www.volkstheater.at/kalender -> 404",
-    "https://www.volkstheater.at/de/kalender -> 404",
-    "https://www.volkstheater.at/termine -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "19:00",
+     "titel": "NA GUT, DANN ACTION!",
+     "url": "https://www.volkstheater.at/spielstaetten/volkstheater"
+    }
+   ],
+   "quelle": "https://www.volkstheater.at/spielplan/",
+   "format": "html-datum"
   },
   "w-jos": {
    "status": "fehler",
@@ -464,9 +491,9 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Schwanen­see",
-     "url": "https://www.wiener-staatsoper.at/kalender/detail/schwanensee/2026-12-30/"
+     "zeit": "18:00",
+     "titel": "Die Fleder­maus",
+     "url": "https://www.wiener-staatsoper.at/kalender/detail/die-fledermaus/2026-12-31/"
     }
    ],
    "quelle": "https://www.wiener-staatsoper.at/kalender/2026/dezember/",
@@ -476,9 +503,14 @@
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "13:30",
+     "titel": "Die Fledermaus",
+     "url": "https://www.volksoper.at/produktion/die-fledermaus-1990.1010175839.de.html"
+    },
+    {
      "zeit": "19:00",
-     "titel": "Chicago",
-     "url": "https://www.volksoper.at/produktion/chicago-2025.1013456162.de.html"
+     "titel": "Die Fledermaus",
+     "url": "https://www.volksoper.at/produktion/die-fledermaus-1990.1010175737.de.html"
     }
    ],
    "quelle": "https://www.volksoper.at/spielplan",
@@ -499,19 +531,34 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "15:30",
-     "titel": "Nikolaus Habjan & Friends",
-     "url": "https://konzerthaus.at/de/programm-und-karten/nikolaus-habjan-friends/63929"
+     "zeit": "13:00",
+     "titel": "Wiener Konzerthaus Backstage",
+     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-konzerthaus-backstage/64453"
+    },
+    {
+     "zeit": "14:00",
+     "titel": "Wiener Konzerthaus Backstage",
+     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-konzerthaus-backstage/64454"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Omar Sarsam",
+     "url": "https://konzerthaus.at/de/programm-und-karten/omar-sarsam/63669"
     },
     {
      "zeit": "19:00",
      "titel": "Wiener Symphoniker / Honeck",
-     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-symphoniker-honeck/63701#important-info"
+     "url": "https://konzerthaus.at/de/programm-und-karten/wiener-symphoniker-honeck/63702#important-info"
     },
     {
      "zeit": "21:00",
-     "titel": "Frau Thomas & Herr Martin",
-     "url": "https://konzerthaus.at/de/programm-und-karten/frau-thomas-herr-martin/64073"
+     "titel": "Omar Sarsam",
+     "url": "https://konzerthaus.at/de/programm-und-karten/omar-sarsam/63671"
+    },
+    {
+     "zeit": "22:30",
+     "titel": "Thomas Quasthoff singt Frank Sinatra",
+     "url": "https://konzerthaus.at/de/programm-und-karten/thomas-quasthoff-singt-frank-sinatra/63975"
     }
    ],
    "quelle": "https://konzerthaus.at/de/programm-und-karten",
@@ -534,7 +581,7 @@
     {
      "zeit": "19:00",
      "titel": "Beethoven 9. Symphonie mit Manfred Honeck",
-     "url": "https://www.wienersymphoniker.at/konzert/beethoven-9-symphonie-mit-manfred-honeck-30-12-2026"
+     "url": "https://www.wienersymphoniker.at/konzert/beethoven-9-symphonie-mit-manfred-honeck-31-12-2026"
     }
    ],
    "quelle": "https://www.wienersymphoniker.at/kalender",
@@ -544,9 +591,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "Der Abend vor dem Danach (UA)",
-     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/der-abend-vor-dem-danach-ua/3297/"
+     "zeit": "18:00",
+     "titel": "Der aufhaltsame Aufstieg des Arturo Ui",
+     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/der-aufhaltsame-aufstieg-des-arturo-ui/3294/"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Heute leider Konzert!",
+     "url": "https://www.schauspielfrankfurt.de/spielplan/kalender/heute-leider-konzert/3306/"
     }
    ],
    "quelle": "https://www.schauspielfrankfurt.de/spielplan",
@@ -592,25 +644,29 @@
    "status": "ok",
    "vorstellungen": [
     {
+     "zeit": "14:30",
+     "titel": "Romeo & Julia – Liebe ist alles",
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18800"
+    },
+    {
      "zeit": "19:30",
      "titel": "Romeo & Julia – Liebe ist alles",
-     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18799"
+     "url": "https://www.alteoper.de/de/programm/romeo-julia-liebe-ist-alles/18801"
     }
    ],
    "quelle": "https://www.alteoper.de/de/programm",
    "format": "html-datum"
   },
   "f-hr": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.hr-sinfonieorchester.de/spielplan -> 404",
-    "https://www.hr-sinfonieorchester.de/de/spielplan -> 404",
-    "https://www.hr-sinfonieorchester.de/programm -> 404",
-    "https://www.hr-sinfonieorchester.de/de/programm -> 404",
-    "https://www.hr-sinfonieorchester.de/kalender -> 404",
-    "https://www.hr-sinfonieorchester.de/de/kalender -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "17:00",
+     "titel": "Sendung"
+    }
+   ],
+   "quelle": "https://www.hr-sinfonieorchester.de/index.html",
+   "format": "html-time"
   },
   "b-bab": {
    "status": "fehler",
@@ -625,16 +681,16 @@
    ]
   },
   "b-ars": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "20:00",
-     "titel": "Some Like It Hot",
-     "url": "https://www.arsenal-berlin.de/kino/filmvorfuehrung/some-like-it-hot-6144/                "
-    }
-   ],
-   "quelle": "https://www.arsenal-berlin.de/",
-   "format": "html-time"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.arsenal-berlin.de/spielplan -> 404",
+    "https://www.arsenal-berlin.de/de/spielplan -> 404",
+    "https://www.arsenal-berlin.de/programm -> 404",
+    "https://www.arsenal-berlin.de/de/programm -> 404",
+    "https://www.arsenal-berlin.de/de/kalender -> 404",
+    "https://www.arsenal-berlin.de/termine -> 404"
+   ]
   },
   "b-mov": {
    "status": "fehler",
@@ -652,8 +708,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "National Theatre Live: Fleabag",
+     "zeit": "16:45",
+     "titel": "Silvester-Previews",
      "url": "https://www.yorck.de/kinos/international"
     }
    ],
@@ -661,16 +717,16 @@
    "format": "json-eingebettet"
   },
   "b-dlx": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.yorck.de/spielplan -> 404",
-    "https://www.yorck.de/de/spielplan -> 404",
-    "https://www.yorck.de/programm -> 404",
-    "https://www.yorck.de/de/programm -> 404",
-    "https://www.yorck.de/kalender -> 404",
-    "https://www.yorck.de/de/kalender -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "16:45",
+     "titel": "Silvester-Previews",
+     "url": "https://www.yorck.de/kinos/delphi-lux"
+    }
+   ],
+   "quelle": "https://www.yorck.de/kinos/delphi-lux",
+   "format": "json-eingebettet"
   },
   "b-fsk": {
    "status": "fehler",
@@ -688,12 +744,8 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:45",
-     "titel": "Florentina Holzinger:"
-    },
-    {
-     "titel": "Animationsfilm für die ganze Familie",
-     "url": "https://lichtblick-kino.org/papayas-grosse-reise/"
+     "titel": "Berlin – Filme der Stadt",
+     "url": "https://lichtblick-kino.org/berlin-prenzlauer-berg-begegnungen-zwischen-dem-1-mai-und-dem-1-juli-1990/"
     }
    ],
    "quelle": "https://lichtblick-kino.org/",
@@ -765,38 +817,47 @@
    ]
   },
   "m-wk": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.werkstattkino.de/spielplan -> 404",
-    "https://www.werkstattkino.de/de/spielplan -> 404",
-    "https://www.werkstattkino.de/kalender -> 404",
-    "https://www.werkstattkino.de/de/kalender -> 404",
-    "https://www.werkstattkino.de/termine -> 404",
-    "https://www.werkstattkino.de/konzerte -> 404"
-   ]
-  },
-  "m-tf": {
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Down and out in Paris"
+     "titel": "Werkstattkino",
+     "url": "https://werkstattkino.de/"
     }
    ],
-   "quelle": "https://theatiner-film.de/",
+   "quelle": "https://werkstattkino.de/",
    "format": "html-datum"
   },
-  "m-ck": {
+  "m-tf": {
    "status": "fehler",
    "grund": "geladen, aber keine Termindaten erkannt",
    "versuche": [
-    "https://www.city-kinos.de/spielplan -> 404",
-    "https://www.city-kinos.de/de/spielplan -> 404",
-    "https://www.city-kinos.de/programm -> 404",
-    "https://www.city-kinos.de/de/programm -> 404",
-    "https://www.city-kinos.de/kalender -> 404",
-    "https://www.city-kinos.de/de/kalender -> 404"
+    "https://www.theatiner-film.de/spielplan -> 404",
+    "https://www.theatiner-film.de/de/spielplan -> 404",
+    "https://www.theatiner-film.de/programm -> 404",
+    "https://www.theatiner-film.de/de/programm -> 404",
+    "https://www.theatiner-film.de/kalender -> 404",
+    "https://www.theatiner-film.de/de/kalender -> 404"
    ]
+  },
+  "m-ck": {
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "zeit": "22:00",
+     "titel": "in the mood München",
+     "url": "https://www.city-kinos.de/"
+    },
+    {
+     "titel": "Coward",
+     "url": "https://www.city-kinos.de/"
+    },
+    {
+     "titel": "Eurotrash",
+     "url": "https://www.city-kinos.de/"
+    }
+   ],
+   "quelle": "https://www.city-kinos.de/",
+   "format": "json-eingebettet"
   },
   "m-lk": {
    "status": "fehler",
@@ -811,19 +872,8 @@
    ]
   },
   "w-fm": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "18:00",
-     "titel": "A Night in Casablanca | Marx Brothers Forever",
-     "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Phaidros | Durch die Nacht",
-     "ort": "Filmmuseum - Augustinerstraße 1, 1010 Wien (im Gebäude der Albertina)"
-    }
-   ],
+   "status": "keine",
+   "vorstellungen": [],
    "quelle": "https://www.filmmuseum.at/kinoprogramm/spielplan",
    "format": "ical"
   },
@@ -831,7 +881,12 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "titel": "Mittwoch 30.12.",
+     "zeit": "19:00",
+     "titel": "»Ein humanistisches, hoffnungsvolles Lehrstück für Herz und Hirn.«",
+     "url": "https://www.filmcasino.at/film/all-of-a-sudden/"
+    },
+    {
+     "titel": "Donnerstag 31.12.",
      "url": "https://www.filmcasino.at/programm/?show=films&do=1"
     }
    ],
@@ -842,84 +897,107 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "15:15",
-     "titel": "Biermann Jens Meurer",
-     "url": "https://www.votivkino.at/film/biermann/"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Minotaurus Andreï Zviaguintsev",
-     "url": "https://www.votivkino.at/film/minotaurus/"
-    },
-    {
-     "zeit": "16:00",
-     "titel": "Der Zauberer von Oz Victor Fleming",
+     "zeit": "16:45",
+     "titel": "Pippi Langstrumpf Olle Hellbom",
      "url": "https://www.votivkino.at/specials/kinderkino/#Programm"
     },
     {
-     "zeit": "16:15",
-     "titel": "Parallele Leben Asghar Farhadi",
-     "url": "https://www.votivkino.at/film/parallele-leben/"
-    },
-    {
-     "zeit": "16:30",
-     "titel": "You can see everything Nathan Fielder, Lance Oppenheim",
-     "url": "https://www.votivkino.at/film/you-can-see-everything/"
-    },
-    {
-     "zeit": "17:45",
-     "titel": "Rose Markus Schleinzer",
-     "url": "https://www.votivkino.at/film/rose/"
-    },
-    {
-     "zeit": "18:00",
+     "zeit": "17:15",
      "titel": "Heimsuchung Volker Schlöndorff",
      "url": "https://www.votivkino.at/film/heimsuchung-eine-jahrhundertgeschichte/"
     },
     {
-     "zeit": "18:30",
-     "titel": "Nur geträumt Eric Toledano, Olivier Nakache",
-     "url": "https://www.votivkino.at/film/nur-getraeumt/"
+     "zeit": "17:30",
+     "titel": "Ach, diese Lücke, diese entsetzliche Lücke Simon Verhoeven",
+     "url": "https://www.votivkino.at/specials/best-of/#Programm"
     },
     {
-     "zeit": "19:15",
-     "titel": "Kochschule Schwarz Dani Levy",
-     "url": "https://www.votivkino.at/film/kochschule-schwarz/"
-    },
-    {
-     "zeit": "19:45",
-     "titel": "Comédie française Martin Darondeau, Bertrand Usclat",
-     "url": "https://www.votivkino.at/film/comedie-francaise/"
-    },
-    {
-     "zeit": "20:00",
+     "zeit": "17:45",
      "titel": "Eurotrash Frauke Finsterwalder",
      "url": "https://www.votivkino.at/film/eurotrash/"
     },
     {
-     "zeit": "20:30",
-     "titel": "La Bola Negra Javier Calvo, Javier Ambrossi",
-     "url": "https://www.votivkino.at/film/la-bola-negra/"
+     "zeit": "18:15",
+     "titel": "Kochschule Schwarz Dani Levy",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
     },
     {
-     "zeit": "21:00",
+     "zeit": "18:45",
+     "titel": "Comédie française Martin Darondeau, Bertrand Usclat",
+     "url": "https://www.votivkino.at/film/comedie-francaise/"
+    },
+    {
+     "zeit": "19:45",
+     "titel": "The great Gatsby",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "zeit": "19:45",
+     "titel": "Donnerstag, 31. Dezember",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Paper Tiger James Gray",
+     "url": "https://www.votivkino.at/specials/vorpremiere/#Programm"
+    },
+    {
+     "zeit": "20:00",
+     "titel": "Jimpa Sophie Hyde",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "zeit": "20:30",
+     "titel": "Wild Horse Nine Martin McDonagh",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "zeit": "20:30",
      "titel": "Coward Lukas Dhont",
      "url": "https://www.votivkino.at/film/coward/"
     },
     {
-     "zeit": "21:30",
-     "titel": "Broken English: Marianne Faithfull Jane Pollard, Iain Forsyth",
-     "url": "https://www.votivkino.at/film/broken-english-marianne-faithfull/"
+     "zeit": "22:15",
+     "titel": "Artificial Luca Guadagnino",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
     },
     {
-     "zeit": "21:30",
-     "titel": "Lieblingsmenschen Helena Hufnagel",
-     "url": "https://www.votivkino.at/film/lieblingsmenschen/"
+     "zeit": "22:30",
+     "titel": "Teenage Sex and Death at Camp Miasma Jane Schoenbrun",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
     },
     {
-     "zeit": "22:00",
-     "titel": "Exit 8 Genki Kawamura",
-     "url": "https://www.votivkino.at/specials/best-of/#Programm"
+     "zeit": "22:45",
+     "titel": "Kochschule Schwarz Dani Levy",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "zeit": "23:00",
+     "titel": "Verdächtig nette Nachbarn Rémi Bezançon",
+     "url": "https://www.votivkino.at/specials/vorpremiere/#Programm"
+    },
+    {
+     "zeit": "23:00",
+     "titel": "Jim Queen Marco Nguyen, Nicolas Athane",
+     "url": "https://www.votivkino.at/specials/silvester/#Programm"
+    },
+    {
+     "titel": "Coward Lukas Dhont",
+     "url": "https://youtube-nocookie.com/embed/zELcqKfRKOI?si=-PjxBtxpRBdxaf_5"
+    },
+    {
+     "titel": "Paper Tiger James Gray",
+     "url": "https://youtube-nocookie.com/embed/OpTun2Zc_G8?si=6MRsYinTow_4AP5Q"
+    },
+    {
+     "titel": "Jimpa Sophie Hyde"
+    },
+    {
+     "titel": "Verdächtig nette Nachbarn Rémi Bezançon"
+    },
+    {
+     "titel": "Artificial Luca Guadagnino",
+     "url": "https://www.youtube-nocookie.com/embed/xcgIiKKxHa0"
     }
    ],
    "quelle": "https://www.votivkino.at/",
@@ -929,50 +1007,30 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "17:00",
-     "titel": "YOU CAN SEE EVERYTHING",
-     "url": "https://www.gartenbaukino.at/programm/you-can-see-everything/"
+     "zeit": "18:00",
+     "titel": "SILVESTERGALA 2026",
+     "url": "https://www.gartenbaukino.at/programm/silvestergala-2026/"
+    },
+    {
+     "zeit": "21:00",
+     "titel": "SILVESTERGALA 2026",
+     "url": "https://www.gartenbaukino.at/programm/silvestergala-2026/"
     }
    ],
    "quelle": "https://www.gartenbaukino.at/",
    "format": "html-time"
   },
   "w-bk": {
-   "status": "ok",
-   "vorstellungen": [
-    {
-     "zeit": "14:30",
-     "titel": "Dune: Part Three",
-     "url": "https://www.burgkino.at/movie/dune-part-three"
-    },
-    {
-     "zeit": "15:30",
-     "titel": "Minotaur",
-     "url": "https://www.burgkino.at/movie/minotaur"
-    },
-    {
-     "zeit": "17:15",
-     "titel": "You Can See Everything",
-     "url": "https://www.burgkino.at/movie/you-can-see-everything"
-    },
-    {
-     "zeit": "18:00",
-     "titel": "Dune: Part Three",
-     "url": "https://www.burgkino.at/movie/dune-part-three"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Dune: Part Three",
-     "url": "https://www.burgkino.at/movie/dune-part-three"
-    },
-    {
-     "zeit": "20:50",
-     "titel": "You Can See Everything",
-     "url": "https://www.burgkino.at/movie/you-can-see-everything"
-    }
-   ],
-   "quelle": "https://www.burgkino.at/",
-   "format": "html-time"
+   "status": "fehler",
+   "grund": "geladen, aber keine Termindaten erkannt",
+   "versuche": [
+    "https://www.burgkino.at/spielplan -> 404",
+    "https://www.burgkino.at/de/spielplan -> 404",
+    "https://www.burgkino.at/programm -> 404",
+    "https://www.burgkino.at/de/programm -> 404",
+    "https://www.burgkino.at/kalender -> 404",
+    "https://www.burgkino.at/de/kalender -> 404"
+   ]
   },
   "f-har": {
    "status": "fehler",
@@ -1026,14 +1084,9 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "18:15",
-     "titel": "Wildwood",
-     "url": "https://filmforum-hoechst.com/film/wildwood/2026-12-30/"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Wild Horse Nine",
-     "url": "https://filmforum-hoechst.com/film/wild-horse-nine/2026-12-30/"
+     "zeit": "00:00",
+     "titel": "Ruten Rutsch – heute bleibt das Kino geschlossen!",
+     "url": "https://filmforum-hoechst.com/film/frohes-fest-heute-bleibt-das-kino-geschlossen-2/"
     }
    ],
    "quelle": "https://filmforum-hoechst.com/",
@@ -1078,9 +1131,14 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "19:00",
-     "titel": "Constellations",
-     "url": "https://www.shakespeare-company.com/tickets/?id=13155"
+     "zeit": "16:00",
+     "titel": "Silvester: Ein Sommernachtstraum",
+     "url": "https://www.shakespeare-company.com/tickets/?id=13117"
+    },
+    {
+     "zeit": "21:30",
+     "titel": "Silvester: Ein Sommernachtstraum",
+     "url": "https://www.shakespeare-company.com/repertoire/ein-sommernachtstraum"
     }
    ],
    "quelle": "https://www.shakespeare-company.com/spielplan/",
@@ -1126,10 +1184,16 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "20:00",
-     "titel": "Philharmonie der Solisten »Vivaldi – Die vier Jahreszeiten«",
+     "zeit": "17:00",
+     "titel": "Klassische Philharmonie NordWest »Festliches Silvesterkonzert«",
+     "ort": "Kleiner Saal, Germany",
+     "url": "https://www.glocke.de/event/klassische-philharmonie-nordwest-festliches-silvesterkonzert-3/"
+    },
+    {
+     "zeit": "18:00",
+     "titel": "Philharmonie Hradec Králové »Silvesterkonzert«",
      "ort": "Großer Saal, Germany",
-     "url": "https://www.glocke.de/event/philharmonie-der-solisten-vivaldi-die-vier-jahreszeiten-9/"
+     "url": "https://www.glocke.de/event/philharmonie-hradec-kralove-silvesterkonzert-2/"
     }
    ],
    "quelle": "https://www.glocke.de",
@@ -1150,94 +1214,59 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:45",
-     "titel": "Vaterland",
-     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+     "zeit": "14:00",
+     "titel": "Ronja Räubertochter – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/ronja-raeubertochter?show=6645"
     },
     {
-     "zeit": "12:00",
-     "titel": "No Good Men",
-     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+     "zeit": "14:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=6639"
     },
     {
-     "zeit": "12:30",
-     "titel": "Der Festländer",
-     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+     "zeit": "14:30",
+     "titel": "Kevin - Allein in New York – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kevin-allein-in-new-york?show=6643"
     },
     {
-     "zeit": "13:45",
-     "titel": "You Can See Everything (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+     "zeit": "16:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7383"
     },
     {
-     "zeit": "15:00",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
-    },
-    {
-     "zeit": "15:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
-    },
-    {
-     "zeit": "15:30",
-     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Wild Horse Nine",
-     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+     "zeit": "16:30",
+     "titel": "No Good Men – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=6637"
     },
     {
      "zeit": "17:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+     "titel": "Berliner Philharmoniker: Silvesterkonzert 2026/27 – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/berliner-philharmoniker-silvesterkonzert-2026-27?show=4793"
     },
     {
-     "zeit": "17:15",
-     "titel": "Follies - Die Lust mit der Liebe (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
-    },
-    {
-     "zeit": "17:30",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+     "zeit": "17:00",
+     "titel": "Easy Rider (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/easy-rider?show=6641"
     },
     {
      "zeit": "18:00",
-     "titel": "The Miracle Club (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+     "titel": "The Miracle Club",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7399"
     },
     {
-     "zeit": "18:15",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+     "zeit": "19:00",
+     "titel": "Zwischen den Welten – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=6638"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "La La Land (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/la-la-land?show=6644"
     },
     {
      "zeit": "19:30",
-     "titel": "La bola negra (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Nur geträumt (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Zwischen den Welten",
-     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+     "titel": "Dune: Part Three (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=6640"
     }
    ],
    "quelle": "https://bremerfilmkunsttheater.de/programm",
@@ -1247,94 +1276,59 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:45",
-     "titel": "Vaterland",
-     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+     "zeit": "14:00",
+     "titel": "Ronja Räubertochter – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/ronja-raeubertochter?show=6645"
     },
     {
-     "zeit": "12:00",
-     "titel": "No Good Men",
-     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+     "zeit": "14:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=6639"
     },
     {
-     "zeit": "12:30",
-     "titel": "Der Festländer",
-     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+     "zeit": "14:30",
+     "titel": "Kevin - Allein in New York – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kevin-allein-in-new-york?show=6643"
     },
     {
-     "zeit": "13:45",
-     "titel": "You Can See Everything (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+     "zeit": "16:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7383"
     },
     {
-     "zeit": "15:00",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
-    },
-    {
-     "zeit": "15:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
-    },
-    {
-     "zeit": "15:30",
-     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Wild Horse Nine",
-     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+     "zeit": "16:30",
+     "titel": "No Good Men – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=6637"
     },
     {
      "zeit": "17:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+     "titel": "Berliner Philharmoniker: Silvesterkonzert 2026/27 – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/berliner-philharmoniker-silvesterkonzert-2026-27?show=4793"
     },
     {
-     "zeit": "17:15",
-     "titel": "Follies - Die Lust mit der Liebe (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
-    },
-    {
-     "zeit": "17:30",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+     "zeit": "17:00",
+     "titel": "Easy Rider (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/easy-rider?show=6641"
     },
     {
      "zeit": "18:00",
-     "titel": "The Miracle Club (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+     "titel": "The Miracle Club",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7399"
     },
     {
-     "zeit": "18:15",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+     "zeit": "19:00",
+     "titel": "Zwischen den Welten – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=6638"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "La La Land (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/la-la-land?show=6644"
     },
     {
      "zeit": "19:30",
-     "titel": "La bola negra (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Nur geträumt (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Zwischen den Welten",
-     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+     "titel": "Dune: Part Three (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=6640"
     }
    ],
    "quelle": "https://bremerfilmkunsttheater.de/programm",
@@ -1344,94 +1338,59 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:45",
-     "titel": "Vaterland",
-     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+     "zeit": "14:00",
+     "titel": "Ronja Räubertochter – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/ronja-raeubertochter?show=6645"
     },
     {
-     "zeit": "12:00",
-     "titel": "No Good Men",
-     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+     "zeit": "14:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=6639"
     },
     {
-     "zeit": "12:30",
-     "titel": "Der Festländer",
-     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+     "zeit": "14:30",
+     "titel": "Kevin - Allein in New York – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kevin-allein-in-new-york?show=6643"
     },
     {
-     "zeit": "13:45",
-     "titel": "You Can See Everything (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+     "zeit": "16:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7383"
     },
     {
-     "zeit": "15:00",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
-    },
-    {
-     "zeit": "15:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
-    },
-    {
-     "zeit": "15:30",
-     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Wild Horse Nine",
-     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+     "zeit": "16:30",
+     "titel": "No Good Men – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=6637"
     },
     {
      "zeit": "17:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+     "titel": "Berliner Philharmoniker: Silvesterkonzert 2026/27 – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/berliner-philharmoniker-silvesterkonzert-2026-27?show=4793"
     },
     {
-     "zeit": "17:15",
-     "titel": "Follies - Die Lust mit der Liebe (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
-    },
-    {
-     "zeit": "17:30",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+     "zeit": "17:00",
+     "titel": "Easy Rider (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/easy-rider?show=6641"
     },
     {
      "zeit": "18:00",
-     "titel": "The Miracle Club (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+     "titel": "The Miracle Club",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7399"
     },
     {
-     "zeit": "18:15",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+     "zeit": "19:00",
+     "titel": "Zwischen den Welten – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=6638"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "La La Land (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/la-la-land?show=6644"
     },
     {
      "zeit": "19:30",
-     "titel": "La bola negra (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Nur geträumt (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Zwischen den Welten",
-     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+     "titel": "Dune: Part Three (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=6640"
     }
    ],
    "quelle": "https://bremerfilmkunsttheater.de/programm",
@@ -1441,110 +1400,73 @@
    "status": "ok",
    "vorstellungen": [
     {
-     "zeit": "11:45",
-     "titel": "Vaterland",
-     "url": "https://bremerfilmkunsttheater.de/film/vaterland?show=7376"
+     "zeit": "14:00",
+     "titel": "Ronja Räubertochter – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/ronja-raeubertochter?show=6645"
     },
     {
-     "zeit": "12:00",
-     "titel": "No Good Men",
-     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=7334"
+     "zeit": "14:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=6639"
     },
     {
-     "zeit": "12:30",
-     "titel": "Der Festländer",
-     "url": "https://bremerfilmkunsttheater.de/film/der-festlaender?show=7336"
+     "zeit": "14:30",
+     "titel": "Kevin - Allein in New York – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kevin-allein-in-new-york?show=6643"
     },
     {
-     "zeit": "13:45",
-     "titel": "You Can See Everything (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/you-can-see-everything?show=7356"
+     "zeit": "16:30",
+     "titel": "Kochschule Schwarz – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7383"
     },
     {
-     "zeit": "15:00",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7306"
-    },
-    {
-     "zeit": "15:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7332"
-    },
-    {
-     "zeit": "15:30",
-     "titel": "FROM INSIDE OUT - Die Architektur von Peter Zumthor",
-     "url": "https://bremerfilmkunsttheater.de/film/from-inside-out-die-architektur-von-peter-zumthor?show=7277"
-    },
-    {
-     "zeit": "15:45",
-     "titel": "Wild Horse Nine",
-     "url": "https://bremerfilmkunsttheater.de/film/wild-horse-nine?show=7353"
+     "zeit": "16:30",
+     "titel": "No Good Men – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/no-good-men?show=6637"
     },
     {
      "zeit": "17:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7343"
+     "titel": "Berliner Philharmoniker: Silvesterkonzert 2026/27 – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/berliner-philharmoniker-silvesterkonzert-2026-27?show=4793"
     },
     {
-     "zeit": "17:15",
-     "titel": "Follies - Die Lust mit der Liebe (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/follies-die-lust-mit-der-liebe?show=7299"
-    },
-    {
-     "zeit": "17:30",
-     "titel": "Lieblingsmenschen",
-     "url": "https://bremerfilmkunsttheater.de/film/lieblingsmenschen?show=7318"
+     "zeit": "17:00",
+     "titel": "Easy Rider (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/easy-rider?show=6641"
     },
     {
      "zeit": "18:00",
-     "titel": "The Miracle Club (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7291"
+     "titel": "The Miracle Club",
+     "url": "https://bremerfilmkunsttheater.de/film/the-miracle-club?show=7399"
     },
     {
-     "zeit": "18:15",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7369"
+     "zeit": "19:00",
+     "titel": "Zwischen den Welten – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=6638"
+    },
+    {
+     "zeit": "19:00",
+     "titel": "La La Land (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/la-la-land?show=6644"
     },
     {
      "zeit": "19:30",
-     "titel": "La bola negra (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/la-bola-negra-2?show=7301"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Kochschule Schwarz",
-     "url": "https://bremerfilmkunsttheater.de/film/kochschule-schwarz?show=7333"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Dune: Part Three",
-     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=7344"
-    },
-    {
-     "zeit": "20:00",
-     "titel": "Nur geträumt (OmU)",
-     "url": "https://bremerfilmkunsttheater.de/film/nur-getraeumt?show=7283"
-    },
-    {
-     "zeit": "20:30",
-     "titel": "Zwischen den Welten",
-     "url": "https://bremerfilmkunsttheater.de/film/zwischen-den-welten?show=7362"
+     "titel": "Dune: Part Three (OmU) – Silvester",
+     "url": "https://bremerfilmkunsttheater.de/film/dune-part-three?show=6640"
     }
    ],
    "quelle": "https://bremerfilmkunsttheater.de/programm",
    "format": "json-ld"
   },
   "hb-c46": {
-   "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
-   "versuche": [
-    "https://www.city46.de/spielplan -> 404",
-    "https://www.city46.de/de/spielplan -> 404",
-    "https://www.city46.de/de/programm -> 404",
-    "https://www.city46.de/kalender -> 404",
-    "https://www.city46.de/de/kalender -> 404",
-    "https://www.city46.de/termine -> 404"
-   ]
+   "status": "ok",
+   "vorstellungen": [
+    {
+     "titel": "Donnerstag 31.12."
+    }
+   ],
+   "quelle": "https://www.city46.de/programm/monatsprogramm",
+   "format": "html-datum"
   },
   "b-nm": {
    "status": "ok",
@@ -1967,7 +1889,7 @@
      "url": "https://www.deichtorhallen.de/de/ausstellungen/joyce-pensato/"
     }
    ],
-   "quelle": "https://www.deichtorhallen.de/de/ausstellungen",
+   "quelle": "https://www.deichtorhallen.de/de/ausstellungen/",
    "format": "html-zeitraum"
   },
   "hh-bkf": {
@@ -2415,10 +2337,16 @@
    "format": "html-zeitraum"
   },
   "w-tmw": {
-   "status": "keine",
-   "ausstellungen": [],
+   "status": "ok",
+   "ausstellungen": [
+    {
+     "titel": "More than Recycling",
+     "bis": "2027-02-07",
+     "url": "https://www.technischesmuseum.at/ausstellung/more_than_recycling"
+    }
+   ],
    "quelle": "https://www.technischesmuseum.at/jart/prj3/tmw/main.jart",
-   "format": "json-ld"
+   "format": "html-zeitraum"
   },
   "w-wmw": {
    "status": "keine",
