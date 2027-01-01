@@ -268,8 +268,44 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 
 
 
-	<ul id class="eo-events eo-events-shortcode"> 
-		<li class="eo-no-events"> Heute kei­ne Vorstellungen&nbsp;</li>
+	<ul class="eo-events eo-events-shortcode"> 
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/the-fence/">The Fence</a> am Fr., 1. 1.: 12:30			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/wild-horse-nine-70/">Wild Horse&nbsp;Nine</a> am Fr., 1. 1.: 13:15			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/broken-english-17/">Broken English</a> am Fr., 1. 1.: 14:45			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/lebewohl-meine-konkubine-11/">Lebewohl, Meine Konkubine</a> am Fr., 1. 1.: 15:45			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/we-are-all-strangers-11/">We Are All Strangers</a> am Fr., 1. 1.: 16:45			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/euphoria/">Euphoria</a> am Fr., 1. 1.: 19:00			</li>
+
+		
+			
+			<li class="eo-event-cat-vorstellung eo-event-future">
+				<a href="https://fsk-kino.peripherfilm.de/events/event/the-fence-2/">The Fence</a> am Fr., 1. 1.: 19:45			</li>
+
+		
 	</ul>
 
 
@@ -406,7 +442,6 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/warnung-vor-einer-heiligen-nutte/">Warnung vor einer heiligen Nutte</a></li>
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/im-licht-der-sandbank/">Im Licht der Sandbank</a></li>
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/euphoria/">Euphoria</a></li>
-<li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/the-fence/">The Fence</a></li>
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/die-ideen/">Die Ideen</a></li>
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/objet-a/">Objet A</a></li>
 <li><a class="wp-block-latest-posts__post-title" href="https://fsk-kino.peripherfilm.de/die-venus-von-paris/">Die Venus von&nbsp;Paris</a></li>
@@ -702,102 +737,56 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
   window.addEventListener('load', convertAllLinks);
 })();
     </script>
-        <script>
-// Events auf "Die kommenden Vorstellungen" nach Tagen gruppieren
+        <script>// Terminlisten nach Tagen gruppieren, andere Listen bleiben unverändert
 document.addEventListener('DOMContentLoaded', function() {
-  // Prüfen ob wir auf der richtigen Seite sind
- if (!window.location.pathname.includes('/die-kommenden-vorstellungen/') &&
-     !window.location.pathname.includes('/')&&
-     !window.location.pathname.includes('/the-next-shows/')) {
-   return;
-  }
-  
-  console.log('FSK Event-Gruppierung gestartet...');
-  
-  // Alle Event-Listen-Items finden
-  const eventList = document.querySelector('.entry-content ul');
-  if (!eventList) {
-    console.warn('Event-Liste nicht gefunden');
-    return;
-  }
-  
-  const eventItems = Array.from(eventList.querySelectorAll('li'));
-  console.log(`Gefundene Events: ${eventItems.length}`);
-  
-  // Events nach Datum gruppieren
-  const groupedEvents = {};
-  
-  eventItems.forEach(item => {
-    const text = item.textContent;
-    
-    // Datum extrahieren mit Wortgrenze vor am/on
-    // \b stellt sicher dass "on" nicht in "Wovon" matched
-    const dateMatch = text.match(/\b(?:am|on)\s+((?:Mo|Di|Mi|Do|Fr|Sa|So|Mon|Tue|Wed|Thu|Fri|Sat|Sun)[^:]+?):\s*\d/i);
-    
-    if (dateMatch) {
-      const dateStr = dateMatch[1].trim();
-      
-      if (!groupedEvents[dateStr]) {
-        groupedEvents[dateStr] = [];
-      }
-      groupedEvents[dateStr].push(item);
+  // Erkennt "am Sa., 21. 2.: 17:45" und "on Sun, 1. 2.: 17:45"
+  const datePattern = /\b(?:am|on)\s+((?:Mo|Di|Mi|Do|Fr|Sa|So|Mon|Tue|Wed|Thu|Sat|Sun)[^:]{0,20}?\d{1,2}\.\s*\d{1,2}\.?)\s*:\s*(?=\d)/i;
+
+  document.querySelectorAll('.entry-content ul').forEach(function(list) {
+    const items = Array.from(list.children);
+
+    // Nur Listen anfassen, in denen JEDER Eintrag ein Termin ist
+    if (items.length === 0 || !items.every(li => datePattern.test(li.textContent))) {
+      return;
     }
-  });
-  
-  // Neue gruppierte Liste erstellen
-  const newList = document.createElement('div');
-  newList.className = 'grouped-events';
-  
-  Object.keys(groupedEvents).forEach(date => {
-    // Datum-Überschrift
-    const dateHeader = document.createElement('h3');
-    dateHeader.textContent = date;
-    dateHeader.style.cssText = `
-      margin-top: 2em;
-      margin-bottom: 0.5em;
-      padding-bottom: 0.5em;
-      border-bottom: 2px solid #503AA8;
-      font-size: 1.1em;
-      color: #503AA8;
-    `;
-    newList.appendChild(dateHeader);
-    
-    // Events für diesen Tag
-    const dayList = document.createElement('ul');
-    dayList.style.cssText = `
-      list-style: none;
-      padding-left: 0;
-      margin-top: 0em;
-    `;
-    
-    groupedEvents[date].forEach(eventItem => {
-      const li = document.createElement('li');
-      li.style.cssText = `
-        margin-bottom: 0em;
-        padding: 0.2em;
-      `;
-      
-      // "am DATUM:" oder "on DATE:" aus dem Text entfernen, nur Zeit behalten
-      // WICHTIG: nur ab dem "am/on" bis zum Doppelpunkt entfernen, Filmtitel davor behalten
-      const cleanedText = eventItem.innerHTML.replace(/\b(?:am|on)\s+(?:Mo|Di|Mi|Do|Fr|Sa|So|Mon|Tue|Wed|Thu|Fri|Sat|Sun)[^:]+:\s*/i, '');
-      li.innerHTML = cleanedText;
-      
-      dayList.appendChild(li);
+
+    const days = new Map();
+    items.forEach(function(li) {
+      const date = li.textContent.match(datePattern)[1].trim();
+      if (!days.has(date)) days.set(date, []);
+      days.get(date).push(li);
     });
-    
-    newList.appendChild(dayList);
+
+    const wrapper = document.createElement('div');
+    wrapper.className = 'grouped-events';
+
+    days.forEach(function(dayItems, date) {
+      const header = document.createElement('h3');
+      header.textContent = date;
+      header.style.cssText = 'margin-top:2em; margin-bottom:0.5em; padding-bottom:0.5em; border-bottom:2px solid currentColor; font-size:1.3em; color:inherit;';
+      wrapper.appendChild(header);
+
+      const dayList = document.createElement('ul');
+      dayList.style.cssText = 'list-style:none; padding-left:0; margin-top:0.5em;';
+
+      dayItems.forEach(function(item) {
+        const li = document.createElement('li');
+        li.style.cssText = 'margin-bottom:0.5em; padding:0.1em;';
+        // Nur das Datum entfernen, Filmtitel und Uhrzeit bleiben
+        li.innerHTML = item.innerHTML.replace(datePattern, '');
+        dayList.appendChild(li);
+      });
+
+      wrapper.appendChild(dayList);
+    });
+
+    list.replaceWith(wrapper);
   });
-  
-  // Alte Liste ersetzen
-  eventList.parentNode.replaceChild(newList, eventList);
-  
-  console.log(`✓ Events gruppiert in ${Object.keys(groupedEvents).length} Tage`);
-});
-    </script>
+});  </script>
 
   <script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/navigation/view-js-module" src="https://fsk-kino.peripherfilm.de/wp-includes/js/dist/script-modules/block-library/navigation/view.min.js?ver=5381c0a3642be76565c7" type="module"></script>
 <script data-wp-router-options="{&quot;loadOnClientNavigation&quot;:true}" fetchpriority="low" id="@wordpress/block-library/search/view-js-module" src="https://fsk-kino.peripherfilm.de/wp-includes/js/dist/script-modules/block-library/search/view.min.js?ver=38bd0e230eaffa354d2a" type="module"></script>
-<script type="application/ld+json" id="slim-seo-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://fsk-kino.peripherfilm.de/#website","url":"https://fsk-kino.peripherfilm.de/","name":"fsk Kino","description":"am Oranienplatz","inLanguage":"de","potentialAction":{"@id":"https://fsk-kino.peripherfilm.de/#searchaction"},"publisher":{"@id":"https://fsk-kino.peripherfilm.de/#organization"}},{"@type":"SearchAction","@id":"https://fsk-kino.peripherfilm.de/#searchaction","target":"https://fsk-kino.peripherfilm.de/?s={search_term_string}","query-input":"required name=search_term_string"},{"@type":"WebPage","@id":"https://fsk-kino.peripherfilm.de/#webpage","url":"https://fsk-kino.peripherfilm.de/","inLanguage":"de","name":"fsk Kino - am Oranienplatz","description":"Das fsk Kino ist ein unabhängiges Filmkunstkino in Berlin Kreuzberg.","datePublished":"2015-09-14T19:17:26+02:00","dateModified":"2026-12-30T14:16:56+01:00","isPartOf":{"@id":"https://fsk-kino.peripherfilm.de/#website"},"potentialAction":{"@id":"https://fsk-kino.peripherfilm.de/#readaction"},"about":{"@id":"https://fsk-kino.peripherfilm.de/#organization"},"primaryImageOfPage":{"@id":"https://fsk-kino.peripherfilm.de/#thumbnail"},"image":{"@id":"https://fsk-kino.peripherfilm.de/#thumbnail"}},{"@type":"ReadAction","@id":"https://fsk-kino.peripherfilm.de/#readaction","target":"https://fsk-kino.peripherfilm.de/"},{"@type":"Organization","@id":"https://fsk-kino.peripherfilm.de/#organization","url":"https://fsk-kino.peripherfilm.de/","name":"fsk Kino"},{"@type":"ImageObject","@id":"https://fsk-kino.peripherfilm.de/#thumbnail","url":"https://fsk-kino.peripherfilm.de/wp-content/uploads/2015/03/fsk-e1428530962908.jpg","contentUrl":"https://fsk-kino.peripherfilm.de/wp-content/uploads/2015/03/fsk-e1428530962908.jpg","width":798,"height":430}]}</script><script id="wc-no-js">
+<script type="application/ld+json" id="slim-seo-schema">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://fsk-kino.peripherfilm.de/#website","url":"https://fsk-kino.peripherfilm.de/","name":"fsk Kino","description":"am Oranienplatz","inLanguage":"de","potentialAction":{"@id":"https://fsk-kino.peripherfilm.de/#searchaction"},"publisher":{"@id":"https://fsk-kino.peripherfilm.de/#organization"}},{"@type":"SearchAction","@id":"https://fsk-kino.peripherfilm.de/#searchaction","target":"https://fsk-kino.peripherfilm.de/?s={search_term_string}","query-input":"required name=search_term_string"},{"@type":"WebPage","@id":"https://fsk-kino.peripherfilm.de/#webpage","url":"https://fsk-kino.peripherfilm.de/","inLanguage":"de","name":"fsk Kino - am Oranienplatz","description":"Das fsk Kino ist ein unabhängiges Filmkunstkino in Berlin Kreuzberg.","datePublished":"2015-09-14T19:17:26+02:00","dateModified":"2026-12-31T12:47:16+01:00","isPartOf":{"@id":"https://fsk-kino.peripherfilm.de/#website"},"potentialAction":{"@id":"https://fsk-kino.peripherfilm.de/#readaction"},"about":{"@id":"https://fsk-kino.peripherfilm.de/#organization"},"primaryImageOfPage":{"@id":"https://fsk-kino.peripherfilm.de/#thumbnail"},"image":{"@id":"https://fsk-kino.peripherfilm.de/#thumbnail"}},{"@type":"ReadAction","@id":"https://fsk-kino.peripherfilm.de/#readaction","target":"https://fsk-kino.peripherfilm.de/"},{"@type":"Organization","@id":"https://fsk-kino.peripherfilm.de/#organization","url":"https://fsk-kino.peripherfilm.de/","name":"fsk Kino"},{"@type":"ImageObject","@id":"https://fsk-kino.peripherfilm.de/#thumbnail","url":"https://fsk-kino.peripherfilm.de/wp-content/uploads/2015/03/fsk-e1428530962908.jpg","contentUrl":"https://fsk-kino.peripherfilm.de/wp-content/uploads/2015/03/fsk-e1428530962908.jpg","width":798,"height":430}]}</script><script id="wc-no-js">
 		(function () {
 			var c = document.body.className;
 			c = c.replace(/woocommerce-no-js/, 'woocommerce-js');
@@ -815,7 +804,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 //# sourceURL=pll_cookie_script-js-after
 </script>
-<script id="wpo_min-footer-0-js" src="https://fsk-kino.peripherfilm.de/wp-content/cache/wpo-minify/1798296577/assets/wpo-minify-footer-87a00ea4.min.js"></script>
+<script id="wpo_min-footer-0-js" src="https://fsk-kino.peripherfilm.de/wp-content/cache/wpo-minify/1798296577/assets/wpo-minify-footer-87850e9d.min.js"></script>
 <script id="glightbox-js-js" src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js?ver=3.2.0"></script>
 <script id="glightbox-js-js-after">
 document.addEventListener("DOMContentLoaded", function() { GLightbox({selector: ".featured-lightbox"}); });
@@ -832,4 +821,4 @@ var complianz = {"prefix":"cmplz_","debug":"","user_banner_id":"1","set_cookies"
 </body>
 </html>
 
-<!-- Cached by WP-Optimize (gzip) - https://teamupdraft.com/wp-optimize/ - Last modified: Thu, 31. 12.: 3:31 (Europe/Berlin UTC:2) -->
+<!-- Cached by WP-Optimize (gzip) - https://teamupdraft.com/wp-optimize/ - Last modified: Fri, 1. 1.: 1:52 (Europe/Berlin UTC:2) -->

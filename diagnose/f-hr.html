@@ -141,27 +141,27 @@ background-attachment: fixed;
 
 <script type="application/ld+json">
 {
+"@context" : "https://schema.org/",
 "@type" : "BreadcrumbList",
-"@context" : "https://schema.org/",
 "itemListElement" : [ {
-"@type" : "ListItem",
 "@context" : "https://schema.org/",
+"@type" : "ListItem",
 "item" : {
 "@id" : "https://www.hr-sinfonieorchester.de/index.html",
-"@type" : "Thing",
 "@context" : "https://schema.org/",
+"@type" : "Thing",
 "id" : "https://www.hr-sinfonieorchester.de/index.html",
 "url" : "https://www.hr-sinfonieorchester.de/index.html"
 },
 "name" : "Start",
 "position" : 1
 }, {
-"@type" : "ListItem",
 "@context" : "https://schema.org/",
+"@type" : "ListItem",
 "item" : {
 "@id" : "https://www.hr-sinfonieorchester.de/konzerte/index.html",
-"@type" : "Thing",
 "@context" : "https://schema.org/",
+"@type" : "Thing",
 "id" : "https://www.hr-sinfonieorchester.de/konzerte/index.html",
 "url" : "https://www.hr-sinfonieorchester.de/konzerte/index.html"
 },
@@ -172,8 +172,8 @@ background-attachment: fixed;
 </script>
 <script type="application/ld+json">
 {
-"@type" : "CollectionPage",
 "@context" : "https://schema.org/",
+"@type" : "CollectionPage",
 "datePublished" : "2017-03-15T15:02:17.464+01:00",
 "description" : "Das hr-Sinfonieorchester bietet einen Querschnitt durch die Musikgeschichte: Aktuelle Konzerte der Saison 2025/2026 im Konzertkalender. ",
 "headline" : "hr-Sinfonieorchester: Konzerte, Konzertkalender & mehr",
@@ -368,7 +368,7 @@ id="search-content"
 @keydown.arrow-down="moveDownList()"
 @keydown.arrow-up="moveUpList()"
 >
-<label for="searchInput--2507" class="hidden">suchfeld</label>
+<label for="searchInput--134" class="hidden">suchfeld</label>
 <input
 @input.debounce="getSuggestionsForInput();cursorIndex=-1"
 @click="active=true"
@@ -377,14 +377,14 @@ x-model="query"
 placeholder='Suchen'
 class="ui-test-quick-search w-full px-2 py-2 placeholder-search-header-text text-search-header-text  text-base leading-4 placeholder-opacity-100 rounded-l appearance-none lg:top-10 placeholder-text-xs focus:outline-none"
 type="text"
-id="searchInput--2507"
+id="searchInput--134"
 autocomplete="off"
 role="combobox"
 aria-haspopup="listbox"
 aria-autocomplete="list"
 x-effect="$el.setAttribute('aria-expanded', (query.length > 1 && active && suggestions.length > 0))"
-aria-owns="suggestionlist--2507"
-aria-controls="suggestionlist--2507"
+aria-owns="suggestionlist--134"
+aria-controls="suggestionlist--134"
 >
 <div
 class="absolute left-0 w-auto min-w-full z-100 top-8 lg:top-10"
@@ -396,7 +396,7 @@ x-transition:leave-end="opacity-0"
 >
 <ul
 role="listbox"
-id="suggestionlist--2507"
+id="suggestionlist--134"
 aria-label="Suche öffnen"
 x-effect="$el.setAttribute('aria-expanded', query.length > 1 && active && suggestions.length > 0);$el.setAttribute('aria-hidden', !(query.length > 1 && active && suggestions.length > 0))"
 class=" w-full mt-1 lg:mt-0.5 bg-white border rounded divide-y shadow-xl"
@@ -523,24 +523,24 @@ class="w-full px-0 mt-10 sb-section-navigation md:mt-0 lg:grid-cols-12 lg:px-10 
 x-effect="$el.setAttribute('aria-expanded',  $store.burgeropen || $screen('lg')); $el.setAttribute('aria-hidden', ! ($store.burgeropen || $screen('lg')))"
 >
 <div x-data="slider()"
-x-init="initialize($refs.scrollContainer_2507)"
+x-init="initialize($refs.scrollContainer_134)"
 class="relative w-full"
 ax-load
 x-ignore
 >
 <template x-if="isScrollable && $screen('lg')">
 <div>
-<button style="background-image: linear-gradient(90deg, var(--color-navigation-bg) 50%, transparent);" class="absolute left-0 z-10 flex items-center justify-start w-10 h-full text-navigation-icons disabled:hidden" @click="prev($refs.scrollContainer_2507)" :disabled="!arrowLeftDisplay" tabindex="-1" aria-hidden="true" >
+<button style="background-image: linear-gradient(90deg, var(--color-navigation-bg) 50%, transparent);" class="absolute left-0 z-10 flex items-center justify-start w-10 h-full text-navigation-icons disabled:hidden" @click="prev($refs.scrollContainer_134)" :disabled="!arrowLeftDisplay" tabindex="-1" aria-hidden="true" >
 <svg class="sb-icon w-3.5 h-3.5 fill-current  " role="presentation" aria-hidden="true"
 ><use href="https://www.hr-sinfonieorchester.de/assets_4.54.0/base/icons/icons/svgmap.min.svg#arrow-left"></use>
 </svg>            </button>
-<button style="background-image: linear-gradient(270deg, var(--color-navigation-bg) 50%, transparent);" class="bg-gradient-to-l absolute right-0 z-10 flex items-center justify-end w-10 h-full text-navigation-icons disabled:hidden group from-[--color-navigation-bg]" @click="next($refs.scrollContainer_2507)" :disabled="!arrowRightDisplay" tabindex="-1" aria-hidden="true">
+<button style="background-image: linear-gradient(270deg, var(--color-navigation-bg) 50%, transparent);" class="bg-gradient-to-l absolute right-0 z-10 flex items-center justify-end w-10 h-full text-navigation-icons disabled:hidden group from-[--color-navigation-bg]" @click="next($refs.scrollContainer_134)" :disabled="!arrowRightDisplay" tabindex="-1" aria-hidden="true">
 <svg class="sb-icon w-3.5 h-3.5 fill-current  " role="presentation" aria-hidden="true"
 ><use href="https://www.hr-sinfonieorchester.de/assets_4.54.0/base/icons/icons/svgmap.min.svg#arrow-right"></use>
 </svg>            </button>
 </div>
 </template>
-<div x-ref="scrollContainer_2507" @scroll="updateIndex($event.target)" class="w-full overflow-hidden overflow-x-scroll transition-all duration-300 ease-in-out cursor-default hide-scroll-bar">
+<div x-ref="scrollContainer_134" @scroll="updateIndex($event.target)" class="w-full overflow-hidden overflow-x-scroll transition-all duration-300 ease-in-out cursor-default hide-scroll-bar">
 <div class="flex w-full">
 <span id="sectionNavHeadline" class="hidden">Bereichsnavigation</span>
 <ul class="flex flex-col items-center w-full text-left list-none text-navigation-icons lg:flex-row lg:h-auto lg:mt-1">
@@ -1018,7 +1018,7 @@ id="search-content"
 @keydown.arrow-down="moveDownList()"
 @keydown.arrow-up="moveUpList()"
 >
-<label for="searchInput--1512" class="hidden">suchfeld</label>
+<label for="searchInput--8699" class="hidden">suchfeld</label>
 <input
 @input.debounce="getSuggestionsForInput();cursorIndex=-1"
 @click="active=true"
@@ -1027,14 +1027,14 @@ x-model="query"
 placeholder='Suchen'
 class="ui-test-quick-search w-full px-2 py-2 placeholder-search-header-text text-search-header-text  text-base leading-4 placeholder-opacity-100 rounded-l appearance-none lg:top-10 placeholder-text-xs focus:outline-none"
 type="text"
-id="searchInput--1512"
+id="searchInput--8699"
 autocomplete="off"
 role="combobox"
 aria-haspopup="listbox"
 aria-autocomplete="list"
 x-effect="$el.setAttribute('aria-expanded', (query.length > 1 && active && suggestions.length > 0))"
-aria-owns="suggestionlist--1512"
-aria-controls="suggestionlist--1512"
+aria-owns="suggestionlist--8699"
+aria-controls="suggestionlist--8699"
 >
 <div
 class="absolute left-0 w-auto min-w-full z-100 top-8 lg:top-10"
@@ -1046,7 +1046,7 @@ x-transition:leave-end="opacity-0"
 >
 <ul
 role="listbox"
-id="suggestionlist--1512"
+id="suggestionlist--8699"
 aria-label="Suche öffnen"
 x-effect="$el.setAttribute('aria-expanded', query.length > 1 && active && suggestions.length > 0);$el.setAttribute('aria-hidden', !(query.length > 1 && active && suggestions.length > 0))"
 class=" w-full mt-1 lg:mt-0.5 bg-white border rounded divide-y shadow-xl"
@@ -1849,12 +1849,12 @@ aria-label='Zum Seitenanfang springen'
             </ul>
     </nav>    
     <div class="flex items-center justify-center mt-4 md:mt-2 md:justify-end js-load" data-hr-data-policy-settings-ds='{}'>
-                                <button
-                     id="globalSettingsButton" 
-                    class="ds-button inline-flex items-center font-heading  border text-button border-button hover:bg-button-inverted active:bg-button-inverted active:scale-95  p-2 min-w-10 justify-center  js-data-policy-settings-button "
-                    
-                    type="submit"
-                                        data-piano-tracking='{"label":"Footer","secondLevelId":1}'
+                <button
+     id="globalSettingsButton" 
+    class="ds-button inline-flex items-center font-heading  border text-button border-button hover:bg-button-inverted active:bg-button-inverted active:scale-95  p-2 min-w-10 justify-center  js-data-policy-settings-button "
+    
+    type="submit"
+                        data-piano-tracking='{"label":"Footer","secondLevelId":1}'
                     data-a11y-dialog-show="datapolicy-settings-dialog"
 >
 
