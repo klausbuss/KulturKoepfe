@@ -1,6 +1,6 @@
 {
  "datum": "2027-01-01",
- "stand": "2027-01-01T02:54+01:00",
+ "stand": "2027-01-01T03:22+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -67,7 +67,7 @@
     {
      "zeit": "19:00",
      "titel": "Biedermann und die Brandstifter",
-     "url": "https://www.berliner-ensemble.de/inszenierung/biedermann-und-die-brandstifter"
+     "url": "https://www.berliner-ensemble.de/index.php/inszenierung/biedermann-und-die-brandstifter"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -161,12 +161,12 @@
    "status": "fehler",
    "grund": "keine Seite erreichbar",
    "versuche": [
-    "https://www.berliner-philharmoniker.de/konzerte/kalender/ -> 403",
     "https://www.berliner-philharmoniker.de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/de/spielplan -> 403",
     "https://www.berliner-philharmoniker.de/programm -> 403",
     "https://www.berliner-philharmoniker.de/de/programm -> 403",
-    "https://www.berliner-philharmoniker.de/kalender -> 403"
+    "https://www.berliner-philharmoniker.de/kalender -> 403",
+    "https://www.berliner-philharmoniker.de/de/kalender -> 403"
    ]
   },
   "kh": {
@@ -458,13 +458,14 @@
   },
   "w-tadw": {
    "status": "fehler",
-   "grund": "geladen, aber keine Termindaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
-    "https://www.theater-wien.at/spielplan -> 404",
-    "https://www.theater-wien.at/programm -> 404",
-    "https://www.theater-wien.at/kalender -> 404",
-    "https://www.theater-wien.at/termine -> 404",
-    "https://www.theater-wien.at/konzerte -> 404"
+    "https://www.theater-wien.at/spielplan -> ConnectTimeout",
+    "https://www.theater-wien.at/de/spielplan -> ConnectTimeout",
+    "https://www.theater-wien.at/programm -> ConnectTimeout",
+    "https://www.theater-wien.at/de/programm -> ConnectTimeout",
+    "https://www.theater-wien.at/kalender -> ConnectTimeout",
+    "https://www.theater-wien.at/de/kalender -> ConnectTimeout"
    ]
   },
   "w-kh": {
@@ -2080,13 +2081,14 @@
   },
   "m-gly": {
    "status": "fehler",
-   "grund": "geladen, aber keine Ausstellungsdaten erkannt",
+   "grund": "keine Seite erreichbar",
    "versuche": [
     "https://antike-am-koenigsplatz.mwn.de/ -> ConnectionError",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 404",
-    "https://www.antike-am-koenigsplatz.mwn.de/programm -> 404"
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen -> ConnectionError",
+    "https://www.antike-am-koenigsplatz.mwn.de/de/ausstellungen -> ConnectionError",
+    "https://www.antike-am-koenigsplatz.mwn.de/ausstellungen/aktuell -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/exhibitions -> 503",
+    "https://www.antike-am-koenigsplatz.mwn.de/en/exhibitions -> 503"
    ]
   },
   "m-m5k": {
@@ -2447,17 +2449,16 @@
    "format": "html-zeitraum"
   },
   "f-wkm": {
-   "status": "ok",
-   "ausstellungen": [
-    {
-     "titel": "The Seruya Archive. Studies of the Wafuranki",
-     "von": "2026-11-13",
-     "bis": "2027-02-14",
-     "url": "https://www.weltkulturenmuseum.de/de/ausstellungen/The-Seruya-Archive"
-    }
-   ],
-   "quelle": "https://www.weltkulturenmuseum.de/de/ausstellungen/",
-   "format": "html-zeitraum"
+   "status": "fehler",
+   "grund": "keine Seite erreichbar",
+   "versuche": [
+    "https://weltkulturenmuseum.de/de/ausstellungen/ -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/ausstellungen -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/de/ausstellungen -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/ausstellungen/aktuell -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/exhibitions -> ConnectTimeout",
+    "https://www.weltkulturenmuseum.de/en/exhibitions -> ConnectTimeout"
+   ]
   },
   "f-mak": {
    "status": "ok",
