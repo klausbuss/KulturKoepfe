@@ -1,6 +1,6 @@
 {
  "datum": "2027-01-02",
- "stand": "2027-01-02T02:59+01:00",
+ "stand": "2027-01-02T03:21+01:00",
  "haeuser": {
   "so": {
    "status": "ok",
@@ -77,7 +77,7 @@
     {
      "zeit": "19:00",
      "titel": "Schnee von gestern, Schnee von morgen",
-     "url": "https://www.berliner-ensemble.de/inszenierung/schnee-von-gestern-schnee-von-morgen"
+     "url": "https://www.berliner-ensemble.de/index%2ephp/inszenierung/schnee-von-gestern-schnee-von-morgen"
     }
    ],
    "quelle": "https://www.berliner-ensemble.de/spielplan",
@@ -457,7 +457,7 @@
     {
      "zeit": "19:30",
      "titel": "Die Traumdeutung von Sigmund Freud",
-     "url": "https://www.burgtheater.at/veranstaltungen/die-traumdeutung-von-sigmund-freud/2027-01-02"
+     "url": "https://www.burgtheater.at/index.php/veranstaltungen/die-traumdeutung-von-sigmund-freud/2027-01-02"
     }
    ],
    "quelle": "https://www.burgtheater.at/spielplan",
